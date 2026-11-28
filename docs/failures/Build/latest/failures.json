@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T12:54:02.439Z",
+  "generatedAt": "2026-11-28T16:32:34.319Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 725,
-  "commit": "c01547ea17c66dcffedb10dd1f7426058c8e6070",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/46143994064",
+  "run": 726,
+  "commit": "d2cdcbb3f4a13dd5bba1a9728bc4d9209fffc481",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/46163280607",
   "totals": {
-    "packages": 3,
-    "tests": 4,
-    "failed": 2,
-    "flaky": 2,
-    "newFailures": 3
+    "packages": 2,
+    "tests": 2,
+    "failed": 1,
+    "flaky": 1,
+    "newFailures": 1
   },
   "allure": "index.html",
   "packages": [
     {
-      "package": "blong-agent",
-      "path": "realm/blong-agent",
+      "package": "blong-int-adapter",
+      "path": "test/blong-int-adapter",
       "runners": [
         "tap"
       ],
       "counts": {
-        "total": 270,
-        "passed": 269,
+        "total": 173,
+        "passed": 172,
         "failed": 1,
         "flaky": 0,
         "skipped": 0,
@@ -31,43 +31,13 @@
       },
       "failures": [
         {
-          "suite": "index.test.ts",
+          "suite": "kafka.test.ts",
           "test": "timeout!",
           "status": "failed",
           "runner": "tap",
-          "file": "index.test.ts",
+          "file": "kafka.test.ts",
           "message": "timeout: the run's own budget expired while this test was still running",
-          "evidence": "2026-11-28T12:49:31.220Z info  agent.engine(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882MKG7T6WC25646GDRY]\n2026-11-28T12:49:31.221Z info  agent.kafka(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882MKG7T6WC25646GDRZ]\n2026-11-28T12:49:31.224Z info  agent.notify(redis) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882NT4P62NXNB78Z2EFJ]\n2026-11-28T12:49:31.224Z info  agent.task(http) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882RZYVM2SZRRKP6EGC7]\n2026-11-28T12:49:31.224Z info  agent.workspace(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882RZYVM2SZRRKP6EGC8]\n2026-11-28T12:49:31.225Z info  agent.agentDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882RZYVM2SZRRKP6EGC9]\n2026-11-28T12:49:31.225Z info  agent.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882S69S7PN9J1G4BMQPM]\n2026-11-28T12:49:31.225Z info  gateway.meter(redis) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882S69S7PN9J1G4BMQPN]\n2026-11-28T12:49:31.225Z info  gateway.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882S69S7PN9J1G4BMQPP]\n2026-11-28T12:49:31.225Z info  testRealm.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8H3882S69S7PN9J1G4BMQPQ]\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240022.882ms\nnot ok 1 - index.test.ts # time=240022.882ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/realm/blong-agent"
-        }
-      ]
-    },
-    {
-      "package": "blong-commander",
-      "path": "realm/blong-commander",
-      "runners": [
-        "tap",
-        "playwright"
-      ],
-      "counts": {
-        "total": 30,
-        "passed": 29,
-        "failed": 1,
-        "flaky": 0,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "explore.play.ts",
-          "test": "kafka-dev — topics and message viewer",
-          "status": "failed",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/9ade7c2d-27e9-4bce-a34f-d7e75dc427d7-attachment.zip"
+          "evidence": "2026-11-28T16:23:44.983Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M8HFGGJM5PT4KFNEFPWZYD4X]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-11-28T16:23:44.983Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M8HFGGJPQ0KZRWN3BCWYAFKD]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-11-28T16:23:44.991Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8HFGGJQ5WQNK0AP7DW290DZ]\n2026-11-28T16:23:44.993Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8HFGGJZQZ7Z5WYRQCG59SNM]\n2026-11-28T16:23:44.993Z warn  registry operation \"stop ports\" took 11337ms [lukaot://t/8d177b73d298 p=01M8HFGGK16KFFG9VA3DVP8PGP]\n  label: stop ports\n  elapsedMs: 11337\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240040.892ms\nnot ok 4 - kafka.test.ts # time=240040.892ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
         }
       ]
     },
@@ -80,25 +50,13 @@
       ],
       "counts": {
         "total": 153,
-        "passed": 151,
+        "passed": 152,
         "failed": 0,
-        "flaky": 2,
+        "flaky": 1,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
-        {
-          "suite": "reference.play.ts › Reference",
-          "test": "edit sport discipline",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/de30d8ce-3702-4601-a2e0-bd867017d88e-attachment.zip"
-        },
         {
           "suite": "portal.play.ts",
           "test": "portal carries the sport menu",
@@ -109,7 +67,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/1220924b-d87b-4de2-b336-8e62a29f5e73-attachment.zip"
+          "trace": "traces/2543d749-6462-4f17-a39d-19185838566a-attachment.zip"
         }
       ]
     }
