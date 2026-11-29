@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-11-29T19:55:47.651Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 731,
+  "commit": "16e7448a010444578d49551300a64b21f8170d1f",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/46300626846",
+  "totals": {
+    "packages": 2,
+    "tests": 3,
+    "failed": 1,
+    "flaky": 2,
+    "newFailures": 2
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-int-adapter",
+      "path": "test/blong-int-adapter",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 189,
+        "passed": 188,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "kafka.test.ts",
+          "test": "blong int-adapter › kafka telemetry burst latency › burstsOfTraffic › Broker: Not leader for partition",
+          "status": "failed",
+          "runner": "tap",
+          "file": "../../core/blong-gogo/src/adapter/impl/kafka/topics.ts",
+          "line": 58,
+          "stack": "<anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n../../common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n",
+          "evidence": "2026-11-29T19:44:28.536Z error kafka.telemetry(kafka) error telemetry.topic.offsets flow=01M8MDC7SAFBEG39NDN6G2762C/kafka telemetry burst latency#0 leg=tel…\nerror  Error: Broker: Not leader for partition\nError: Broker: Not leader for partition\nat <anonymous> (/home/runner/work/blong/blong/core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\nat /home/runner/work/blong/blong/common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n2026-11-29T19:44:28.540Z error Watch flow=01M8MDC7SAFBEG39NDN6G2762C/kafka telemetry burst latency#0 intent=test.kafka.perf step burstsOfTraffic failed: Br…\nstep: burstsOfTraffic\nreason: Broker: Not leader for partition\n# Subtest: burstsOfTraffic\nnot ok 1 - Broker: Not leader for partition\n  ---\n  stack: |\n    <anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n    ../../common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n  at:\n    fileName: ../../core/blong-gogo/src/adapter/impl/kafka/topics.ts\n    lineNumber: 58\n    columnNumber: 41\n    functionName: <anonymous>\n  method:\n    - telemetry.topic.offsets\n    - telemetry.topic.offsets"
+        }
+      ]
+    },
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 153,
+        "passed": 151,
+        "failed": 0,
+        "flaky": 2,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "olympic.play.ts › Olympic",
+          "test": "cleanup sport cycle",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/0954c25b-9fee-4ea8-837f-7180db750d1d-attachment.zip"
+        },
+        {
+          "suite": "reference.play.ts › Reference",
+          "test": "cleanup sport sport",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/642ec831-1e49-4fc5-9a89-9a027b42b103-attachment.zip"
+        }
+      ]
+    }
+  ]
+}

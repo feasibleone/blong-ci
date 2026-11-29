@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T18:16:31.117Z",
+  "generatedAt": "2026-11-29T19:55:47.651Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 730,
-  "commit": "f99b1ae0f7695f825e6160b8111090c499ce482d",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/46290401576",
+  "run": 731,
+  "commit": "16e7448a010444578d49551300a64b21f8170d1f",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/46300626846",
   "totals": {
-    "packages": 4,
-    "tests": 4,
-    "failed": 4,
-    "flaky": 0,
-    "newFailures": 1
+    "packages": 2,
+    "tests": 3,
+    "failed": 1,
+    "flaky": 2,
+    "newFailures": 2
   },
   "allure": "index.html",
   "packages": [
@@ -22,8 +22,8 @@
         "tap"
       ],
       "counts": {
-        "total": 173,
-        "passed": 172,
+        "total": 189,
+        "passed": 188,
         "failed": 1,
         "flaky": 0,
         "skipped": 0,
@@ -32,38 +32,13 @@
       "failures": [
         {
           "suite": "kafka.test.ts",
-          "test": "timeout!",
+          "test": "blong int-adapter › kafka telemetry burst latency › burstsOfTraffic › Broker: Not leader for partition",
           "status": "failed",
           "runner": "tap",
-          "file": "kafka.test.ts",
-          "message": "timeout: the run's own budget expired while this test was still running",
-          "evidence": "2026-11-29T18:02:31.361Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M8M7J31Y4H09D8ZMZZKXQ5MS]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-11-29T18:02:31.363Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M8M7J321TB01MNKAZ6BJP0GV]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-11-29T18:02:32.164Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8M7J323J60V3PEKAJJC84HT]\n2026-11-29T18:02:32.164Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8M7J3V4BW2F7M1EYJ8QAHYH]\n2026-11-29T18:02:32.164Z warn  registry operation \"stop ports\" took 10390ms [lukaot://t/8d177b73d298 p=01M8M7J3V4BW2F7M1EYJ8QAHYJ]\n  label: stop ports\n  elapsedMs: 10390\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240035.769ms\nnot ok 4 - kafka.test.ts # time=240035.769ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
-        }
-      ]
-    },
-    {
-      "package": "blong-sim-tcp",
-      "path": "test/blong-sim-tcp",
-      "runners": [
-        "tap"
-      ],
-      "counts": {
-        "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "flaky": 0,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "index.test.ts",
-          "test": "index.test.ts",
-          "status": "failed",
-          "runner": "tap",
-          "file": "index.test.ts",
-          "message": "test process exited with code 1",
-          "evidence": "# Subtest: index.test.ts\n    2026-11-29T17:50:24.307Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-sim-tcp\n    2026-11-29T17:50:24.812Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-11-29T17:50:25.149Z info  codec.testDispatch(dispatch) event adapter.start [lukaot://t/9f94c3f4e5f8]\n    2026-11-29T17:50:25.150Z info  payshield.payshieldSim(tcp) event adapter.start [lukaot://t/9f94c3f4e5f8]\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=6240.215ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-sim-tcp\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.22.3/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-sim-tcp/index.test.ts\n  exitCode: 1"
+          "file": "../../core/blong-gogo/src/adapter/impl/kafka/topics.ts",
+          "line": 58,
+          "stack": "<anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n../../common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n",
+          "evidence": "2026-11-29T19:44:28.536Z error kafka.telemetry(kafka) error telemetry.topic.offsets flow=01M8MDC7SAFBEG39NDN6G2762C/kafka telemetry burst latency#0 leg=tel…\nerror  Error: Broker: Not leader for partition\nError: Broker: Not leader for partition\nat <anonymous> (/home/runner/work/blong/blong/core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\nat /home/runner/work/blong/blong/common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n2026-11-29T19:44:28.540Z error Watch flow=01M8MDC7SAFBEG39NDN6G2762C/kafka telemetry burst latency#0 intent=test.kafka.perf step burstsOfTraffic failed: Br…\nstep: burstsOfTraffic\nreason: Broker: Not leader for partition\n# Subtest: burstsOfTraffic\nnot ok 1 - Broker: Not leader for partition\n  ---\n  stack: |\n    <anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n    ../../common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n  at:\n    fileName: ../../core/blong-gogo/src/adapter/impl/kafka/topics.ts\n    lineNumber: 58\n    columnNumber: 41\n    functionName: <anonymous>\n  method:\n    - telemetry.topic.offsets\n    - telemetry.topic.offsets"
         }
       ]
     },
@@ -76,50 +51,36 @@
       ],
       "counts": {
         "total": 153,
-        "passed": 152,
-        "failed": 1,
-        "flaky": 0,
+        "passed": 151,
+        "failed": 0,
+        "flaky": 2,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "portal.play.ts",
-          "test": "portal carries the sport menu",
-          "status": "failed",
+          "suite": "olympic.play.ts › Olympic",
+          "test": "cleanup sport cycle",
+          "status": "flaky",
           "runner": "playwright",
           "history": {
             "kind": "new",
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/c6e98ac6-44f3-4753-8a39-d5b6e6e5edc9-attachment.zip"
-        }
-      ]
-    },
-    {
-      "package": "framework",
-      "path": "test/framework",
-      "runners": [
-        "tap"
-      ],
-      "counts": {
-        "total": 3,
-        "passed": 2,
-        "failed": 1,
-        "flaky": 0,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
+          "trace": "traces/0954c25b-9fee-4ea8-837f-7180db750d1d-attachment.zip"
+        },
         {
-          "suite": "index.test.ts",
-          "test": "index.test.ts",
-          "status": "failed",
-          "runner": "tap",
-          "file": "index.test.ts",
-          "message": "test process exited with code 1",
-          "evidence": "    2026-11-29T17:44:49.784Z warn  browser operation \"start codec\" took 1172ms [lukaot://t/e819127059e3]\n      label: start codec\n      elapsedMs: 1172\n      progress: {\"done\":1,\"total\":1}\n    2026-11-29T17:44:50.940Z info  codec.testDispatch(dispatch) event adapter.start [lukaot://t/9f94c3f4e5f8]\n    2026-11-29T17:44:50.952Z info  login.loginDispatch(dispatch) event adapter.start [lukaot://r/01M8M6HQG80HJKKYM9NKRKBFZQ lukaot://t/9f94c3f4e5f8]\n    2026-11-29T17:44:50.954Z info  openapi.openapi(openapi) event adapter.start [lukaot://t/9f94c3f4e5f8]\n    2026-11-29T17:44:50.956Z info  access.dispatch(dispatch) event adapter.start [lukaot://t/9f94c3f4e5f8]\n    2026-11-29T17:44:50.957Z info  ctp.server(tcp) event adapter.start [lukaot://t/9f94c3f4e5f8]\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=11449.87ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/framework\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.22.3/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/framework/index.test.ts\n  exitCode: 1"
+          "suite": "reference.play.ts › Reference",
+          "test": "cleanup sport sport",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/642ec831-1e49-4fc5-9a89-9a027b42b103-attachment.zip"
         }
       ]
     }
