@@ -1,43 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T22:05:24.819Z",
+  "generatedAt": "2026-11-30T08:40:14.993Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 732,
-  "commit": "35db4f84aeaf7f8035f1d79e851c1749a66a5caf",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/46312414918",
+  "run": 733,
+  "commit": "fd1f4167156c29bd050ab6c9342a0f5526643ce4",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/46379454814",
   "totals": {
     "packages": 2,
-    "tests": 2,
-    "failed": 1,
-    "flaky": 1,
-    "newFailures": 1
+    "tests": 4,
+    "failed": 0,
+    "flaky": 4,
+    "newFailures": 3
   },
   "allure": "index.html",
   "packages": [
     {
-      "package": "blong-int-adapter",
-      "path": "test/blong-int-adapter",
+      "package": "blong-party",
+      "path": "realm/blong-party",
       "runners": [
-        "tap"
+        "tap",
+        "playwright"
       ],
       "counts": {
-        "total": 173,
-        "passed": 172,
-        "failed": 1,
-        "flaky": 0,
+        "total": 109,
+        "passed": 108,
+        "failed": 0,
+        "flaky": 1,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "kafka.test.ts",
-          "test": "timeout!",
-          "status": "failed",
-          "runner": "tap",
-          "file": "kafka.test.ts",
-          "message": "timeout: the run's own budget expired while this test was still running",
-          "evidence": "2026-11-29T21:53:36.220Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M8MMS6YTMGC9WWFX3QDVPSGX]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-11-29T21:53:36.221Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M8MMS6YWX3HE1ADNPN8DJP41]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-11-29T21:53:36.229Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8MMS6YXMVMP2HBY0WCSVPQE]\n2026-11-29T21:53:36.230Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8MMS6Z5RR4KV1N819TW3X46]\n2026-11-29T21:53:36.230Z warn  registry operation \"stop ports\" took 9663ms [lukaot://t/8d177b73d298 p=01M8MMS6Z6ZTX9G2M7P81A4AF7]\n  label: stop ports\n  elapsedMs: 9663\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240035.402ms\nnot ok 4 - kafka.test.ts # time=240035.402ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
+          "suite": "profile.play.ts › Party user profile",
+          "test": "shows personal details and allows editing the profile and password",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/3e416f09-5417-4cbd-ac99-abb4594717c6-attachment.zip"
         }
       ]
     },
@@ -50,16 +54,16 @@
       ],
       "counts": {
         "total": 153,
-        "passed": 152,
+        "passed": 150,
         "failed": 0,
-        "flaky": 1,
+        "flaky": 3,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "bgModels.play.ts",
-          "test": "bg create affiliation +5 (empty form)",
+          "suite": "documentFile.play.ts › Sport document file",
+          "test": "attaches a PDF, serves it back, and removes it",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -67,7 +71,31 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/cc88700c-b311-4219-938e-a7ee18152f30-attachment.zip"
+          "trace": "traces/a1cd76ce-a292-41eb-9233-cc35b23cfc03-attachment.zip"
+        },
+        {
+          "suite": "records.play.ts › Documents and awards",
+          "test": "create sport document",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/937f5836-f47d-4cbf-ba96-32d84a4ccd60-attachment.zip"
+        },
+        {
+          "suite": "portal.play.ts",
+          "test": "portal carries the sport menu",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "intermittent",
+            "runs": 5,
+            "failedRuns": 1
+          },
+          "trace": "traces/105f0e7c-5b44-448a-a1ce-295ccff8d9f5-attachment.zip"
         }
       ]
     }

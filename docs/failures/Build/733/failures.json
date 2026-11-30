@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-11-30T08:40:14.993Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 733,
+  "commit": "fd1f4167156c29bd050ab6c9342a0f5526643ce4",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/46379454814",
+  "totals": {
+    "packages": 2,
+    "tests": 4,
+    "failed": 0,
+    "flaky": 4,
+    "newFailures": 3
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-party",
+      "path": "realm/blong-party",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 109,
+        "passed": 108,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "profile.play.ts › Party user profile",
+          "test": "shows personal details and allows editing the profile and password",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/3e416f09-5417-4cbd-ac99-abb4594717c6-attachment.zip"
+        }
+      ]
+    },
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 153,
+        "passed": 150,
+        "failed": 0,
+        "flaky": 3,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "documentFile.play.ts › Sport document file",
+          "test": "attaches a PDF, serves it back, and removes it",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/a1cd76ce-a292-41eb-9233-cc35b23cfc03-attachment.zip"
+        },
+        {
+          "suite": "records.play.ts › Documents and awards",
+          "test": "create sport document",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/937f5836-f47d-4cbf-ba96-32d84a4ccd60-attachment.zip"
+        },
+        {
+          "suite": "portal.play.ts",
+          "test": "portal carries the sport menu",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "intermittent",
+            "runs": 5,
+            "failedRuns": 1
+          },
+          "trace": "traces/105f0e7c-5b44-448a-a1ce-295ccff8d9f5-attachment.zip"
+        }
+      ]
+    }
+  ]
+}
