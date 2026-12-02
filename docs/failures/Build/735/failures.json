@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-02T15:47:57.779Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 735,
+  "commit": "35de6f3f2d804b2697e376ed8c0e80319585cb70",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/46910501333",
+  "totals": {
+    "packages": 1,
+    "tests": 1,
+    "failed": 1,
+    "flaky": 0,
+    "newFailures": 0
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-browser",
+      "path": "core/blong-browser",
+      "runners": [
+        "vitest"
+      ],
+      "counts": {
+        "total": 876,
+        "passed": 875,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "core/blong-browser/src/browserBundle.test.ts",
+          "test": "browser bundle › needs no unexpected node builtin",
+          "status": "failed",
+          "runner": "vitest",
+          "file": "core/blong-browser/src/browserBundle.test.ts",
+          "message": "AssertionError: a browser build needed node builtins; fix the import, or add the pair to ALLOWED_BUILTINS with a reason: expected [ …(109) ] to deeply equal []\n    at /home/runner/work/blong/blong/core/blong-browser/src/browserBundle.test.ts:283:11\n    at file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@vitest+runner@4.1.5/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11\n    at file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@vitest+runner@4.1.5/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26\n    at file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@vitest+runner@4.1.5/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@vitest+runner@4.1.5/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)\n    at file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@vitest+runner@4.1.5/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20\n    at new Promise (<anonymous>)\n    at runWithTimeout (file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@vitest+runner@4.1.5/node_modules/@vitest/runner/dist/chunk-artifact.js:2272:10)\n    at file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@vitest+runner@4.1.5/node_modules/@vitest/runner/dist/chunk-artifact.js:2955:64"
+        }
+      ]
+    }
+  ]
+}
