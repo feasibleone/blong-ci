@@ -1,0 +1,29 @@
+{
+  "package": "blong-browser",
+  "status": "passed",
+  "counts": {
+    "total": 877,
+    "passed": 877,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 61903,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "vitest",
+      "status": "passed",
+      "counts": {
+        "total": 877,
+        "passed": 877,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 61903
+    }
+  ]
+}
