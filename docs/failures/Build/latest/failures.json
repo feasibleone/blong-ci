@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T12:51:19.757Z",
+  "generatedAt": "2026-12-03T21:55:35.279Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 739,
-  "commit": "5ce9d1a181493b7e09b99dc7bf4878b9cf7802ad",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/47102996836",
+  "run": 740,
+  "commit": "e0af27e6efb224a08d74881b6ff3378aad7361d7",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/47206215614",
   "totals": {
-    "packages": 3,
-    "tests": 4,
-    "failed": 2,
-    "flaky": 2,
-    "newFailures": 3
+    "packages": 2,
+    "tests": 3,
+    "failed": 3,
+    "flaky": 0,
+    "newFailures": 0
   },
   "allure": "index.html",
   "packages": [
@@ -22,9 +22,9 @@
         "tap"
       ],
       "counts": {
-        "total": 321,
-        "passed": 320,
-        "failed": 1,
+        "total": 216,
+        "passed": 214,
+        "failed": 2,
         "flaky": 0,
         "skipped": 0,
         "todo": 0
@@ -37,79 +37,44 @@
           "runner": "tap",
           "file": "test/lukaot.reach.test.ts",
           "message": "test process exited with code 1",
-          "evidence": "          at async TestContext.<anonymous> (/home/runner/work/blong/blong/core/blong-chain/executor.ts:1174:17)\n          at async Test.run (node:internal/test_runner/test:1409:7)\n          at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {\n        generatedMessage: false,\n        code: 'ERR_ASSERTION',\n        actual: false,\n        expected: true,\n        operator: '==',\n        diff: 'simple'\n      }\nnot ok 14 - test/lukaot.reach.test.ts # time=19498.863ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-agent\n  externalID: test/lukaot.reach.test.ts\n  command: /opt/hostedtoolcache/node/24.22.3/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-agent/test/lukaot.reach.test.ts\n  jobId: 0"
-        }
-      ]
-    },
-    {
-      "package": "blong-sport",
-      "path": "realm/blong-sport",
-      "runners": [
-        "tap",
-        "playwright"
-      ],
-      "counts": {
-        "total": 155,
-        "passed": 153,
-        "failed": 1,
-        "flaky": 1,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "portal.play.ts",
-          "test": "portal carries the sport menu",
-          "status": "failed",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/8dd6528d-fb91-4614-91b9-60554a580280-attachment.zip"
+          "evidence": "    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-agent/test/lukaot.reach.test.ts\n  jobId: 0\n  exitCode: 1\n  signal: null\n  ...\n\nnot ok 12 - timeout!\n  ---\n  expired: index.test.ts\n  ...\n\n# ERROR: incomplete statements coverage (49.36%)\n# ERROR: incomplete branches coverage (87.15%)\n# ERROR: incomplete functions coverage (34.46%)\n# ERROR: incomplete lines coverage (49.36%)\n# { total: 217, pass: 214, fail: 3 }\n# time=123924.326ms"
         },
         {
-          "suite": "documentFile.play.ts › Sport document file",
-          "test": "attaches a PDF, serves it back, and removes it",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/a767ec8d-228e-483d-b901-33b064e967c0-attachment.zip"
+          "suite": "index.test.ts",
+          "test": "timeout!",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "timeout: the run's own budget expired while this test was still running",
+          "evidence": "  writeDropped: 1389\n2026-12-03T21:52:06.535Z info  gateway.meter(redis) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8YY9BC7B5HFQKMRR7SB47FR]\n  writeDropped: 1389\n2026-12-03T21:52:06.536Z info  gateway.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8YY9BC7B5HFQKMRR7SB47FS]\n  writeDropped: 1389\n2026-12-03T21:52:06.536Z info  testRealm.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M8YY9BC883MCMFCPRZSA2TEH]\n  writeDropped: 1389\n2026-12-03T21:52:06.537Z info  ticket.githubWebhook(githubWebhook) event adapter.disconnected [lukaot://t/138199503b3d]\n  connection: {\"requests\":{},\"waiting\":{}}\n  writeDropped: 1389\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=120033.593ms\nnot ok 1 - index.test.ts # time=120033.593ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/realm/blong-agent"
         }
       ]
     },
     {
-      "package": "blong-party",
-      "path": "realm/blong-party",
+      "package": "blong-dev",
+      "path": "tools/blong-dev",
       "runners": [
-        "tap",
-        "playwright"
+        "tap"
       ],
       "counts": {
-        "total": 109,
-        "passed": 108,
-        "failed": 0,
-        "flaky": 1,
-        "skipped": 0,
+        "total": 2130,
+        "passed": 2127,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 2,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "profile.play.ts › Party user profile",
-          "test": "shows personal details and allows editing the profile and password",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/92d96ea4-ff12-42be-8764-812aad429505-attachment.zip"
+          "suite": "src/repo/runtimeImportGuard.test.ts",
+          "test": "no realm, suite or demo source imports the runtime › the runtime is a binary, not a dependency — reach a helper through the package a realm may import (`@feasibleone/blong/…`), and keep the reasoning in memory",
+          "status": "failed",
+          "runner": "tap",
+          "file": "src/repo/runtimeImportGuard.test.ts",
+          "line": 99,
+          "message": "--- expected\n+++ actual\n@@ -1,1 +1,3 @@\n-Array []\n+Array [\n+  \"realm/blong-agent/probe.ts:1\",\n+]",
+          "stack": "Test.<anonymous> (src/repo/runtimeImportGuard.test.ts:99:7)\nsrc/repo/runtimeImportGuard.test.ts:92:1\n",
+          "evidence": "1..1\nok 2 - the guard reports a package’s source ignored by the root file, not by its own # time=22.54ms\n\n1..2\n# time=94.959ms\nok 51 - src/repo/ignoredSourceGuard.test.ts # time=94.959ms\n\n# Subtest: src/repo/runtimeImportGuard.test.ts\n# Subtest: no realm, suite or demo source imports the runtime\nok 1 - the repository root is above the working directory\nnot ok 2 - the runtime is a binary, not a dependency — reach a helper through the package a realm may import (`@feasibleone/blong/…`), and keep the rea…\n  ---\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,3 @@\n    -Array []\n    +Array [\n    +  \"realm/blong-agent/probe.ts:1\",\n    +]\n  at:\n    fileName: src/repo/runtimeImportGuard.test.ts\n    lineNumber: 99"
         }
       ]
     }
