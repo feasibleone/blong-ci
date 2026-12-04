@@ -1,46 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T23:05:51.215Z",
+  "generatedAt": "2026-12-04T09:01:05.265Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 741,
-  "commit": "56cbcef0563b164f8518512fc0058f57547711a8",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/47217541105",
+  "run": 742,
+  "commit": "5fd48b5892dfa06f118b5baa761678283e3bb9d8",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/47296383106",
   "totals": {
-    "packages": 2,
+    "packages": 1,
     "tests": 2,
-    "failed": 1,
-    "flaky": 1,
-    "newFailures": 1
+    "failed": 0,
+    "flaky": 2,
+    "newFailures": 2
   },
   "allure": "index.html",
   "packages": [
-    {
-      "package": "blong-agent",
-      "path": "realm/blong-agent",
-      "runners": [
-        "tap"
-      ],
-      "counts": {
-        "total": 263,
-        "passed": 262,
-        "failed": 1,
-        "flaky": 0,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "test/lukaot.reach.test.ts",
-          "test": "test/lukaot.reach.test.ts",
-          "status": "failed",
-          "runner": "tap",
-          "file": "test/lukaot.reach.test.ts",
-          "message": "test process exited with code 1",
-          "evidence": "          at async TestContext.<anonymous> (/home/runner/work/blong/blong/core/blong-chain/executor.ts:1174:17)\n          at async Test.run (node:internal/test_runner/test:1409:7)\n          at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {\n        generatedMessage: false,\n        code: 'ERR_ASSERTION',\n        actual: false,\n        expected: true,\n        operator: '==',\n        diff: 'simple'\n      }\nnot ok 11 - test/lukaot.reach.test.ts # time=22745.775ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-agent\n  externalID: test/lukaot.reach.test.ts\n  command: /opt/hostedtoolcache/node/24.22.3/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-agent/test/lukaot.reach.test.ts\n  jobId: 0"
-        }
-      ]
-    },
     {
       "package": "blong-sport",
       "path": "realm/blong-sport",
@@ -50,16 +24,16 @@
       ],
       "counts": {
         "total": 155,
-        "passed": 154,
+        "passed": 153,
         "failed": 0,
-        "flaky": 1,
+        "flaky": 2,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "bgModels.play.ts",
-          "test": "open sport.affiliation.browse +5",
+          "suite": "deletion.play.ts › Deletion modes",
+          "test": "block: a classifier other records point at is refused with the counts",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -67,7 +41,19 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/1ebb7b93-b3f6-48b2-a229-9672d56784ab-attachment.zip"
+          "trace": "traces/40d0ce6f-4b9a-4bca-a358-84f8c50afcb8-attachment.zip"
+        },
+        {
+          "suite": "portal.play.ts",
+          "test": "portal carries the sport menu",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/6a2db9ee-44f1-4125-abc2-9c6f7554b8ea-attachment.zip"
         }
       ]
     }
