@@ -1,46 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T18:32:13.370Z",
+  "generatedAt": "2026-12-05T12:39:36.872Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 746,
-  "commit": "b9c5ef7b04b3761b1db9b77aa2c4dade60f4c7ea",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/47391547727",
+  "run": 747,
+  "commit": "b1eaff00b43f7df16c9b44e55f6d1d18e1687f15",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/47518046931",
   "totals": {
     "packages": 2,
-    "tests": 3,
-    "failed": 1,
+    "tests": 4,
+    "failed": 2,
     "flaky": 2,
-    "newFailures": 2
+    "newFailures": 4
   },
   "allure": "index.html",
   "packages": [
-    {
-      "package": "blong-int-adapter",
-      "path": "test/blong-int-adapter",
-      "runners": [
-        "tap"
-      ],
-      "counts": {
-        "total": 173,
-        "passed": 172,
-        "failed": 1,
-        "flaky": 0,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "kafka.test.ts",
-          "test": "timeout!",
-          "status": "failed",
-          "runner": "tap",
-          "file": "kafka.test.ts",
-          "message": "timeout: the run's own budget expired while this test was still running",
-          "evidence": "2026-12-04T18:19:14.302Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M914G9FSNEZ0Y9ZWDHKF6WY7]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-04T18:19:14.302Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M914G9FY6HDVMD1JM1YX9KDT]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-04T18:19:14.890Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M914G9FY6HDVMD1JM1YX9KDV]\n2026-12-04T18:19:14.891Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M914GA2AT0V9174F6X6SJXCK]\n2026-12-04T18:19:14.891Z warn  registry operation \"stop ports\" took 9520ms [lukaot://t/8d177b73d298 p=01M914GA2BXWY7WDGKEZVAWGHN]\n  label: stop ports\n  elapsedMs: 9520\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240024.071ms\nnot ok 4 - kafka.test.ts # time=240024.071ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
-        }
-      ]
-    },
     {
       "package": "blong-sport",
       "path": "realm/blong-sport",
@@ -50,28 +24,40 @@
       ],
       "counts": {
         "total": 154,
-        "passed": 152,
-        "failed": 0,
-        "flaky": 2,
+        "passed": 151,
+        "failed": 2,
+        "flaky": 1,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "documentFile.play.ts › Sport document file",
-          "test": "attaches a PDF, serves it back, and removes it",
-          "status": "flaky",
+          "suite": "people.play.ts › People",
+          "test": "browse sport athlete",
+          "status": "failed",
           "runner": "playwright",
           "history": {
             "kind": "new",
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/cd26b221-a388-4b68-bb89-d2ecf811a830-attachment.zip"
+          "trace": "traces/079f9a78-e16e-4001-b130-e4d2b631fb3a-attachment.zip"
         },
         {
-          "suite": "portal.play.ts",
-          "test": "portal carries the sport menu",
+          "suite": "photo.play.ts › Sport athlete photograph",
+          "test": "chooses a photo in the dialog and keeps it",
+          "status": "failed",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/9ff13097-9fd9-42cf-b6de-6c4e2485364b-attachment.zip"
+        },
+        {
+          "suite": "reference.play.ts › Reference",
+          "test": "cleanup sport discipline",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -79,7 +65,37 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/2d94d6f0-73ba-4967-be09-b2b8e34c6235-attachment.zip"
+          "trace": "traces/538d9fe5-1c9c-46a8-9fbc-a5fe909441ad-attachment.zip"
+        }
+      ]
+    },
+    {
+      "package": "blong-party",
+      "path": "realm/blong-party",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 109,
+        "passed": 108,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "profile.play.ts › Party user profile",
+          "test": "shows personal details and allows editing the profile and password",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/44bdd8b4-e936-4d78-84aa-b432f14b6425-attachment.zip"
         }
       ]
     }
