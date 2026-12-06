@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T12:03:50.202Z",
+  "generatedAt": "2026-12-06T13:08:36.426Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 749,
-  "commit": "31115c5afb9db774262453ae1be282fbf7d202fd",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/47643372103",
+  "run": 750,
+  "commit": "0063ba966c23606170bb36e93f987710dcbfd004",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/47650219008",
   "totals": {
     "packages": 1,
     "tests": 1,
@@ -37,7 +37,7 @@
           "runner": "tap",
           "file": "index.test.ts",
           "message": "test process exited with code 1",
-          "evidence": "          at async Test.run (node:internal/test_runner/test:1409:7)\n          at async TestExecutor.runInScope (/home/runner/work/blong/blong/core/blong-chain/executor.ts:1172:13)\n          at async file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/p-queue@9.1.0/node_modules/p-queue/dist/index.js:394:36 {\n        generatedMessage: false,\n        code: 'ERR_ASSERTION',\n        actual: '01M95KF9K6C6ENTBRZ9F3PFTBM',\n        expected: '01M95KF9K6C6ENTBRZ9F3PFTBM',\n        operator: '!=',\n        diff: 'simple'\n      }\nnot ok 1 - index.test.ts # time=38891.444ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-agent\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.22.3/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-agent/index.test.ts\n  jobId: 1"
+          "evidence": "    ✖ anAnswerResumesASuspendedSessionExactlyOnce (32.405834ms)\n      agentCheckpointMissing: Session fdb1fe5e-4c4e-460a-a39b-8dd400c57190 has no checkpoint to resume from\n          at handler (/home/runner/work/blong/blong/core/blong-gogo/src/error.ts:194:35)\n          at AdapterBase.agentSessionResume (/home/runner/work/blong/blong/realm/blong-agent/orchestrator/session/agentSessionResume.ts:73:41)\n          at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n          at async AdapterBase.agentAnswerReceive (/home/runner/work/blong/blong/realm/blong-agent/orchestrator/answer/agentAnswerReceive.ts:112:30)\n          at async answered (/home/runner/work/blong/blong/core/blong-gogo/src/AdapterBase.ts:510:32)\n          at async exec (/home/runner/work/blong/blong/core/blong-gogo/src/loop.ts:347:24)\n          at async <anonymous> (/home/runner/work/blong/blong/core/blong-gogo/src/loop.ts:50:27)\n          at async file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/p-queue@9.1.0/node_modules/p-queue/dist/index.js:394:36 {\n        sessionId: 'fdb1fe5e-4c4e-460a-a39b-8dd400c57190',\n        statusCode: 409,\n        type: 'agentCheckpointMissing',\n        method: [ 'agent.answer.receive', 'agent.answer.receive' ]\n      }\nnot ok 1 - index.test.ts # time=24905.275ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-agent\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.22.3/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-agent/index.test.ts\n  jobId: 1"
         }
       ]
     }
