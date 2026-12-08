@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T15:47:33.414Z",
+  "generatedAt": "2026-12-08T20:36:28.352Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 752,
-  "commit": "b72dd1db5b93a233d0f45dfe32f4198b3b5b667f",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/48089355961",
+  "run": 753,
+  "commit": "05e0495effba19bf5ff38b2df429170250e418ec",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/48149508020",
   "totals": {
     "packages": 2,
     "tests": 2,
@@ -37,7 +37,7 @@
           "runner": "tap",
           "file": "kafka.test.ts",
           "message": "timeout: the run's own budget expired while this test was still running",
-          "evidence": "2026-12-08T15:34:46.415Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9B4P0WAFFHG1H0N274H3K0H]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-08T15:34:46.415Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9B4P0WE4RDQJVTD1NFJ8F6G]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-08T15:34:47.070Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9B4P0WFTNHXF4HQMNR90ESN]\n2026-12-08T15:34:47.070Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9B4P1GXJC4KWZ9P4TG9EWRS]\n2026-12-08T15:34:47.070Z warn  registry operation \"stop ports\" took 10250ms [lukaot://t/8d177b73d298 p=01M9B4P1GYEX88VXGCRAQ01CDY]\n  label: stop ports\n  elapsedMs: 10250\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240019.813ms\nnot ok 4 - kafka.test.ts # time=240019.813ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
+          "evidence": "2026-12-08T20:26:45.283Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9BNCN52GDR0CXY7BA0VVM6P]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-08T20:26:45.284Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9BNCN53CKB26K58F1R787KJ]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-08T20:26:46.026Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9BNCN54X0F54ADD89Z57WAA]\n2026-12-08T20:26:46.026Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9BNCNWAG85A6CAFFEXQFFGY]\n2026-12-08T20:26:46.026Z warn  registry operation \"stop ports\" took 9677ms [lukaot://t/8d177b73d298 p=01M9BNCNWAG85A6CAFFEXQFFGZ]\n  label: stop ports\n  elapsedMs: 9677\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240032.231ms\nnot ok 4 - kafka.test.ts # time=240032.231ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
         }
       ]
     },
@@ -58,8 +58,8 @@
       },
       "failures": [
         {
-          "suite": "records.play.ts › Documents and awards",
-          "test": "browse sport document",
+          "suite": "reference.play.ts › Reference",
+          "test": "cleanup sport discipline",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -67,7 +67,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/73e4dfb0-2357-40fb-8ab5-98fd0b054bdc-attachment.zip"
+          "trace": "traces/fed1953b-9c74-4642-b8ff-79baa8b91412-attachment.zip"
         }
       ]
     }
