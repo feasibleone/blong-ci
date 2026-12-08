@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T14:00:44.547Z",
+  "generatedAt": "2026-12-08T15:47:33.414Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 751,
-  "commit": "dfdcb1553118a461b86a66af53712b156164b080",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/47654306530",
+  "run": 752,
+  "commit": "b72dd1db5b93a233d0f45dfe32f4198b3b5b667f",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/48089355961",
   "totals": {
     "packages": 2,
-    "tests": 4,
+    "tests": 2,
     "failed": 1,
-    "flaky": 3,
-    "newFailures": 3
+    "flaky": 1,
+    "newFailures": 1
   },
   "allure": "index.html",
   "packages": [
@@ -37,7 +37,7 @@
           "runner": "tap",
           "file": "kafka.test.ts",
           "message": "timeout: the run's own budget expired while this test was still running",
-          "evidence": "2026-12-06T13:46:05.335Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M95SNJMPWJXJWSG1HG757514]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-06T13:46:05.336Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M95SNJMQ099J842VPHVESA4C]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-06T13:46:05.738Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M95SNJMR5P3TDTSEM6HNFFED]\n2026-12-06T13:46:05.739Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M95SNK1AEEPYMK3RCSP9YDN1]\n2026-12-06T13:46:05.739Z warn  registry operation \"stop ports\" took 9468ms [lukaot://t/8d177b73d298 p=01M95SNK1BBJ062QZNT9MRADXS]\n  label: stop ports\n  elapsedMs: 9468\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240056.73ms\nnot ok 4 - kafka.test.ts # time=240056.73ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
+          "evidence": "2026-12-08T15:34:46.415Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9B4P0WAFFHG1H0N274H3K0H]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-08T15:34:46.415Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9B4P0WE4RDQJVTD1NFJ8F6G]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-08T15:34:47.070Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9B4P0WFTNHXF4HQMNR90ESN]\n2026-12-08T15:34:47.070Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9B4P1GXJC4KWZ9P4TG9EWRS]\n2026-12-08T15:34:47.070Z warn  registry operation \"stop ports\" took 10250ms [lukaot://t/8d177b73d298 p=01M9B4P1GYEX88VXGCRAQ01CDY]\n  label: stop ports\n  elapsedMs: 10250\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240019.813ms\nnot ok 4 - kafka.test.ts # time=240019.813ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
         }
       ]
     },
@@ -50,16 +50,16 @@
       ],
       "counts": {
         "total": 154,
-        "passed": 151,
+        "passed": 153,
         "failed": 0,
-        "flaky": 3,
+        "flaky": 1,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "reference.play.ts › Reference",
-          "test": "cleanup sport discipline",
+          "suite": "records.play.ts › Documents and awards",
+          "test": "browse sport document",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -67,31 +67,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/58e27762-d66d-44a5-a7dd-e246047606e2-attachment.zip"
-        },
-        {
-          "suite": "reference.play.ts › Reference",
-          "test": "edit sport discipline",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/5e587496-f91f-447c-b572-fdb872851ceb-attachment.zip"
-        },
-        {
-          "suite": "olympic.play.ts › Olympic",
-          "test": "edit sport qualification",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/e8fe1c77-de68-4969-9b11-b8aba767a64b-attachment.zip"
+          "trace": "traces/73e4dfb0-2357-40fb-8ab5-98fd0b054bdc-attachment.zip"
         }
       ]
     }
