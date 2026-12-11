@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-11T14:21:31.152Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 762,
+  "commit": "3aa68173fdc1c0c195aff016d267360ab3cc6680",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/48786751607",
+  "totals": {
+    "packages": 2,
+    "tests": 2,
+    "failed": 0,
+    "flaky": 2,
+    "newFailures": 2
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-commander",
+      "path": "realm/blong-commander",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 30,
+        "passed": 29,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "observedBranchList.play.ts",
+          "test": "the orchestrator dispatch is drawn with its milestones and its outgoing leg",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/7a3e784a-64f3-4298-acb3-22a4e69db2d2-attachment.zip"
+        }
+      ]
+    },
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 154,
+        "passed": 153,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "portal.play.ts",
+          "test": "portal carries the sport menu",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/5a281cc5-b406-42a9-abc6-c1a37ae4f9d5-attachment.zip"
+        }
+      ]
+    }
+  ]
+}
