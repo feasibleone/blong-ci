@@ -1,20 +1,46 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T15:59:45.735Z",
+  "generatedAt": "2026-12-11T12:28:27.902Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 760,
-  "commit": "1eb4dc532f516118fda5bb4eadf35907f716b773",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/48578807097",
+  "run": 761,
+  "commit": "a28fe09c87632f3c9512239b2a7a44d01faac764",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/48777201627",
   "totals": {
-    "packages": 2,
-    "tests": 3,
-    "failed": 3,
-    "flaky": 0,
-    "newFailures": 0
+    "packages": 4,
+    "tests": 6,
+    "failed": 4,
+    "flaky": 2,
+    "newFailures": 2
   },
   "allure": "index.html",
   "packages": [
+    {
+      "package": "blong-agent",
+      "path": "realm/blong-agent",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 283,
+        "passed": 282,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "timeout!",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "timeout: the run's own budget expired while this test was still running",
+          "evidence": "  writeDropped: 2015\n2026-12-11T12:23:50.083Z info  gateway.meter(redis) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9JGYJ23N13V1J4WWNFNCMBR]\n  writeDropped: 2015\n2026-12-11T12:23:50.083Z info  gateway.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9JGYJ23N13V1J4WWNFNCMBS]\n  writeDropped: 2015\n2026-12-11T12:23:50.083Z info  testRealm.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9JGYJ23N13V1J4WWNFNCMBT]\n  writeDropped: 2015\n2026-12-11T12:23:50.086Z info  ticket.githubWebhook(githubWebhook) event adapter.disconnected [lukaot://t/138199503b3d]\n  connection: {\"requests\":{},\"waiting\":{}}\n  writeDropped: 2015\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=120017.215ms\nnot ok 1 - index.test.ts # time=120017.215ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/realm/blong-agent"
+        }
+      ]
+    },
     {
       "package": "blong-int-adapter",
       "path": "test/blong-int-adapter",
@@ -37,7 +63,7 @@
           "runner": "tap",
           "file": "mysql.test.ts",
           "message": "test process exited with code 1",
-          "evidence": "    ok 1 - blong int-adapter # time=469.877ms\n\n    2026-12-10T15:44:43.918Z info  codec.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a]\n    2026-12-10T15:44:43.918Z info  core.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9GA1PCEJ8RPE0RPVA6K4FFS]\n    2026-12-10T15:44:43.919Z info  s3.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9GA1PCEJ8RPE0RPVA6K4FFT]\n    2026-12-10T15:44:43.919Z info  s3.storage(s3) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9GA1PCFH76BGH4ZB9SWNRB4]\n    1..1\n    # time=2570.296ms\nok 9 - s3.test.ts # time=2570.296ms\n\nnot ok 10 - timeout!\n  ---\n  expired: kafka.test.ts\n  ...\n\n# ERROR: incomplete statements coverage (81.65%)\n# ERROR: incomplete branches coverage (88.28%)\n# ERROR: incomplete functions coverage (91.25%)\n# ERROR: incomplete lines coverage (81.65%)\n# { total: 135, pass: 132, fail: 3 }\n# time=254010.15ms"
+          "evidence": "    ok 1 - blong int-adapter # time=348.766ms\n\n    2026-12-11T12:16:17.969Z info  codec.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a]\n    2026-12-11T12:16:17.969Z info  core.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9JGGRHHYHKDXHSJ3SF68N1K]\n    2026-12-11T12:16:17.969Z info  s3.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9JGGRHHYHKDXHSJ3SF68N1M]\n    2026-12-11T12:16:17.970Z info  s3.storage(s3) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9JGGRHHYHKDXHSJ3SF68N1N]\n    1..1\n    # time=1841.237ms\nok 9 - s3.test.ts # time=1841.237ms\n\nnot ok 10 - timeout!\n  ---\n  expired: kafka.test.ts\n  ...\n\n# ERROR: incomplete statements coverage (81.65%)\n# ERROR: incomplete branches coverage (88.28%)\n# ERROR: incomplete functions coverage (91.25%)\n# ERROR: incomplete lines coverage (81.65%)\n# { total: 135, pass: 132, fail: 3 }\n# time=250773.527ms"
         },
         {
           "suite": "kafka.test.ts",
@@ -46,7 +72,7 @@
           "runner": "tap",
           "file": "kafka.test.ts",
           "message": "timeout: the run's own budget expired while this test was still running",
-          "evidence": "2026-12-10T15:45:07.899Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9GA2DSSJHD1KTRZE4A8N569]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-10T15:45:07.899Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9GA2DSV1J6BF6CNJHNAHPG6]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-10T15:45:08.536Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9GA2DSV1J6BF6CNJHNAHPG7]\n2026-12-10T15:45:08.536Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9GA2EDRQH4P49KTZRMREE8E]\n2026-12-10T15:45:08.537Z warn  registry operation \"stop ports\" took 9913ms [lukaot://t/8d177b73d298 p=01M9GA2EDRQH4P49KTZRMREE8F]\n  label: stop ports\n  elapsedMs: 9913\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240035.15ms\nnot ok 4 - kafka.test.ts # time=240035.15ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
+          "evidence": "2026-12-11T12:16:47.011Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9JGHMX18CWQ90JBMHT9R15S]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-11T12:16:47.011Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01M9JGHMX3PY4XXS76AKF39BHF]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-11T12:16:47.606Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9JGHMX3PY4XXS76AKF39BHG]\n2026-12-11T12:16:47.607Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01M9JGHNFPM6T5JQPGQYQ5PG2M]\n2026-12-11T12:16:47.607Z warn  registry operation \"stop ports\" took 9869ms [lukaot://t/8d177b73d298 p=01M9JGHNFQZT2P836YJ3JB78BS]\n  label: stop ports\n  elapsedMs: 9869\n  progress: {\"done\":6,\"total\":6}\nnot ok 2 - timeout!\n  ---\n  signal: SIGALRM\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240044.481ms\nnot ok 4 - kafka.test.ts # time=240044.481ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
         }
       ]
     },
@@ -72,7 +98,49 @@
           "runner": "tap",
           "file": "index.test.ts",
           "message": "test process exited with code 1",
-          "evidence": "        at Connection._authPlugin (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.0_@types+node@24.12.0/node_modules/mysql2/lib/auth_…\n        at Object.authSwitchRequestMoreData (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.0_@types+node@24.12.0/node_modules/mysql2…\n        at ClientHandshake.handshakeResult (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.0_@types+node@24.12.0/node_modules/mysql2/…\n        at ClientHandshake.execute (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.0_@types+node@24.12.0/node_modules/mysql2/lib/comm…\n        at Connection.handlePacket (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.0_@types+node@24.12.0/node_modules/mysql2/lib/base…\n        at PacketParser.onPacket (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.0_@types+node@24.12.0/node_modules/mysql2/lib/base/c…\n        at PacketParser.executeStart (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.0_@types+node@24.12.0/node_modules/mysql2/lib/pa…\n        at Socket.<anonymous> (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.0_@types+node@24.12.0/node_modules/mysql2/lib/base/conn…\n        at Socket.emit (node:events:514:28)\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=5412.412ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-sql\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.22.3/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-sql/index.test.ts\n  exitCode: 1"
+          "evidence": "        at Connection._authPlugin (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/auth_…\n        at Object.authSwitchRequestMoreData (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2…\n        at ClientHandshake.handshakeResult (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/…\n        at ClientHandshake.execute (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/comm…\n        at Connection.handlePacket (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/base…\n        at PacketParser.onPacket (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/base/c…\n        at PacketParser.executeStart (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/pa…\n        at Socket.<anonymous> (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/base/conn…\n        at Socket.emit (node:events:514:28)\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=3713.361ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-sql\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.22.3/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-sql/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 154,
+        "passed": 152,
+        "failed": 0,
+        "flaky": 2,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "bgModels.play.ts",
+          "test": "bg create discipline +5 (empty form)",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/f97b7063-99d8-40d5-b0a4-b5a33f62ee4e-attachment.zip"
+        },
+        {
+          "suite": "portal.play.ts",
+          "test": "portal carries the sport menu",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/6a422bfd-eb64-4208-b1c8-e18d54a62387-attachment.zip"
         }
       ]
     }

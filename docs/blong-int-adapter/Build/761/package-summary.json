@@ -1,0 +1,29 @@
+{
+  "package": "blong-int-adapter",
+  "status": "failed",
+  "counts": {
+    "total": 134,
+    "passed": 132,
+    "failed": 2,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 40545.87099999997,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "failed",
+      "counts": {
+        "total": 134,
+        "passed": 132,
+        "failed": 2,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 251489
+    }
+  ]
+}
