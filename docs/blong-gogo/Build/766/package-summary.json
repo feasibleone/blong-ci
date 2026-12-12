@@ -1,0 +1,29 @@
+{
+  "package": "blong-gogo",
+  "status": "passed",
+  "counts": {
+    "total": 1896,
+    "passed": 1896,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 98.952,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "passed",
+      "counts": {
+        "total": 1896,
+        "passed": 1896,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 153624
+    }
+  ]
+}
