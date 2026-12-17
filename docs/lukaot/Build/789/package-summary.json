@@ -1,0 +1,29 @@
+{
+  "package": "lukaot",
+  "status": "passed",
+  "counts": {
+    "total": 1740,
+    "passed": 1740,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 104486,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "passed",
+      "counts": {
+        "total": 1740,
+        "passed": 1740,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 104486
+    }
+  ]
+}
