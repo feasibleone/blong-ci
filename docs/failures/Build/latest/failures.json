@@ -1,47 +1,43 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T20:36:00.308Z",
+  "generatedAt": "2026-12-18T21:12:58.021Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 800,
-  "commit": "8b05a9bd2f57538ddb84f66311062ecf7331351c",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50375910834",
+  "run": 801,
+  "commit": "4419fd04812e6301ccf71a96100e7bfce523ce68",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50381717658",
   "totals": {
     "packages": 1,
     "tests": 1,
-    "failed": 0,
-    "flaky": 1,
-    "newFailures": 1
+    "failed": 1,
+    "flaky": 0,
+    "newFailures": 0
   },
   "allure": "index.html",
   "packages": [
     {
-      "package": "blong-party",
-      "path": "realm/blong-party",
+      "package": "blong-int-adapter",
+      "path": "test/blong-int-adapter",
       "runners": [
-        "tap",
-        "playwright"
+        "tap"
       ],
       "counts": {
-        "total": 109,
-        "passed": 108,
-        "failed": 0,
-        "flaky": 1,
+        "total": 190,
+        "passed": 189,
+        "failed": 1,
+        "flaky": 0,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "profile.play.ts › Party user profile",
-          "test": "shows personal details and allows editing the profile and password",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/c340c1b7-a625-4502-8ce1-17ea12ac5325-attachment.zip"
+          "suite": "kafka.test.ts",
+          "test": "timeout!",
+          "status": "failed",
+          "runner": "tap",
+          "file": "kafka.test.ts",
+          "message": "timeout: the run's own budget expired while this test was still running",
+          "evidence": "2026-12-18T20:56:19.797Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01MA5F202GSDDMTCHKAA39Y8ET]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-18T20:56:19.797Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01MA5F202NNKM19NTZA7B9QC9G]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-18T20:56:20.198Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MA5F202NNKM19NTZA7B9QC9H]\n2026-12-18T20:56:20.198Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MA5F20F61DJW23Y4ZNZ09EEH]\n2026-12-18T20:56:20.199Z warn  registry operation \"stop ports\" took 8650ms [lukaot://t/8d177b73d298 p=01MA5F20F61DJW23Y4ZNZ09EEJ]\n  label: stop ports\n  elapsedMs: 8650\n  progress: {\"done\":7,\"total\":7}\nnot ok 2 - timeout!\n  ---\n  signal: null\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240024.744ms\nnot ok 10 - kafka.test.ts # time=240024.744ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
         }
       ]
     }
