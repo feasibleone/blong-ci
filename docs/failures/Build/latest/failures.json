@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T18:58:46.811Z",
+  "generatedAt": "2026-12-18T20:36:00.308Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 799,
-  "commit": "4e343f7ef079bbe377f90afd2793f9e71654d6eb",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50360441322",
+  "run": 800,
+  "commit": "8b05a9bd2f57538ddb84f66311062ecf7331351c",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50375910834",
   "totals": {
     "packages": 1,
     "tests": 1,
@@ -16,15 +16,15 @@
   "allure": "index.html",
   "packages": [
     {
-      "package": "blong-sport",
-      "path": "realm/blong-sport",
+      "package": "blong-party",
+      "path": "realm/blong-party",
       "runners": [
         "tap",
         "playwright"
       ],
       "counts": {
-        "total": 171,
-        "passed": 170,
+        "total": 109,
+        "passed": 108,
         "failed": 0,
         "flaky": 1,
         "skipped": 0,
@@ -32,8 +32,8 @@
       },
       "failures": [
         {
-          "suite": "reference.play.ts › Reference",
-          "test": "create sport area",
+          "suite": "profile.play.ts › Party user profile",
+          "test": "shows personal details and allows editing the profile and password",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -41,7 +41,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/dc48b7cd-2e2a-4957-860d-1d172dd2a827-attachment.zip"
+          "trace": "traces/c340c1b7-a625-4502-8ce1-17ea12ac5325-attachment.zip"
         }
       ]
     }
