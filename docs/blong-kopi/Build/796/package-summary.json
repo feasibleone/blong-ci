@@ -1,0 +1,42 @@
+{
+  "package": "blong-kopi",
+  "status": "failed",
+  "counts": {
+    "total": 10,
+    "passed": 8,
+    "failed": 2,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 47029.318,
+  "outsideTestsMs": 47650.682,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "passed",
+      "counts": {
+        "total": 6,
+        "passed": 6,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 12615
+    },
+    {
+      "runner": "playwright",
+      "status": "failed",
+      "counts": {
+        "total": 4,
+        "passed": 2,
+        "failed": 2,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 82065
+    }
+  ]
+}
