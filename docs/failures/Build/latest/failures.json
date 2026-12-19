@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-19T00:32:00.781Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 806,
+  "commit": "02ec96d0b1fa828c0a0a9f458c7262d6261eee64",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50413876655",
+  "totals": {
+    "packages": 2,
+    "tests": 2,
+    "failed": 2,
+    "flaky": 0,
+    "newFailures": 0
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-agent",
+      "path": "realm/blong-agent",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 368,
+        "passed": 367,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "timeout!",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "timeout: the run's own budget expired while this test was still running",
+          "evidence": "  writeDropped: 3716\n2026-12-19T00:27:13.888Z info  gateway.meter(redis) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MA5V45K02DNGZYQX8A6ES5AR]\n  writeDropped: 3716\n2026-12-19T00:27:13.888Z info  gateway.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MA5V45K02DNGZYQX8A6ES5AS]\n  writeDropped: 3716\n2026-12-19T00:27:13.888Z info  testRealm.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MA5V45K02DNGZYQX8A6ES5AT]\n  writeDropped: 3716\n2026-12-19T00:27:13.890Z info  ticket.githubWebhook(githubWebhook) event adapter.disconnected [lukaot://t/138199503b3d]\n  connection: {\"requests\":{},\"waiting\":{}}\n  writeDropped: 3716\nnot ok 3 - timeout!\n  ---\n  signal: null\n  expired: TAP\n  test: TAP\n  ...\n\n1..3\n# time=180019.119ms\nnot ok 1 - index.test.ts # time=180019.119ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/realm/blong-agent"
+        }
+      ]
+    },
+    {
+      "package": "blong-int-adapter",
+      "path": "test/blong-int-adapter",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 189,
+        "passed": 188,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "kafka.test.ts",
+          "test": "blong int-adapter › kafka telemetry burst latency › burstsOfTraffic › Broker: Not leader for partition",
+          "status": "failed",
+          "runner": "tap",
+          "file": "../../core/blong-gogo/src/adapter/impl/kafka/topics.ts",
+          "line": 58,
+          "stack": "<anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n../../common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n",
+          "evidence": "2026-12-19T00:19:44.941Z error kafka.telemetry(kafka) error telemetry.topic.offsets flow=01MA5TNY06JR3Q2ZD61SX0VHRZ/kafka telemetry burst latency#0 leg=tel…\nerror  Error: Broker: Not leader for partition\nError: Broker: Not leader for partition\nat <anonymous> (/home/runner/work/blong/blong/core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\nat /home/runner/work/blong/blong/common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n2026-12-19T00:19:44.945Z error Watch flow=01MA5TNY06JR3Q2ZD61SX0VHRZ/kafka telemetry burst latency#0 intent=test.kafka.perf step burstsOfTraffic failed: Br…\nstep: burstsOfTraffic\nreason: Broker: Not leader for partition\n# Subtest: burstsOfTraffic\nnot ok 1 - Broker: Not leader for partition\n  ---\n  stack: |\n    <anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n    ../../common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n  at:\n    fileName: ../../core/blong-gogo/src/adapter/impl/kafka/topics.ts\n    lineNumber: 58\n    columnNumber: 41\n    functionName: <anonymous>\n  method:\n    - telemetry.topic.offsets\n    - telemetry.topic.offsets"
+        }
+      ]
+    }
+  ]
+}
