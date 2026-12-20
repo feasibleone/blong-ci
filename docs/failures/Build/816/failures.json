@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-20T11:37:39.853Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 816,
+  "commit": "d1e0a7155593aed10e2c5476b79c43d7ee773012",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50616350562",
+  "totals": {
+    "packages": 4,
+    "tests": 6,
+    "failed": 5,
+    "flaky": 1,
+    "newFailures": 5
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-access",
+      "path": "realm/blong-access",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 106,
+        "passed": 103,
+        "failed": 3,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "matrix.play.ts › Access Role · Record Access matrix",
+          "test": "edit access role",
+          "status": "failed",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/a36d0b36-e8d9-45f6-84fe-4caa99168160-attachment.zip"
+        },
+        {
+          "suite": "role.play.ts › Access Role",
+          "test": "edit access role",
+          "status": "failed",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/44874982-b26b-4655-83bc-62058bd71510-attachment.zip"
+        },
+        {
+          "suite": "user.play.ts › Access User",
+          "test": "edit access user",
+          "status": "failed",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/8bab857c-d062-4beb-8381-5880c7e18cb2-attachment.zip"
+        }
+      ]
+    },
+    {
+      "package": "blong-agent",
+      "path": "realm/blong-agent",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 382,
+        "passed": 381,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "timeout!",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "timeout: the run's own budget expired while this test was still running",
+          "evidence": "  writeDropped: 4214\n2026-12-20T11:31:59.450Z info  gateway.meter(redis) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MA9KJ3ATV5XN8Q8S58MGDQ07]\n  writeDropped: 4214\n2026-12-20T11:31:59.450Z info  gateway.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MA9KJ3ATV5XN8Q8S58MGDQ08]\n  writeDropped: 4214\n2026-12-20T11:31:59.450Z info  testRealm.testDispatch(dispatch) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MA9KJ3ATV5XN8Q8S58MGDQ09]\n  writeDropped: 4214\n2026-12-20T11:31:59.451Z info  ticket.githubWebhook(githubWebhook) event adapter.disconnected [lukaot://t/138199503b3d]\n  connection: {\"requests\":{},\"waiting\":{}}\n  writeDropped: 4214\nnot ok 3 - timeout!\n  ---\n  signal: null\n  expired: TAP\n  test: TAP\n  ...\n\n1..3\n# time=180037.333ms\nnot ok 1 - index.test.ts # time=180037.333ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/realm/blong-agent"
+        }
+      ]
+    },
+    {
+      "package": "blong-commander",
+      "path": "realm/blong-commander",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 30,
+        "passed": 29,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "explore.play.ts",
+          "test": "keycloak-dev — realms and users",
+          "status": "failed",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/08ed73d9-b187-41f8-8c23-53ab6efa4db3-attachment.zip"
+        }
+      ]
+    },
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 176,
+        "passed": 175,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "bgModels.play.ts",
+          "test": "bg create result +3 (empty form)",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/32370f25-df88-4108-afe6-c88ff2a1e975-attachment.zip"
+        }
+      ]
+    }
+  ]
+}
