@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-20T17:42:51.425Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 820,
+  "commit": "950bdae151b594333567404ea6508509d30f5a75",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50654781349",
+  "totals": {
+    "packages": 1,
+    "tests": 3,
+    "failed": 0,
+    "flaky": 3,
+    "newFailures": 3
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 176,
+        "passed": 173,
+        "failed": 0,
+        "flaky": 3,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "relationships.play.ts › Relationships",
+          "test": "edit sport specialist",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          }
+        },
+        {
+          "suite": "bgModels.play.ts",
+          "test": "open sport.club.browse +5",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/b438d97a-ce87-4b1f-88b5-a18f6f8cf8e9-attachment.zip"
+        },
+        {
+          "suite": "bgModels.play.ts",
+          "test": "open sport.discipline.browse +5",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/7831656f-40fe-4f26-98c1-7b12ee62d8b5-attachment.zip"
+        }
+      ]
+    }
+  ]
+}

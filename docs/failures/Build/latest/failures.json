@@ -1,50 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T14:41:43.857Z",
+  "generatedAt": "2026-12-20T17:42:51.425Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 819,
-  "commit": "d0802b7d42efe9d3520a28a5575056db82b46211",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50634742445",
+  "run": 820,
+  "commit": "950bdae151b594333567404ea6508509d30f5a75",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50654781349",
   "totals": {
-    "packages": 2,
-    "tests": 2,
+    "packages": 1,
+    "tests": 3,
     "failed": 0,
-    "flaky": 2,
-    "newFailures": 2
+    "flaky": 3,
+    "newFailures": 3
   },
   "allure": "index.html",
   "packages": [
-    {
-      "package": "blong-commander",
-      "path": "realm/blong-commander",
-      "runners": [
-        "tap",
-        "playwright"
-      ],
-      "counts": {
-        "total": 30,
-        "passed": 29,
-        "failed": 0,
-        "flaky": 1,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "observedBranchList.play.ts",
-          "test": "the orchestrator dispatch is drawn with its milestones and its outgoing leg",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/d6b076d8-1901-47ec-ad11-7d0e844ba57c-attachment.zip"
-        }
-      ]
-    },
     {
       "package": "blong-sport",
       "path": "realm/blong-sport",
@@ -54,16 +24,27 @@
       ],
       "counts": {
         "total": 176,
-        "passed": 175,
+        "passed": 173,
         "failed": 0,
-        "flaky": 1,
+        "flaky": 3,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
+          "suite": "relationships.play.ts › Relationships",
+          "test": "edit sport specialist",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          }
+        },
+        {
           "suite": "bgModels.play.ts",
-          "test": "bg create result +3 (empty form)",
+          "test": "open sport.club.browse +5",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -71,7 +52,19 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/58f41fa0-b59d-44a3-accb-b0a9693c32a9-attachment.zip"
+          "trace": "traces/b438d97a-ce87-4b1f-88b5-a18f6f8cf8e9-attachment.zip"
+        },
+        {
+          "suite": "bgModels.play.ts",
+          "test": "open sport.discipline.browse +5",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/7831656f-40fe-4f26-98c1-7b12ee62d8b5-attachment.zip"
         }
       ]
     }
