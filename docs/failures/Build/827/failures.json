@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-21T18:34:54.553Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 827,
+  "commit": "4dcee7bc259d82a043159749897d6bedd8d7ae14",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50864334251",
+  "totals": {
+    "packages": 1,
+    "tests": 1,
+    "failed": 1,
+    "flaky": 0,
+    "newFailures": 0
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-dev",
+      "path": "tools/blong-dev",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 2466,
+        "passed": 2462,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 3,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "src/repo/runtimeImportGuard.test.ts",
+          "test": "no deployed source imports another platform package › the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib or reach a published subpath, and keep the reasoning in memory",
+          "status": "failed",
+          "runner": "tap",
+          "file": "src/repo/runtimeImportGuard.test.ts",
+          "line": 180,
+          "message": "--- expected\n+++ actual\n@@ -1,1 +1,3 @@\n-Array []\n+Array [\n+  \"realm/blong-fs/testSupport.ts:12:@feasibleone/blong-mle\",\n+]",
+          "stack": "Test.<anonymous> (src/repo/runtimeImportGuard.test.ts:180:7)\nsrc/repo/runtimeImportGuard.test.ts:173:1\n",
+          "evidence": "1..1\nok 2 - the guard reports a package’s source ignored by the root file, not by its own # time=20.592ms\n\n1..2\n# time=92.506ms\nok 66 - src/repo/ignoredSourceGuard.test.ts # time=92.506ms\n\n# Subtest: src/repo/runtimeImportGuard.test.ts\n# Subtest: no deployed source imports another platform package\nok 1 - the repository root is above the working directory\nnot ok 2 - the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib …\n  ---\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,3 @@\n    -Array []\n    +Array [\n    +  \"realm/blong-fs/testSupport.ts:12:@feasibleone/blong-mle\",\n    +]\n  at:\n    fileName: src/repo/runtimeImportGuard.test.ts\n    lineNumber: 180"
+        }
+      ]
+    }
+  ]
+}
