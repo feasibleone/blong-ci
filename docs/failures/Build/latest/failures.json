@@ -1,74 +1,45 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T23:09:33.284Z",
+  "generatedAt": "2026-12-21T08:05:24.685Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 822,
-  "commit": "f2b7d5aeb43c87d75cc98d3daf1cb7abcf4a76ff",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50689786102",
+  "run": 823,
+  "commit": "7cf158d8cbb614095446bcbd0c28254e2364a116",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50751105571",
   "totals": {
-    "packages": 2,
-    "tests": 2,
+    "packages": 1,
+    "tests": 1,
     "failed": 1,
-    "flaky": 1,
-    "newFailures": 1
+    "flaky": 0,
+    "newFailures": 0
   },
   "allure": "index.html",
   "packages": [
     {
-      "package": "blong-int-adapter",
-      "path": "test/blong-int-adapter",
+      "package": "blong-dev",
+      "path": "tools/blong-dev",
       "runners": [
         "tap"
       ],
       "counts": {
-        "total": 198,
-        "passed": 197,
+        "total": 2447,
+        "passed": 2443,
         "failed": 1,
         "flaky": 0,
-        "skipped": 0,
+        "skipped": 3,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "kafka.test.ts",
-          "test": "blong int-adapter › kafka telemetry burst latency › burstsOfTraffic › Broker: Not leader for partition",
+          "suite": "src/artifact/deploy.test.ts",
+          "test": "sport and agent deploy trees carry no dev content or browser-only packages › rush deploy --scenario agent succeeds  \u001b[31mERROR: File does not exist:\u001b[39m \u001b[31m/home/runner/work/blong/blong/realm/blong-gateway/.playwright/results/.playwright-artifacts-1/traces/screencast/page@9cedb7cc62f90dde7f4f6dd7a9a7ce0b-1797839646504.jpeg\u001b[39m \u001b[31mENOENT: no such file or directory, lstat\u001b[39m \u001b[31m'/home/runner/work/blong/blong/realm/blong-gateway/.playwright/results/.playwright-artifacts-1/traces/screencast/page@9cedb7cc62f90dde7f4f6dd7a9a7ce0b-1797839646504.jpeg'\u001b[39m",
           "status": "failed",
           "runner": "tap",
-          "file": "../../core/blong-gogo/src/adapter/impl/kafka/topics.ts",
-          "line": 58,
-          "stack": "<anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n../../common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n",
-          "evidence": "2026-12-20T23:00:01.998Z error kafka.telemetry(kafka) error telemetry.topic.offsets flow=01MAATXCJ9A8H0JTS4CG4M9XNW/kafka telemetry burst latency#0 leg=tel…\nerror  Error: Broker: Not leader for partition\nError: Broker: Not leader for partition\nat <anonymous> (/home/runner/work/blong/blong/core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\nat /home/runner/work/blong/blong/common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n2026-12-20T23:00:02.016Z error Watch flow=01MAATXCJ9A8H0JTS4CG4M9XNW/kafka telemetry burst latency#0 intent=test.kafka.perf step burstsOfTraffic failed: Br…\nstep: burstsOfTraffic\nreason: Broker: Not leader for partition\n# Subtest: burstsOfTraffic\nnot ok 1 - Broker: Not leader for partition\n  ---\n  stack: |\n    <anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n    ../../common/temp/node_modules/.pnpm/node-rdkafka@3.6.1/node_modules/node-rdkafka/lib/client.js:419:9\n  at:\n    fileName: ../../core/blong-gogo/src/adapter/impl/kafka/topics.ts\n    lineNumber: 58\n    columnNumber: 41\n    functionName: <anonymous>\n  method:\n    - telemetry.topic.offsets\n    - telemetry.topic.offsets"
-        }
-      ]
-    },
-    {
-      "package": "blong-sport",
-      "path": "realm/blong-sport",
-      "runners": [
-        "tap",
-        "playwright"
-      ],
-      "counts": {
-        "total": 176,
-        "passed": 175,
-        "failed": 0,
-        "flaky": 1,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "portal.play.ts",
-          "test": "portal carries the sport menu",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/d5d4420c-b72d-40d0-8b77-2d742c2106ce-attachment.zip"
+          "file": "src/artifact/deploy.test.ts",
+          "line": 104,
+          "message": "assertion failed (===)\n--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-0\n+1",
+          "stack": "Test.<anonymous> (src/artifact/deploy.test.ts:104:15)\nsrc/artifact/deploy.test.ts:60:1\n",
+          "evidence": "ok 14 - sport: @feasibleone/blong-kustomize carries no devDependencies\nok 15 - sport: @feasibleone/blong-log carries no devDependencies\nok 16 - sport: @feasibleone/blong-login carries no devDependencies\nok 17 - sport: @feasibleone/blong-party carries no devDependencies\nok 18 - sport: @feasibleone/blong-realm carries no devDependencies\nok 19 - sport: @feasibleone/blong-server carries no devDependencies\nok 20 - sport: @feasibleone/blong-sport carries no devDependencies\nok 21 - sport: @feasibleone/blong-viewer carries no devDependencies\nok 22 - sport common/temp/node_modules has no browser-only packages\n# sport after: total 79.3 MB, common/temp/node_modules 25.2 MB, main dist 41.1 MB\nnot ok 23 - rush deploy --scenario agent succeeds  \u001b[31mERROR: File does not exist:\u001b[39m \u001b[31m/home/runner/work/blong/blong/realm/blong-gateway/.playwr…\n  ---\n  compare: ===\n  at:\n    fileName: src/artifact/deploy.test.ts\n    lineNumber: 104\n    columnNumber: 15\n    typeName: Test\n  stack: |\n    Test.<anonymous> (src/artifact/deploy.test.ts:104:15)\n    src/artifact/deploy.test.ts:60:1\n  source: |2\n                    {cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024},"
         }
       ]
     }
