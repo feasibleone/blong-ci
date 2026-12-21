@@ -1,45 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T08:05:24.685Z",
+  "generatedAt": "2026-12-21T14:46:51.416Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 823,
-  "commit": "7cf158d8cbb614095446bcbd0c28254e2364a116",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50751105571",
+  "run": 824,
+  "commit": "5162fac7a882e97bfec5f9d7ffb5f1be529d7244",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50819888476",
   "totals": {
     "packages": 1,
     "tests": 1,
-    "failed": 1,
-    "flaky": 0,
-    "newFailures": 0
+    "failed": 0,
+    "flaky": 1,
+    "newFailures": 1
   },
   "allure": "index.html",
   "packages": [
     {
-      "package": "blong-dev",
-      "path": "tools/blong-dev",
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
       "runners": [
-        "tap"
+        "tap",
+        "playwright"
       ],
       "counts": {
-        "total": 2447,
-        "passed": 2443,
-        "failed": 1,
-        "flaky": 0,
-        "skipped": 3,
+        "total": 176,
+        "passed": 175,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "src/artifact/deploy.test.ts",
-          "test": "sport and agent deploy trees carry no dev content or browser-only packages › rush deploy --scenario agent succeeds  \u001b[31mERROR: File does not exist:\u001b[39m \u001b[31m/home/runner/work/blong/blong/realm/blong-gateway/.playwright/results/.playwright-artifacts-1/traces/screencast/page@9cedb7cc62f90dde7f4f6dd7a9a7ce0b-1797839646504.jpeg\u001b[39m \u001b[31mENOENT: no such file or directory, lstat\u001b[39m \u001b[31m'/home/runner/work/blong/blong/realm/blong-gateway/.playwright/results/.playwright-artifacts-1/traces/screencast/page@9cedb7cc62f90dde7f4f6dd7a9a7ce0b-1797839646504.jpeg'\u001b[39m",
-          "status": "failed",
-          "runner": "tap",
-          "file": "src/artifact/deploy.test.ts",
-          "line": 104,
-          "message": "assertion failed (===)\n--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-0\n+1",
-          "stack": "Test.<anonymous> (src/artifact/deploy.test.ts:104:15)\nsrc/artifact/deploy.test.ts:60:1\n",
-          "evidence": "ok 14 - sport: @feasibleone/blong-kustomize carries no devDependencies\nok 15 - sport: @feasibleone/blong-log carries no devDependencies\nok 16 - sport: @feasibleone/blong-login carries no devDependencies\nok 17 - sport: @feasibleone/blong-party carries no devDependencies\nok 18 - sport: @feasibleone/blong-realm carries no devDependencies\nok 19 - sport: @feasibleone/blong-server carries no devDependencies\nok 20 - sport: @feasibleone/blong-sport carries no devDependencies\nok 21 - sport: @feasibleone/blong-viewer carries no devDependencies\nok 22 - sport common/temp/node_modules has no browser-only packages\n# sport after: total 79.3 MB, common/temp/node_modules 25.2 MB, main dist 41.1 MB\nnot ok 23 - rush deploy --scenario agent succeeds  \u001b[31mERROR: File does not exist:\u001b[39m \u001b[31m/home/runner/work/blong/blong/realm/blong-gateway/.playwr…\n  ---\n  compare: ===\n  at:\n    fileName: src/artifact/deploy.test.ts\n    lineNumber: 104\n    columnNumber: 15\n    typeName: Test\n  stack: |\n    Test.<anonymous> (src/artifact/deploy.test.ts:104:15)\n    src/artifact/deploy.test.ts:60:1\n  source: |2\n                    {cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024},"
+          "suite": "olympic.play.ts › Olympic",
+          "test": "edit sport cycle",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/c453e46b-6987-4849-a34b-c3ed5837a011-attachment.zip"
         }
       ]
     }
