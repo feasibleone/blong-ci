@@ -1,45 +1,73 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T18:34:54.553Z",
+  "generatedAt": "2026-12-21T20:21:21.803Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 827,
-  "commit": "4dcee7bc259d82a043159749897d6bedd8d7ae14",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50864334251",
+  "run": 828,
+  "commit": "6d2d25d5d59abb24251ee6242089656c929e791c",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50882641058",
   "totals": {
-    "packages": 1,
-    "tests": 1,
+    "packages": 2,
+    "tests": 2,
     "failed": 1,
-    "flaky": 0,
-    "newFailures": 0
+    "flaky": 1,
+    "newFailures": 1
   },
   "allure": "index.html",
   "packages": [
     {
-      "package": "blong-dev",
-      "path": "tools/blong-dev",
+      "package": "blong-int-adapter",
+      "path": "test/blong-int-adapter",
       "runners": [
         "tap"
       ],
       "counts": {
-        "total": 2466,
-        "passed": 2462,
+        "total": 199,
+        "passed": 198,
         "failed": 1,
         "flaky": 0,
-        "skipped": 3,
+        "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "src/repo/runtimeImportGuard.test.ts",
-          "test": "no deployed source imports another platform package › the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib or reach a published subpath, and keep the reasoning in memory",
+          "suite": "kafka.test.ts",
+          "test": "timeout!",
           "status": "failed",
           "runner": "tap",
-          "file": "src/repo/runtimeImportGuard.test.ts",
-          "line": 180,
-          "message": "--- expected\n+++ actual\n@@ -1,1 +1,3 @@\n-Array []\n+Array [\n+  \"realm/blong-fs/testSupport.ts:12:@feasibleone/blong-mle\",\n+]",
-          "stack": "Test.<anonymous> (src/repo/runtimeImportGuard.test.ts:180:7)\nsrc/repo/runtimeImportGuard.test.ts:173:1\n",
-          "evidence": "1..1\nok 2 - the guard reports a package’s source ignored by the root file, not by its own # time=20.592ms\n\n1..2\n# time=92.506ms\nok 66 - src/repo/ignoredSourceGuard.test.ts # time=92.506ms\n\n# Subtest: src/repo/runtimeImportGuard.test.ts\n# Subtest: no deployed source imports another platform package\nok 1 - the repository root is above the working directory\nnot ok 2 - the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib …\n  ---\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,3 @@\n    -Array []\n    +Array [\n    +  \"realm/blong-fs/testSupport.ts:12:@feasibleone/blong-mle\",\n    +]\n  at:\n    fileName: src/repo/runtimeImportGuard.test.ts\n    lineNumber: 180"
+          "file": "kafka.test.ts",
+          "message": "timeout: the run's own budget expired while this test was still running",
+          "evidence": "2026-12-21T20:04:55.325Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01MAD3A0WTAHKR1201RFJAT36S]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-21T20:04:55.329Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01MAD3A0WXQDCJATEC893CN1KQ]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-21T20:04:55.338Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MAD3A0X1SDPDC4AM6605G3EQ]\n2026-12-21T20:04:55.338Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MAD3A0XAF0F4N15BCNSVXWBC]\n2026-12-21T20:04:55.338Z warn  registry operation \"stop ports\" took 9306ms [lukaot://t/8d177b73d298 p=01MAD3A0XAF0F4N15BCNSVXWBD]\n  label: stop ports\n  elapsedMs: 9306\n  progress: {\"done\":7,\"total\":7}\nnot ok 2 - timeout!\n  ---\n  signal: null\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240036.752ms\nnot ok 4 - kafka.test.ts # time=240036.752ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
+        }
+      ]
+    },
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 176,
+        "passed": 175,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "portal.play.ts",
+          "test": "portal carries the sport menu",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/a62646c5-5646-43db-8b16-f65022040906-attachment.zip"
         }
       ]
     }
