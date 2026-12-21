@@ -1,47 +1,56 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T14:46:51.416Z",
+  "generatedAt": "2026-12-21T15:38:03.091Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 824,
-  "commit": "5162fac7a882e97bfec5f9d7ffb5f1be529d7244",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50819888476",
+  "run": 825,
+  "commit": "a521ce82e8c895c53cb9e1e78ef0753e87b86493",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50829813488",
   "totals": {
     "packages": 1,
-    "tests": 1,
-    "failed": 0,
-    "flaky": 1,
-    "newFailures": 1
+    "tests": 2,
+    "failed": 2,
+    "flaky": 0,
+    "newFailures": 0
   },
   "allure": "index.html",
   "packages": [
     {
-      "package": "blong-sport",
-      "path": "realm/blong-sport",
+      "package": "blong-dev",
+      "path": "tools/blong-dev",
       "runners": [
-        "tap",
-        "playwright"
+        "tap"
       ],
       "counts": {
-        "total": 176,
-        "passed": 175,
-        "failed": 0,
-        "flaky": 1,
-        "skipped": 0,
+        "total": 2445,
+        "passed": 2440,
+        "failed": 2,
+        "flaky": 0,
+        "skipped": 3,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "olympic.play.ts › Olympic",
-          "test": "edit sport cycle",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/c453e46b-6987-4849-a34b-c3ed5837a011-attachment.zip"
+          "suite": "src/repo/runtimeImportGuard.test.ts",
+          "test": "no deployed source imports another platform package › the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib or reach a published subpath, and keep the reasoning in memory",
+          "status": "failed",
+          "runner": "tap",
+          "file": "src/repo/runtimeImportGuard.test.ts",
+          "line": 180,
+          "message": "--- expected\n+++ actual\n@@ -1,1 +1,3 @@\n-Array []\n+Array [\n+  \"realm/blong-fs/testSupport.ts:12:@feasibleone/blong-mle\",\n+]",
+          "stack": "Test.<anonymous> (src/repo/runtimeImportGuard.test.ts:180:7)\nsrc/repo/runtimeImportGuard.test.ts:173:1\n",
+          "evidence": "1..1\nok 2 - the guard reports a package’s source ignored by the root file, not by its own # time=47.17ms\n\n1..2\n# time=205.925ms\nok 66 - src/repo/ignoredSourceGuard.test.ts # time=205.925ms\n\n# Subtest: src/repo/runtimeImportGuard.test.ts\n# Subtest: no deployed source imports another platform package\nok 1 - the repository root is above the working directory\nnot ok 2 - the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib …\n  ---\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,3 @@\n    -Array []\n    +Array [\n    +  \"realm/blong-fs/testSupport.ts:12:@feasibleone/blong-mle\",\n    +]\n  at:\n    fileName: src/repo/runtimeImportGuard.test.ts\n    lineNumber: 180"
+        },
+        {
+          "suite": "src/artifact/deploy.test.ts",
+          "test": "sport and agent deploy trees carry no dev content or browser-only packages › rush deploy --scenario sport succeeds  \u001b[31mERROR: File does not exist:\u001b[39m \u001b[31m/home/runner/work/blong/blong/realm/blong-gateway/.playwright/results/.playwright-artifacts-1/traces/ac532acff830614ed5fe-0b40bce4ee13758f37d0-recording18.network\u001b[39m \u001b[31mENOENT: no such file or directory, lstat\u001b[39m \u001b[31m'/home/runner/work/blong/blong/realm/blong-gateway/.playwright/results/.playwright-artifacts-1/traces/ac532acff830614ed5fe-0b40bce4ee13758f37d0-recording18.network'\u001b[39m",
+          "status": "failed",
+          "runner": "tap",
+          "file": "src/artifact/deploy.test.ts",
+          "line": 104,
+          "message": "assertion failed (===)\n--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-0\n+1",
+          "stack": "Test.<anonymous> (src/artifact/deploy.test.ts:104:15)\nsrc/artifact/deploy.test.ts:60:1\n",
+          "evidence": "ok 1 - run `blong-dev artifact sync` to regenerate stale scenarios\n1..1\nok 5 - the repository scenarios are in sync with the policy # time=49.089ms\n\n1..5\n# time=93.587ms\nok 1 - src/artifact/artifactPolicy.test.ts # time=93.587ms\n\n# Subtest: src/artifact/deploy.test.ts\n# Subtest: sport and agent deploy trees carry no dev content or browser-only packages\nnot ok 1 - rush deploy --scenario sport succeeds  \u001b[31mERROR: File does not exist:\u001b[39m \u001b[31m/home/runner/work/blong/blong/realm/blong-gateway/.playwri…\n  ---\n  compare: ===\n  at:\n    fileName: src/artifact/deploy.test.ts\n    lineNumber: 104\n    columnNumber: 15\n    typeName: Test\n  stack: |\n    Test.<anonymous> (src/artifact/deploy.test.ts:104:15)\n    src/artifact/deploy.test.ts:60:1\n  source: |2\n                    {cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024},"
         }
       ]
     }
