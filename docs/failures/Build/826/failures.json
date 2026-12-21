@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-21T16:50:07.176Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 826,
+  "commit": "69d207f38aad6823a2bc04177f92bdf2c1d3c323",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/50841737647",
+  "totals": {
+    "packages": 2,
+    "tests": 2,
+    "failed": 1,
+    "flaky": 1,
+    "newFailures": 1
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-dev",
+      "path": "tools/blong-dev",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 2466,
+        "passed": 2462,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 3,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "src/repo/runtimeImportGuard.test.ts",
+          "test": "no deployed source imports another platform package › the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib or reach a published subpath, and keep the reasoning in memory",
+          "status": "failed",
+          "runner": "tap",
+          "file": "src/repo/runtimeImportGuard.test.ts",
+          "line": 180,
+          "message": "--- expected\n+++ actual\n@@ -1,1 +1,3 @@\n-Array []\n+Array [\n+  \"realm/blong-fs/testSupport.ts:12:@feasibleone/blong-mle\",\n+]",
+          "stack": "Test.<anonymous> (src/repo/runtimeImportGuard.test.ts:180:7)\nsrc/repo/runtimeImportGuard.test.ts:173:1\n",
+          "evidence": "1..1\nok 2 - the guard reports a package’s source ignored by the root file, not by its own # time=50.356ms\n\n1..2\n# time=268.939ms\nok 66 - src/repo/ignoredSourceGuard.test.ts # time=268.939ms\n\n# Subtest: src/repo/runtimeImportGuard.test.ts\n# Subtest: no deployed source imports another platform package\nok 1 - the repository root is above the working directory\nnot ok 2 - the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib …\n  ---\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,3 @@\n    -Array []\n    +Array [\n    +  \"realm/blong-fs/testSupport.ts:12:@feasibleone/blong-mle\",\n    +]\n  at:\n    fileName: src/repo/runtimeImportGuard.test.ts\n    lineNumber: 180"
+        }
+      ]
+    },
+    {
+      "package": "blong-access",
+      "path": "realm/blong-access",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 106,
+        "passed": 105,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "profile.play.ts › Access user profile",
+          "test": "opens the profile from the account menu, edits details and changes the password",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/bcc1ddd3-21b7-4605-8a8c-47a30a561bb4-attachment.zip"
+        }
+      ]
+    }
+  ]
+}
