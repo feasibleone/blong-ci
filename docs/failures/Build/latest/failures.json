@@ -1,71 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T15:03:32.114Z",
+  "generatedAt": "2026-12-22T17:01:11.397Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 832,
-  "commit": "3355bc486b4e56ff71517dcbd974d791666101d1",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51082968792",
+  "run": 834,
+  "commit": "f5d427c7ccebd61f868c931e672715aa548ddfd0",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51109169442",
   "totals": {
-    "packages": 2,
-    "tests": 2,
-    "failed": 2,
-    "flaky": 0,
-    "newFailures": 0
+    "packages": 1,
+    "tests": 1,
+    "failed": 0,
+    "flaky": 1,
+    "newFailures": 1
   },
   "allure": "index.html",
   "packages": [
     {
-      "package": "blong-int-adapter",
-      "path": "test/blong-int-adapter",
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
       "runners": [
-        "tap"
+        "tap",
+        "playwright"
       ],
       "counts": {
-        "total": 199,
-        "passed": 198,
-        "failed": 1,
-        "flaky": 0,
+        "total": 176,
+        "passed": 175,
+        "failed": 0,
+        "flaky": 1,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "kafka.test.ts",
-          "test": "timeout!",
-          "status": "failed",
-          "runner": "tap",
-          "file": "kafka.test.ts",
-          "message": "timeout: the run's own budget expired while this test was still running",
-          "evidence": "2026-12-22T14:52:20.873Z info  kafka.admin(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01MAF3TD08CV2YEKS3E2XZQ5EG]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-22T14:52:20.873Z info  kafka.broker(kafka) event adapter.disconnected [lukaot://t/138199503b3d p=01MAF3TD098RYH2AEQPARJ1KWH]\n  connection: {\"requests\":{},\"waiting\":{}}\n2026-12-22T14:52:21.157Z info  kafka.broker(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MAF3TD098RYH2AEQPARJ1KWJ]\n2026-12-22T14:52:21.157Z info  kafka.telemetry(kafka) event adapter.stop [lukaot://t/0cc3bf136c8a p=01MAF3TD95ZMCFS6R81H4WYS8D]\n2026-12-22T14:52:21.157Z warn  registry operation \"stop ports\" took 10215ms [lukaot://t/8d177b73d298 p=01MAF3TD95ZMCFS6R81H4WYS8E]\n  label: stop ports\n  elapsedMs: 10215\n  progress: {\"done\":7,\"total\":7}\nnot ok 2 - timeout!\n  ---\n  signal: null\n  expired: TAP\n  test: TAP\n  ...\n\n1..2\n# time=240038.484ms\nnot ok 4 - kafka.test.ts # time=240038.484ms\n---\nstdio: pipe\ncwd: /home/runner/work/blong/blong/test/blong-int-adapter"
-        }
-      ]
-    },
-    {
-      "package": "blong-kustomize",
-      "path": "realm/blong-kustomize",
-      "runners": [
-        "tap"
-      ],
-      "counts": {
-        "total": 230,
-        "passed": 229,
-        "failed": 1,
-        "flaky": 0,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "index.test.ts",
-          "test": "kustomize flow (server) › fill › aMountedCopyStartedAsAProgramFillsTheVolume › and the committed copy is what the minifier writes today, so editing the source without running sync-fill-module fails here",
-          "status": "failed",
-          "runner": "tap",
-          "file": "../../core/blong-chain/executor.ts",
-          "line": 469,
-          "message": "simple",
-          "stack": "call (../../core/blong-chain/executor.ts:469:28)\nProxy.<anonymous> (../../core/blong-chain/executor.ts:498:44)\naMountedCopyStartedAsAProgramFillsTheVolume (server/test/test/testFill.ts:536:28)\nexecuteStepFn (../../core/blong-chain/executor.ts:1005:34)\nTest.<anonymous> (../../core/blong-chain/executor.ts:1174:17)\n",
-          "evidence": "ok 9 - aStagedFillPublishesAWholeDirectory # time=2.363ms\n\n# Subtest: aFillThatCannotMeanItsSettingsIsRefused\n1..0\nok 10 - aFillThatCannotMeanItsSettingsIsRefused # time=0.893ms\n\n2026-12-22T14:50:18.390Z error Watch flow=01MAF3PKGRJHQF4K65QDNVH2R5/fill#0 intent=test.fill step aMountedCopyStartedAsAProgramFillsTheVolume failed: and t…\nstep: aMountedCopyStartedAsAProgramFillsTheVolume\nreason: and the committed copy is what the minifier writes today, so editing the source without running sync-fill-module fails here\n# Subtest: aMountedCopyStartedAsAProgramFillsTheVolume\nnot ok 1 - and the committed copy is what the minifier writes today, so editing the source without running sync-fill-module fails here\n  ---\n  stack: >\n    call (../../core/blong-chain/executor.ts:469:28)\n\n    Proxy.<anonymous> (../../core/blong-chain/executor.ts:498:44)\n\n    aMountedCopyStartedAsAProgramFillsTheVolume\n    (server/test/test/testFill.ts:536:28)\n\n    executeStepFn (../../core/blong-chain/executor.ts:1005:34)\n\n    Test.<anonymous> (../../core/blong-chain/executor.ts:1174:17)"
+          "suite": "bgModels.play.ts",
+          "test": "open sport.result.browse +3",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/dceb4d1c-f8c1-49d6-b4b5-d42925346bad-attachment.zip"
         }
       ]
     }
