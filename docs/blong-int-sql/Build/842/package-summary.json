@@ -1,0 +1,29 @@
+{
+  "package": "blong-int-sql",
+  "status": "failed",
+  "counts": {
+    "total": 9,
+    "passed": 8,
+    "failed": 1,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 4167.647999999999,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "failed",
+      "counts": {
+        "total": 9,
+        "passed": 8,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 8366
+    }
+  ]
+}
