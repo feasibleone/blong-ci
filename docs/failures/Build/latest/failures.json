@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T15:22:57.765Z",
+  "generatedAt": "2026-12-23T16:36:34.509Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 847,
-  "commit": "4cca67e1375b7bdeeb3042abd7c37944d9416b71",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51360945881",
+  "run": 848,
+  "commit": "5fef73e99a81ad71725a6f6f837bf6c76633fbb3",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51376348701",
   "totals": {
-    "packages": 2,
-    "tests": 7,
-    "failed": 2,
-    "flaky": 5,
-    "newFailures": 7
+    "packages": 3,
+    "tests": 4,
+    "failed": 3,
+    "flaky": 1,
+    "newFailures": 3
   },
   "allure": "index.html",
   "packages": [
@@ -41,7 +41,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/56af4d97-8c3e-4184-b3d7-cd63d88f3152-attachment.zip"
+          "trace": "traces/6d3e4932-6000-40c8-a0d5-1828b4352c32-attachment.zip"
         },
         {
           "suite": "capability.play.ts › Access Capability",
@@ -53,7 +53,35 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/977f0876-816d-49a6-82cc-8aef97a189fb-attachment.zip"
+          "trace": "traces/8c9fe988-b71d-4b38-8086-acd083c97078-attachment.zip"
+        }
+      ]
+    },
+    {
+      "package": "blong-kukum",
+      "path": "core/blong-kukum",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 727,
+        "passed": 726,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "kukum meta endpoints over the gateway › engine.ts has no lint errors",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "line": 79,
+          "message": "assertion failed (===)\n--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-0\n+10",
+          "stack": "Test.<anonymous> (index.test.ts:79:10)\n",
+          "evidence": "ok 6 - kukum.method.find responded 200\nok 7 - method.find reached the live registry\nok 8 - method.find reports the kukum handler group\nok 9 - kukum.tree.find responded 200\nok 10 - tree.find reached the live registry\nok 11 - tree.find reports at least one realm\nok 12 - kukum.instruction.find responded 200\nok 13 - instruction.find returns a file list\nok 14 - kukum.source.check responded 200\nok 15 - source.check returned a diagnostics report\nnot ok 16 - engine.ts has no lint errors\n  ---\n  compare: ===\n  at:\n    fileName: index.test.ts\n    lineNumber: 79\n    columnNumber: 10\n    typeName: Test\n  stack: |\n    Test.<anonymous> (index.test.ts:79:10)\n  source: >2\n        };\n        test.ok(checked.diagnostics, 'source.check returned a diagnostics report');"
         }
       ]
     },
@@ -66,40 +94,16 @@
       ],
       "counts": {
         "total": 176,
-        "passed": 171,
+        "passed": 175,
         "failed": 0,
-        "flaky": 5,
+        "flaky": 1,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "reference.play.ts › Reference",
-          "test": "cleanup sport sport",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/2cf0690e-dfd9-4842-b30f-4849ec15b2af-attachment.zip"
-        },
-        {
-          "suite": "reference.play.ts › Reference",
-          "test": "create sport area",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/3ef4d1f6-0ea3-42c1-aed0-e3212363c403-attachment.zip"
-        },
-        {
           "suite": "records.play.ts › Documents and awards",
-          "test": "edit sport award",
+          "test": "cleanup sport document",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -107,31 +111,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/dd85d8ad-ecf2-49fe-8fc6-6dea6d81a35b-attachment.zip"
-        },
-        {
-          "suite": "bgModels.play.ts",
-          "test": "open sport.club.browse +5",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/5b9c2239-a9cf-4b97-b44d-3f7fd993c06c-attachment.zip"
-        },
-        {
-          "suite": "bgModels.play.ts",
-          "test": "open sport.discipline.browse +5",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/b3d78241-37bf-41fe-b550-82b7118b0906-attachment.zip"
+          "trace": "traces/75764a3f-3ca1-484d-a8d5-157089a54c92-attachment.zip"
         }
       ]
     }
