@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T14:41:01.081Z",
+  "generatedAt": "2026-12-23T15:22:57.765Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 846,
-  "commit": "9394d38f74697cc6ce5fc7041ed78896b6738ec3",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51351725425",
+  "run": 847,
+  "commit": "4cca67e1375b7bdeeb3042abd7c37944d9416b71",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51360945881",
   "totals": {
-    "packages": 3,
-    "tests": 4,
-    "failed": 3,
-    "flaky": 1,
-    "newFailures": 3
+    "packages": 2,
+    "tests": 7,
+    "failed": 2,
+    "flaky": 5,
+    "newFailures": 7
   },
   "allure": "index.html",
   "packages": [
@@ -41,7 +41,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/552b8d85-b524-498c-bd05-54b9b8bad636-attachment.zip"
+          "trace": "traces/56af4d97-8c3e-4184-b3d7-cd63d88f3152-attachment.zip"
         },
         {
           "suite": "capability.play.ts › Access Capability",
@@ -53,35 +53,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/5b1113e1-767e-40a8-a765-34ea546e20b0-attachment.zip"
-        }
-      ]
-    },
-    {
-      "package": "blong-agent",
-      "path": "realm/blong-agent",
-      "runners": [
-        "tap"
-      ],
-      "counts": {
-        "total": 455,
-        "passed": 454,
-        "failed": 1,
-        "flaky": 0,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "byok.test.ts",
-          "test": "agent byok lifecycle › agent byok lifecycle › theExecutionRunsAndReportsIsolation › the runtime environment CI_REPORTS_BASE names no production endpoint",
-          "status": "failed",
-          "runner": "tap",
-          "file": "../../core/blong-chain/executor.ts",
-          "line": 469,
-          "message": "simple",
-          "stack": "call (../../core/blong-chain/executor.ts:469:28)\nProxy.<anonymous> (../../core/blong-chain/executor.ts:498:44)\ntheExecutionRunsAndReportsIsolation (server/test/test/testAgentByok.ts:618:32)\nexecuteStepFn (../../core/blong-chain/executor.ts:1005:34)\nTest.<anonymous> (../../core/blong-chain/executor.ts:1174:17)\n",
-          "evidence": "# Subtest: theDraftIsCreatedApprovedAndCommitted\n1..0\nok 1 - theDraftIsCreatedApprovedAndCommitted # time=6315.124ms\n\n2026-12-23T14:36:57.833Z info  agent.agentDispatch(dispatch) session 2a8c0375-95f7-48f3-b7e0-1e8441a3b936 runs native: opened as native [lukaot://t/7ceb809…\ndecision  agentEngineMode -> native (of native, step)\n2026-12-23T14:37:04.027Z error Watch flow=01MAHNAR8WW3P77FQVQ4M78WRE/agent byok lifecycle#0 intent=test.agent.byok step theExecutionRunsAndReportsIsolation…\nstep: theExecutionRunsAndReportsIsolation\nreason: the runtime environment CI_REPORTS_BASE names no production endpoint\n# Subtest: theExecutionRunsAndReportsIsolation\nnot ok 1 - the runtime environment CI_REPORTS_BASE names no production endpoint\n  ---\n  stack: |\n    call (../../core/blong-chain/executor.ts:469:28)\n    Proxy.<anonymous> (../../core/blong-chain/executor.ts:498:44)\n    theExecutionRunsAndReportsIsolation (server/test/test/testAgentByok.ts:618:32)\n    executeStepFn (../../core/blong-chain/executor.ts:1005:34)\n    Test.<anonymous> (../../core/blong-chain/executor.ts:1174:17)\n  at:\n    fileName: ../../core/blong-chain/executor.ts\n    lineNumber: 469\n    columnNumber: 28\n    functionName: call"
+          "trace": "traces/977f0876-816d-49a6-82cc-8aef97a189fb-attachment.zip"
         }
       ]
     },
@@ -94,16 +66,16 @@
       ],
       "counts": {
         "total": 176,
-        "passed": 175,
+        "passed": 171,
         "failed": 0,
-        "flaky": 1,
+        "flaky": 5,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
           "suite": "reference.play.ts › Reference",
-          "test": "cleanup the sport this spec created",
+          "test": "cleanup sport sport",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -111,7 +83,55 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/b6659a4d-a95a-4989-a1a2-a214d9b7ba61-attachment.zip"
+          "trace": "traces/2cf0690e-dfd9-4842-b30f-4849ec15b2af-attachment.zip"
+        },
+        {
+          "suite": "reference.play.ts › Reference",
+          "test": "create sport area",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/3ef4d1f6-0ea3-42c1-aed0-e3212363c403-attachment.zip"
+        },
+        {
+          "suite": "records.play.ts › Documents and awards",
+          "test": "edit sport award",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/dd85d8ad-ecf2-49fe-8fc6-6dea6d81a35b-attachment.zip"
+        },
+        {
+          "suite": "bgModels.play.ts",
+          "test": "open sport.club.browse +5",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/5b9c2239-a9cf-4b97-b44d-3f7fd993c06c-attachment.zip"
+        },
+        {
+          "suite": "bgModels.play.ts",
+          "test": "open sport.discipline.browse +5",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/b3d78241-37bf-41fe-b550-82b7118b0906-attachment.zip"
         }
       ]
     }

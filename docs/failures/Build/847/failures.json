@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T15:22:57.765Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 847,
+  "commit": "4cca67e1375b7bdeeb3042abd7c37944d9416b71",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51360945881",
+  "totals": {
+    "packages": 2,
+    "tests": 7,
+    "failed": 2,
+    "flaky": 5,
+    "newFailures": 7
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-access",
+      "path": "realm/blong-access",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 107,
+        "passed": 105,
+        "failed": 2,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "capability.play.ts › Access Capability",
+          "test": "create access capability",
+          "status": "failed",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/56af4d97-8c3e-4184-b3d7-cd63d88f3152-attachment.zip"
+        },
+        {
+          "suite": "capability.play.ts › Access Capability",
+          "test": "edit access capability",
+          "status": "failed",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/977f0876-816d-49a6-82cc-8aef97a189fb-attachment.zip"
+        }
+      ]
+    },
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 176,
+        "passed": 171,
+        "failed": 0,
+        "flaky": 5,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "reference.play.ts › Reference",
+          "test": "cleanup sport sport",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/2cf0690e-dfd9-4842-b30f-4849ec15b2af-attachment.zip"
+        },
+        {
+          "suite": "reference.play.ts › Reference",
+          "test": "create sport area",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/3ef4d1f6-0ea3-42c1-aed0-e3212363c403-attachment.zip"
+        },
+        {
+          "suite": "records.play.ts › Documents and awards",
+          "test": "edit sport award",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/dd85d8ad-ecf2-49fe-8fc6-6dea6d81a35b-attachment.zip"
+        },
+        {
+          "suite": "bgModels.play.ts",
+          "test": "open sport.club.browse +5",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/5b9c2239-a9cf-4b97-b44d-3f7fd993c06c-attachment.zip"
+        },
+        {
+          "suite": "bgModels.play.ts",
+          "test": "open sport.discipline.browse +5",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/b3d78241-37bf-41fe-b550-82b7118b0906-attachment.zip"
+        }
+      ]
+    }
+  ]
+}
