@@ -1,0 +1,29 @@
+{
+  "package": "blong-agent",
+  "status": "failed",
+  "counts": {
+    "total": 455,
+    "passed": 454,
+    "failed": 1,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 7693.723,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "failed",
+      "counts": {
+        "total": 455,
+        "passed": 454,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 89925
+    }
+  ]
+}

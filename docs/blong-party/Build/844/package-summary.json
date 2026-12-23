@@ -1,0 +1,42 @@
+{
+  "package": "blong-party",
+  "status": "flaky",
+  "counts": {
+    "total": 110,
+    "passed": 109,
+    "failed": 0,
+    "flaky": 1,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 328401.978,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "passed",
+      "counts": {
+        "total": 92,
+        "passed": 92,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 43686
+    },
+    {
+      "runner": "playwright",
+      "status": "flaky",
+      "counts": {
+        "total": 18,
+        "passed": 17,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 174239
+    }
+  ]
+}
