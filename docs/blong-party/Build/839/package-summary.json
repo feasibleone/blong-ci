@@ -1,0 +1,29 @@
+{
+  "package": "blong-party",
+  "status": "failed",
+  "counts": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 8507.777,
+  "outsideTestsMs": 1398.223,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "failed",
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 9906
+    }
+  ]
+}

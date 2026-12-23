@@ -1,0 +1,721 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T11:31:41.716Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 839,
+  "commit": "cc40881606075ebfeb3f4076fd02de10bd6b0970",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51317014469",
+  "totals": {
+    "packages": 20,
+    "tests": 38,
+    "failed": 38,
+    "flaky": 0,
+    "newFailures": 0
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-access",
+      "path": "realm/blong-access",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 9,
+        "passed": 8,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/realm/blong-access\n    2026-12-23T11:30:15.225Z warn  Watch event conformance.problem conformance: handler browser/test/test/testAuthorizationFlow.ts: 'handler' has no allowed pl…\n    2026-12-23T11:30:15.231Z warn  Watch event conformance.problem conformance: handler browser/test/test/testSessionFlow.ts: 'handler' has no allowed placemen…\n    2026-12-23T11:30:15.638Z info  Registry event discovery.summary discovery: [object Object],[object Object],[object Object] realm(s), [object Object],[objec…\n    2026-12-23T11:30:15.640Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAuthorizationFlow.ts: 'handler' has no allowed…\n    2026-12-23T11:30:15.641Z warn  Registry event conformance.problem conformance: handler browser/test/test/testSessionFlow.ts: 'handler' has no allowed place…\n    1..0 # no tests found\nnot ok 2 - index.test.ts # time=6003.347ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-access\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-access/index.test.ts\n  jobId: 0"
+        }
+      ]
+    },
+    {
+      "package": "blong-blob",
+      "path": "realm/blong-blob",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 230,
+        "passed": 229,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "      cwd: /home/runner/work/blong/blong/realm/blong-blob\n    2026-12-23T11:28:52.665Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:28:53.953Z warn  Watch event conformance.problem conformance: handler browser/test/test/testAuthorizationFlow.ts: 'handler' has no allowed pl…\n    2026-12-23T11:28:53.959Z warn  Watch event conformance.problem conformance: handler browser/test/test/testSessionFlow.ts: 'handler' has no allowed placemen…\n    2026-12-23T11:28:54.101Z warn  Watch event conformance.problem conformance: handler browser/test/test/testPortalScope.ts: 'handler' has no allowed placemen…\n    2026-12-23T11:28:55.140Z info  Registry event discovery.summary discovery: [object Object],[object Object],[object Object],[object Object] realm(s), [objec…\n    2026-12-23T11:28:55.146Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAuthorizationFlow.ts: 'handler' has no allowed…\n    2026-12-23T11:28:55.146Z warn  Registry event conformance.problem conformance: handler browser/test/test/testSessionFlow.ts: 'handler' has no allowed place…\n    2026-12-23T11:28:55.147Z warn  Registry event conformance.problem conformance: handler browser/test/test/testPortalScope.ts: 'handler' has no allowed place…\n    1..0 # no tests found\nnot ok 5 - index.test.ts # time=9736.076ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-blob\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-blob/index.test.ts\n  jobId: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-cucumber",
+      "path": "core/blong-cucumber",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "    2026-12-23T11:25:56.846Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/core/blong-cucumber\n    2026-12-23T11:25:57.340Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:25:57.734Z warn  Watch event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:25:57.773Z info  Registry event discovery.summary discovery: [object Object] realm(s), [object Object],[object Object],[object Object],[objec…\n    2026-12-23T11:25:57.775Z warn  Registry event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (brow…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=5508.718ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/core/blong-cucumber\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/core/blong-cucumber/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-dev",
+      "path": "tools/blong-dev",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 2474,
+        "passed": 2470,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 3,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "src/repo/runtimeImportGuard.test.ts",
+          "test": "no deployed source imports another platform package › the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib or reach a published subpath, and keep the reasoning in memory",
+          "status": "failed",
+          "runner": "tap",
+          "file": "src/repo/runtimeImportGuard.test.ts",
+          "line": 180,
+          "message": "--- expected\n+++ actual\n@@ -1,1 +1,3 @@\n-Array []\n+Array [\n+  \"realm/blong-fs/source/testSupport.ts:12:@feasibleone/blong-mle\",\n+]",
+          "stack": "Test.<anonymous> (src/repo/runtimeImportGuard.test.ts:180:7)\nsrc/repo/runtimeImportGuard.test.ts:173:1\n",
+          "evidence": "1..1\nok 2 - the guard reports a package’s source ignored by the root file, not by its own # time=17.823ms\n\n1..2\n# time=155.669ms\nok 66 - src/repo/ignoredSourceGuard.test.ts # time=155.669ms\n\n# Subtest: src/repo/runtimeImportGuard.test.ts\n# Subtest: no deployed source imports another platform package\nok 1 - the repository root is above the working directory\nnot ok 2 - the artifact carries only its own packages and the image supplies @feasibleone/blong and @feasibleone/blong-fn — inject helpers through lib …\n  ---\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,3 @@\n    -Array []\n    +Array [\n    +  \"realm/blong-fs/source/testSupport.ts:12:@feasibleone/blong-mle\",\n    +]\n  at:\n    fileName: src/repo/runtimeImportGuard.test.ts\n    lineNumber: 180"
+        }
+      ]
+    },
+    {
+      "package": "blong-eip",
+      "path": "demo/blong-eip",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/demo/blong-eip\n    2026-12-23T11:25:37.355Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:25:37.546Z warn  Watch event conformance.problem conformance: orchestrator test/mockDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:25:37.604Z warn  Watch event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:25:37.763Z info  Registry event discovery.summary discovery: [object Object] realm(s), [object Object],[object Object],[object Object],[objec…\n    2026-12-23T11:25:37.766Z warn  Registry event conformance.problem conformance: orchestrator test/mockDispatch.ts: 'orchestrator' does not belong here (brow…\n    2026-12-23T11:25:37.768Z warn  Registry event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (brow…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=4254.426ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/demo/blong-eip\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/demo/blong-eip/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-gateway",
+      "path": "realm/blong-gateway",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "    2026-12-23T11:24:52.285Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/realm/blong-gateway\n    2026-12-23T11:24:52.506Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:24:53.089Z warn  Watch event conformance.problem conformance: handler browser/test/test/testMeterHttpFlow.ts: 'handler' has no allowed placem…\n    2026-12-23T11:24:53.967Z info  Registry event discovery.summary discovery: [object Object],[object Object],[object Object] realm(s), [object Object],[objec…\n    2026-12-23T11:24:53.970Z warn  Registry event conformance.problem conformance: handler browser/test/test/testMeterHttpFlow.ts: 'handler' has no allowed pla…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=5444.935ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-gateway\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-gateway/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-int-adapter",
+      "path": "test/blong-int-adapter",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 31,
+        "passed": 18,
+        "failed": 13,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "blob.test.ts",
+          "test": "blong int-adapter › blob store on s3 › cleanup › getaddrinfo EAI_AGAIN rpc-blob",
+          "status": "failed",
+          "runner": "tap",
+          "file": "../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js",
+          "line": 868,
+          "stack": "ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n",
+          "evidence": "2026-12-23T11:22:53.756Z info  Server listening at http://10.1.0.166:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC2]\n2026-12-23T11:22:53.757Z info  Server listening at http://172.18.0.1:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC3]\n2026-12-23T11:22:53.758Z warn  gateway gateway listening at random port 38823 [lukaot://t/9d26c0d66b06 p=01MAHA7KDXSPPDZ1RQHYYCCK99]\n2026-12-23T11:22:53.951Z warn  RpcClientImpl event remote.methodNotFound flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 leg=blob.upload.prepare#1 inten…\n2026-12-23T11:22:53.982Z error Watch flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 intent=test.blobStorageS3 step upload failed: getaddrinfo EAI_AGAIN…\nstep: upload\nreason: getaddrinfo EAI_AGAIN rpc-blob\n# Subtest: blong int-adapter\n# Subtest: blob store on s3\n# Subtest: upload\nnot ok 1 - getaddrinfo EAI_AGAIN rpc-blob\n  ---\n  stack: |\n    ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n  at:\n    fileName: ../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js\n    lineNumber: 868\n    columnNumber: 107\n    typeName: ClientRequest\n    methodName: <anonymous>\n    functionName: ClientRequest.<anonymous>\n  type: RequestError\n  code: EAI_AGAIN"
+        },
+        {
+          "suite": "blob.test.ts",
+          "test": "blong int-adapter › blob store on s3 › missing › getaddrinfo EAI_AGAIN rpc-blob",
+          "status": "failed",
+          "runner": "tap",
+          "file": "../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js",
+          "line": 868,
+          "stack": "ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n",
+          "evidence": "2026-12-23T11:22:53.756Z info  Server listening at http://10.1.0.166:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC2]\n2026-12-23T11:22:53.757Z info  Server listening at http://172.18.0.1:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC3]\n2026-12-23T11:22:53.758Z warn  gateway gateway listening at random port 38823 [lukaot://t/9d26c0d66b06 p=01MAHA7KDXSPPDZ1RQHYYCCK99]\n2026-12-23T11:22:53.951Z warn  RpcClientImpl event remote.methodNotFound flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 leg=blob.upload.prepare#1 inten…\n2026-12-23T11:22:53.982Z error Watch flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 intent=test.blobStorageS3 step upload failed: getaddrinfo EAI_AGAIN…\nstep: upload\nreason: getaddrinfo EAI_AGAIN rpc-blob\n# Subtest: blong int-adapter\n# Subtest: blob store on s3\n# Subtest: upload\nnot ok 1 - getaddrinfo EAI_AGAIN rpc-blob\n  ---\n  stack: |\n    ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n  at:\n    fileName: ../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js\n    lineNumber: 868\n    columnNumber: 107\n    typeName: ClientRequest\n    methodName: <anonymous>\n    functionName: ClientRequest.<anonymous>\n  type: RequestError\n  code: EAI_AGAIN"
+        },
+        {
+          "suite": "blob.test.ts",
+          "test": "blong int-adapter › blob store on s3 › read › getaddrinfo EAI_AGAIN rpc-blob",
+          "status": "failed",
+          "runner": "tap",
+          "file": "../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js",
+          "line": 868,
+          "stack": "ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n",
+          "evidence": "2026-12-23T11:22:53.756Z info  Server listening at http://10.1.0.166:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC2]\n2026-12-23T11:22:53.757Z info  Server listening at http://172.18.0.1:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC3]\n2026-12-23T11:22:53.758Z warn  gateway gateway listening at random port 38823 [lukaot://t/9d26c0d66b06 p=01MAHA7KDXSPPDZ1RQHYYCCK99]\n2026-12-23T11:22:53.951Z warn  RpcClientImpl event remote.methodNotFound flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 leg=blob.upload.prepare#1 inten…\n2026-12-23T11:22:53.982Z error Watch flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 intent=test.blobStorageS3 step upload failed: getaddrinfo EAI_AGAIN…\nstep: upload\nreason: getaddrinfo EAI_AGAIN rpc-blob\n# Subtest: blong int-adapter\n# Subtest: blob store on s3\n# Subtest: upload\nnot ok 1 - getaddrinfo EAI_AGAIN rpc-blob\n  ---\n  stack: |\n    ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n  at:\n    fileName: ../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js\n    lineNumber: 868\n    columnNumber: 107\n    typeName: ClientRequest\n    methodName: <anonymous>\n    functionName: ClientRequest.<anonymous>\n  type: RequestError\n  code: EAI_AGAIN"
+        },
+        {
+          "suite": "blob.test.ts",
+          "test": "blong int-adapter › blob store on s3 › record › getaddrinfo EAI_AGAIN rpc-blob",
+          "status": "failed",
+          "runner": "tap",
+          "file": "../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js",
+          "line": 868,
+          "stack": "ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n",
+          "evidence": "2026-12-23T11:22:53.756Z info  Server listening at http://10.1.0.166:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC2]\n2026-12-23T11:22:53.757Z info  Server listening at http://172.18.0.1:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC3]\n2026-12-23T11:22:53.758Z warn  gateway gateway listening at random port 38823 [lukaot://t/9d26c0d66b06 p=01MAHA7KDXSPPDZ1RQHYYCCK99]\n2026-12-23T11:22:53.951Z warn  RpcClientImpl event remote.methodNotFound flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 leg=blob.upload.prepare#1 inten…\n2026-12-23T11:22:53.982Z error Watch flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 intent=test.blobStorageS3 step upload failed: getaddrinfo EAI_AGAIN…\nstep: upload\nreason: getaddrinfo EAI_AGAIN rpc-blob\n# Subtest: blong int-adapter\n# Subtest: blob store on s3\n# Subtest: upload\nnot ok 1 - getaddrinfo EAI_AGAIN rpc-blob\n  ---\n  stack: |\n    ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n  at:\n    fileName: ../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js\n    lineNumber: 868\n    columnNumber: 107\n    typeName: ClientRequest\n    methodName: <anonymous>\n    functionName: ClientRequest.<anonymous>\n  type: RequestError\n  code: EAI_AGAIN"
+        },
+        {
+          "suite": "blob.test.ts",
+          "test": "blong int-adapter › blob store on s3 › remove › getaddrinfo EAI_AGAIN rpc-blob",
+          "status": "failed",
+          "runner": "tap",
+          "file": "../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js",
+          "line": 868,
+          "stack": "ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n",
+          "evidence": "2026-12-23T11:22:53.756Z info  Server listening at http://10.1.0.166:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC2]\n2026-12-23T11:22:53.757Z info  Server listening at http://172.18.0.1:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC3]\n2026-12-23T11:22:53.758Z warn  gateway gateway listening at random port 38823 [lukaot://t/9d26c0d66b06 p=01MAHA7KDXSPPDZ1RQHYYCCK99]\n2026-12-23T11:22:53.951Z warn  RpcClientImpl event remote.methodNotFound flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 leg=blob.upload.prepare#1 inten…\n2026-12-23T11:22:53.982Z error Watch flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 intent=test.blobStorageS3 step upload failed: getaddrinfo EAI_AGAIN…\nstep: upload\nreason: getaddrinfo EAI_AGAIN rpc-blob\n# Subtest: blong int-adapter\n# Subtest: blob store on s3\n# Subtest: upload\nnot ok 1 - getaddrinfo EAI_AGAIN rpc-blob\n  ---\n  stack: |\n    ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n  at:\n    fileName: ../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js\n    lineNumber: 868\n    columnNumber: 107\n    typeName: ClientRequest\n    methodName: <anonymous>\n    functionName: ClientRequest.<anonymous>\n  type: RequestError\n  code: EAI_AGAIN"
+        },
+        {
+          "suite": "blob.test.ts",
+          "test": "blong int-adapter › blob store on s3 › upload › getaddrinfo EAI_AGAIN rpc-blob",
+          "status": "failed",
+          "runner": "tap",
+          "file": "../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js",
+          "line": 868,
+          "stack": "ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n",
+          "evidence": "2026-12-23T11:22:53.756Z info  Server listening at http://10.1.0.166:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC2]\n2026-12-23T11:22:53.757Z info  Server listening at http://172.18.0.1:38823 [lukaot://t/66dfd34d2658 p=01MAHA7KDWTCV43XFVDNJDEVC3]\n2026-12-23T11:22:53.758Z warn  gateway gateway listening at random port 38823 [lukaot://t/9d26c0d66b06 p=01MAHA7KDXSPPDZ1RQHYYCCK99]\n2026-12-23T11:22:53.951Z warn  RpcClientImpl event remote.methodNotFound flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 leg=blob.upload.prepare#1 inten…\n2026-12-23T11:22:53.982Z error Watch flow=01MAHA7KHNYMQM9QCVCNQGNKCZ/blob store on s3#0 intent=test.blobStorageS3 step upload failed: getaddrinfo EAI_AGAIN…\nstep: upload\nreason: getaddrinfo EAI_AGAIN rpc-blob\n# Subtest: blong int-adapter\n# Subtest: blob store on s3\n# Subtest: upload\nnot ok 1 - getaddrinfo EAI_AGAIN rpc-blob\n  ---\n  stack: |\n    ClientRequest.<anonymous> (../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js:868:107)\n  at:\n    fileName: ../../common/temp/node_modules/.pnpm/got@14.6.6/node_modules/got/dist/source/core/index.js\n    lineNumber: 868\n    columnNumber: 107\n    typeName: ClientRequest\n    methodName: <anonymous>\n    functionName: ClientRequest.<anonymous>\n  type: RequestError\n  code: EAI_AGAIN"
+        },
+        {
+          "suite": "kafka.test.ts",
+          "test": "kafka.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "kafka.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: vault.test.ts\n    2026-12-23T11:23:13.371Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n    2026-12-23T11:23:14.451Z warn  Watch event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put in…\n    2026-12-23T11:23:14.695Z info  Registry event discovery.summary discovery: [object Object],[object Object] realm(s), [object Object],[object Object],[objec…\n    2026-12-23T11:23:14.696Z warn  Registry event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put…\n    1..0 # no tests found\nnot ok 11 - vault.test.ts # time=5886.041ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n  externalID: vault.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-adapter/vault.test.ts\n  jobId: 0"
+        },
+        {
+          "suite": "keycloak.test.ts",
+          "test": "keycloak.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "keycloak.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: vault.test.ts\n    2026-12-23T11:23:13.371Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n    2026-12-23T11:23:14.451Z warn  Watch event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put in…\n    2026-12-23T11:23:14.695Z info  Registry event discovery.summary discovery: [object Object],[object Object] realm(s), [object Object],[object Object],[objec…\n    2026-12-23T11:23:14.696Z warn  Registry event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put…\n    1..0 # no tests found\nnot ok 11 - vault.test.ts # time=5886.041ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n  externalID: vault.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-adapter/vault.test.ts\n  jobId: 0"
+        },
+        {
+          "suite": "mongodb.test.ts",
+          "test": "mongodb.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "mongodb.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: vault.test.ts\n    2026-12-23T11:23:13.371Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n    2026-12-23T11:23:14.451Z warn  Watch event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put in…\n    2026-12-23T11:23:14.695Z info  Registry event discovery.summary discovery: [object Object],[object Object] realm(s), [object Object],[object Object],[objec…\n    2026-12-23T11:23:14.696Z warn  Registry event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put…\n    1..0 # no tests found\nnot ok 11 - vault.test.ts # time=5886.041ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n  externalID: vault.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-adapter/vault.test.ts\n  jobId: 0"
+        },
+        {
+          "suite": "mysql.test.ts",
+          "test": "mysql.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "mysql.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: vault.test.ts\n    2026-12-23T11:23:13.371Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n    2026-12-23T11:23:14.451Z warn  Watch event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put in…\n    2026-12-23T11:23:14.695Z info  Registry event discovery.summary discovery: [object Object],[object Object] realm(s), [object Object],[object Object],[objec…\n    2026-12-23T11:23:14.696Z warn  Registry event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put…\n    1..0 # no tests found\nnot ok 11 - vault.test.ts # time=5886.041ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n  externalID: vault.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-adapter/vault.test.ts\n  jobId: 0"
+        },
+        {
+          "suite": "redis.test.ts",
+          "test": "redis.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "redis.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: vault.test.ts\n    2026-12-23T11:23:13.371Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n    2026-12-23T11:23:14.451Z warn  Watch event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put in…\n    2026-12-23T11:23:14.695Z info  Registry event discovery.summary discovery: [object Object],[object Object] realm(s), [object Object],[object Object],[objec…\n    2026-12-23T11:23:14.696Z warn  Registry event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put…\n    1..0 # no tests found\nnot ok 11 - vault.test.ts # time=5886.041ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n  externalID: vault.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-adapter/vault.test.ts\n  jobId: 0"
+        },
+        {
+          "suite": "s3.test.ts",
+          "test": "s3.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "s3.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: vault.test.ts\n    2026-12-23T11:23:13.371Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n    2026-12-23T11:23:14.451Z warn  Watch event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put in…\n    2026-12-23T11:23:14.695Z info  Registry event discovery.summary discovery: [object Object],[object Object] realm(s), [object Object],[object Object],[objec…\n    2026-12-23T11:23:14.696Z warn  Registry event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put…\n    1..0 # no tests found\nnot ok 11 - vault.test.ts # time=5886.041ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n  externalID: vault.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-adapter/vault.test.ts\n  jobId: 0"
+        },
+        {
+          "suite": "vault.test.ts",
+          "test": "vault.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "vault.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: vault.test.ts\n    2026-12-23T11:23:13.371Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n    2026-12-23T11:23:14.451Z warn  Watch event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put in…\n    2026-12-23T11:23:14.695Z info  Registry event discovery.summary discovery: [object Object],[object Object] realm(s), [object Object],[object Object],[objec…\n    2026-12-23T11:23:14.696Z warn  Registry event conformance.problem conformance: plain-module test/fixtures/secret.ts: probably a generic source code was put…\n    1..0 # no tests found\nnot ok 11 - vault.test.ts # time=5886.041ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n  externalID: vault.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-adapter/vault.test.ts\n  jobId: 0"
+        }
+      ]
+    },
+    {
+      "package": "blong-int-runtime",
+      "path": "test/blong-int-runtime",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "    2026-12-23T11:22:38.591Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-runtime\n    2026-12-23T11:22:38.966Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:22:39.302Z warn  Watch event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:22:39.399Z info  Registry event discovery.summary discovery: [object Object] realm(s), [object Object],[object Object],[object Object],[objec…\n    2026-12-23T11:22:39.401Z warn  Registry event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (brow…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=4499.071ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-runtime\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-runtime/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-int-sql",
+      "path": "test/blong-int-sql",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-sql\n    2026-12-23T11:22:32.558Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:22:32.859Z warn  Watch event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:22:32.895Z warn  Watch event conformance.problem conformance: plain-module adapter/sql/withDeadlockTimeout.ts: probably a generic source code…\n    2026-12-23T11:22:33.265Z info  Registry event discovery.summary discovery: [object Object] realm(s), [object Object],[object Object],[object Object],[objec…\n    2026-12-23T11:22:33.266Z warn  Registry event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (brow…\n    2026-12-23T11:22:33.267Z warn  Registry event conformance.problem conformance: plain-module adapter/sql/withDeadlockTimeout.ts: probably a generic source c…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=4706.657ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-sql\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-sql/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-kopi",
+      "path": "core/blong-kopi",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "      argv: []\n      cwd: /home/runner/work/blong/blong/core/blong-kopi\n    2026-12-23T11:22:26.964Z warn  Watch event conformance.problem conformance: handler browser/test/test/testAuthorizationFlow.ts: 'handler' has no allowed pl…\n    2026-12-23T11:22:26.972Z warn  Watch event conformance.problem conformance: handler browser/test/test/testSessionFlow.ts: 'handler' has no allowed placemen…\n    2026-12-23T11:22:27.008Z warn  Watch event conformance.problem conformance: handler browser/test/test/test$Object.flow.ts: 'handler' has no allowed placeme…\n    2026-12-23T11:22:27.236Z info  Registry event discovery.summary discovery: [object Object],[object Object],[object Object],[object Object] realm(s), [objec…\n    2026-12-23T11:22:27.238Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAuthorizationFlow.ts: 'handler' has no allowed…\n    2026-12-23T11:22:27.238Z warn  Registry event conformance.problem conformance: handler browser/test/test/testSessionFlow.ts: 'handler' has no allowed place…\n    2026-12-23T11:22:27.238Z warn  Registry event conformance.problem conformance: handler browser/test/test/test$Object.flow.ts: 'handler' has no allowed plac…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=4264.633ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/core/blong-kopi\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/core/blong-kopi/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-kukum",
+      "path": "core/blong-kukum",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 671,
+        "passed": 666,
+        "failed": 5,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "e2e.test.ts",
+          "test": "the realm runs its server and browser tests over the added entity › the added browser group ran",
+          "status": "failed",
+          "runner": "tap",
+          "file": "e2e.test.ts",
+          "line": 196,
+          "message": "--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-/e2e flow browser › addGadget$/m\n+\"# e2e-realm: 0 passed, 1 failed (1 total)\"",
+          "stack": "Test.<anonymous> (e2e.test.ts:196:11)\n",
+          "evidence": "    Test.<anonymous> (e2e.test.ts:195:11)\n  source: >2\n            const names = [summary, ...passed].join('\\n');\n            t.match(names, /(^| › )addGadget$/m, 'the added server test ran: add');\n            t.match(names, /(^| › )findGadget$/m, 'the added server test ran: find');\n    ----------^\n            t.match(names, /e2e flow browser › addGadget$/m, 'the added browser group ran');\n        },\n  ...\n\nnot ok 7 - the added browser group ran\n  ---\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,1 @@\n    -/e2e flow browser › addGadget$/m\n    +\"# e2e-realm: 0 passed, 1 failed (1 total)\"\n  at:\n    fileName: e2e.test.ts\n    lineNumber: 196\n    columnNumber: 11\n    typeName: Test"
+        },
+        {
+          "suite": "e2e.test.ts",
+          "test": "the realm runs its server and browser tests over the added entity › the added server test ran: add",
+          "status": "failed",
+          "runner": "tap",
+          "file": "e2e.test.ts",
+          "line": 194,
+          "message": "--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-/(^| › )addGadget$/m\n+\"# e2e-realm: 0 passed, 1 failed (1 total)\"",
+          "stack": "Test.<anonymous> (e2e.test.ts:194:11)\n",
+          "evidence": "            const names = [summary, ...passed].join('\\n');\n            t.match(names, /(^| › )addGadget$/m, 'the added server test ran: add');\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,1 @@\n    -0\n    +1\n  ...\n\nnot ok 5 - the added server test ran: add\n  ---\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,1 @@\n    -/(^| › )addGadget$/m\n    +\"# e2e-realm: 0 passed, 1 failed (1 total)\"\n  at:\n    fileName: e2e.test.ts\n    lineNumber: 194\n    columnNumber: 11\n    typeName: Test"
+        },
+        {
+          "suite": "e2e.test.ts",
+          "test": "the realm runs its server and browser tests over the added entity › the added server test ran: find",
+          "status": "failed",
+          "runner": "tap",
+          "file": "e2e.test.ts",
+          "line": 195,
+          "message": "--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-/(^| › )findGadget$/m\n+\"# e2e-realm: 0 passed, 1 failed (1 total)\"",
+          "stack": "Test.<anonymous> (e2e.test.ts:195:11)\n",
+          "evidence": "    Test.<anonymous> (e2e.test.ts:194:11)\n  source: >2\n            t.equal(failed, 0, 'the report records no failing test');\n            const names = [summary, ...passed].join('\\n');\n            t.match(names, /(^| › )addGadget$/m, 'the added server test ran: add');\n    ----------^\n            t.match(names, /(^| › )findGadget$/m, 'the added server test ran: find');\n            t.match(names, /e2e flow browser › addGadget$/m, 'the added browser group ran');\n  ...\n\nnot ok 6 - the added server test ran: find\n  ---\n  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,1 @@\n    -/(^| › )findGadget$/m\n    +\"# e2e-realm: 0 passed, 1 failed (1 total)\"\n  at:\n    fileName: e2e.test.ts\n    lineNumber: 195\n    columnNumber: 11\n    typeName: Test"
+        },
+        {
+          "suite": "e2e.test.ts",
+          "test": "the realm runs its server and browser tests over the added entity › the realm suite exits 0",
+          "status": "failed",
+          "runner": "tap",
+          "file": "e2e.test.ts",
+          "line": 179,
+          "message": "assertion failed (===)\n--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-0\n+1",
+          "stack": "Test.<anonymous> (e2e.test.ts:179:11)\n",
+          "evidence": "ok 2 - regenerated meta/type/gadget.ts\nok 3 - regenerated server/test/test/testGadget.ts\nok 4 - regenerated browser/test/test/testGadget.flow.ts\nok 5 - regenerated meta/model/e2eGadgetModel.ts\nok 6 - every generated test group was registered\nok 7 - the committed baselines survived the regeneration\n1..7\nok 1 - the fixtures are regenerated from the templates on every run # time=34.815ms\n\n# Subtest: the realm runs its server and browser tests over the added entity\nnot ok 1 - the realm suite exits 0\n  ---\n  compare: ===\n  at:\n    fileName: e2e.test.ts\n    lineNumber: 179\n    columnNumber: 11\n    typeName: Test\n  stack: |\n    Test.<anonymous> (e2e.test.ts:179:11)\n  source: >2\n            }"
+        },
+        {
+          "suite": "e2e.test.ts",
+          "test": "the realm runs its server and browser tests over the added entity › the report records no failing test",
+          "status": "failed",
+          "runner": "tap",
+          "file": "e2e.test.ts",
+          "line": 192,
+          "message": "assertion failed (===)\n--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-0\n+1",
+          "stack": "Test.<anonymous> (e2e.test.ts:192:11)\n",
+          "evidence": "  diff: |\n    --- expected\n    +++ actual\n    @@ -1,1 +1,1 @@\n    -0\n    +1\n  ...\n\nok 2 - no tap failures in the console output\nok 3 - the tap leg reported into the package (the report holds every runner that did)\nnot ok 4 - the report records no failing test\n  ---\n  compare: ===\n  at:\n    fileName: e2e.test.ts\n    lineNumber: 192\n    columnNumber: 11\n    typeName: Test\n  stack: |\n    Test.<anonymous> (e2e.test.ts:192:11)\n  source: >2\n                'the tap leg reported into the package (the report holds every runner that did)',\n            );"
+        }
+      ]
+    },
+    {
+      "package": "blong-party",
+      "path": "realm/blong-party",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "    2026-12-23T11:19:21.808Z warn  Registry event conformance.problem conformance: lib browser/test/test/aclFixture.ts: 'lib' has no allowed placement in 'brow…\n    2026-12-23T11:19:21.808Z warn  Registry event conformance.problem conformance: lib browser/test/test/aclMatrix.ts: 'lib' has no allowed placement in 'brows…\n    2026-12-23T11:19:21.809Z warn  Registry event conformance.problem conformance: lib browser/test/test/aclSteps.ts: 'lib' has no allowed placement in 'browse…\n    2026-12-23T11:19:21.809Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAclDiagnostics.ts: 'handler' has no allowed pl…\n    2026-12-23T11:19:21.810Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAclMatrix.ts: 'handler' has no allowed placeme…\n    2026-12-23T11:19:21.810Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAclMatrixApplication.ts: 'handler' has no allo…\n    2026-12-23T11:19:21.810Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAclMatrixService.ts: 'handler' has no allowed …\n    2026-12-23T11:19:21.810Z warn  Registry event conformance.problem conformance: handler browser/test/test/testPhoto.ts: 'handler' has no allowed placement i…\n    2026-12-23T11:19:21.810Z warn  Registry event conformance.problem conformance: handler browser/test/test/testRegistrationFlow.ts: 'handler' has no allowed …\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=8507.777ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-party\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-party/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-realm",
+      "path": "core/blong-realm",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 27,
+        "passed": 25,
+        "failed": 2,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "        test('the blong.doc model declares the API docs card page', async t => {\n\n        ^\n            const build = (modelFactory as unknown as () => () => Promise<DocModel>)();\n            const spec = await build();\n      ...\n\n    1..1\n    # time=109.434ms\nnot ok 2 - meta/model/blongDocModel.test.ts # time=109.434ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/core/blong-realm\n  externalID: meta/model/blongDocModel.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/core/blong-realm/meta/model/blongDocModel.test.ts\n  jobId: 2"
+        },
+        {
+          "suite": "meta/model/blongDocModel.test.ts",
+          "test": "the blong.doc model declares the API docs card page › should be equal",
+          "status": "failed",
+          "runner": "tap",
+          "file": "meta/model/blongDocModel.test.ts",
+          "line": 34,
+          "message": "assertion failed (===)\n--- expected\n+++ actual\n@@ -1,1 +1,1 @@\n-docName\n+doc.docName",
+          "stack": "Test.<anonymous> (meta/model/blongDocModel.test.ts:34:7)\n",
+          "evidence": "# Subtest: meta/model/blongDocModel.test.ts\n# Subtest: the blong.doc model declares the API docs card page\nok 1 - should be equal\nok 2 - should be equal\nok 3 - should be equal\nok 4 - should be equal\nok 5 - should be equal\nok 6 - should be equal\nok 7 - should be equal\nnot ok 8 - should be equal\n  ---\n  compare: ===\n  at:\n    fileName: meta/model/blongDocModel.test.ts\n    lineNumber: 34\n    columnNumber: 7\n    typeName: Test\n  stack: |\n    Test.<anonymous> (meta/model/blongDocModel.test.ts:34:7)\n  source: |2\n        t.equal(spec.menu?.icon, 'pi pi-book');\n        t.equal(spec.keyField, 'docId');"
+        }
+      ]
+    },
+    {
+      "package": "blong-sim-api",
+      "path": "test/blong-sim-api",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 16,
+        "passed": 15,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "    2026-12-23T11:19:00.158Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-sim-api\n    2026-12-23T11:19:00.581Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:19:01.013Z warn  Watch event conformance.problem conformance: orchestrator server/test/testDispatch.ts: 'orchestrator' does not belong here (…\n    2026-12-23T11:19:01.037Z info  Registry event discovery.summary discovery: [object Object],[object Object] realm(s), [object Object],[object Object],[objec…\n    2026-12-23T11:19:01.038Z warn  Registry event conformance.problem conformance: orchestrator server/test/testDispatch.ts: 'orchestrator' does not belong her…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=5879.728ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-sim-api\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-sim-api/index.test.ts\n  jobId: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-sim-tcp",
+      "path": "test/blong-sim-tcp",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "    2026-12-23T11:18:52.270Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-sim-tcp\n    2026-12-23T11:18:52.682Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:18:53.337Z warn  Watch event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:18:53.385Z info  Registry event discovery.summary discovery: [object Object] realm(s), [object Object],[object Object],[object Object],[objec…\n    2026-12-23T11:18:53.387Z warn  Registry event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (brow…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=5688.821ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-sim-tcp\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-sim-tcp/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "    [mock-google] listening on http://localhost:9350\n    2026-12-23T11:18:44.229Z warn  server operation \"start blob\" took 1338ms [lukaot://t/b3bc4faa98b9]\n      label: start blob\n      elapsedMs: 1338\n      progress: {\"done\":1,\"total\":1}\n    2026-12-23T11:18:45.572Z info  Registry event discovery.summary discovery: [object Object],[object Object],[object Object],[object Object] realm(s), [objec…\n    2026-12-23T11:18:45.574Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAuthorizationFlow.ts: 'handler' has no allowed…\n    2026-12-23T11:18:45.575Z warn  Registry event conformance.problem conformance: handler browser/test/test/testSessionFlow.ts: 'handler' has no allowed place…\n    2026-12-23T11:18:45.575Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAthlete.flow.ts: 'handler' has no allowed plac…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=11740.621ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-sport\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-sport/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "blong-ticket",
+      "path": "realm/blong-ticket",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 31,
+        "passed": 30,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "      argv: []\n      cwd: /home/runner/work/blong/blong/realm/blong-ticket\n    2026-12-23T11:17:34.980Z warn  Watch event conformance.problem conformance: handler browser/test/test/testAuthorizationFlow.ts: 'handler' has no allowed pl…\n    2026-12-23T11:17:35.012Z warn  Watch event conformance.problem conformance: handler browser/test/test/testSessionFlow.ts: 'handler' has no allowed placemen…\n    2026-12-23T11:17:35.064Z warn  Watch event conformance.problem conformance: handler browser/test/test/testTicket.flow.ts: 'handler' has no allowed placemen…\n    2026-12-23T11:17:36.343Z info  Registry event discovery.summary discovery: [object Object],[object Object],[object Object],[object Object] realm(s), [objec…\n    2026-12-23T11:17:36.345Z warn  Registry event conformance.problem conformance: handler browser/test/test/testAuthorizationFlow.ts: 'handler' has no allowed…\n    2026-12-23T11:17:36.346Z warn  Registry event conformance.problem conformance: handler browser/test/test/testSessionFlow.ts: 'handler' has no allowed place…\n    2026-12-23T11:17:36.346Z warn  Registry event conformance.problem conformance: handler browser/test/test/testTicket.flow.ts: 'handler' has no allowed place…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=6493.761ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/realm/blong-ticket\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/realm/blong-ticket/index.test.ts\n  jobId: 1"
+        }
+      ]
+    },
+    {
+      "package": "config-hot-reload",
+      "path": "core/config-hot-reload",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "    2026-12-23T11:17:21.504Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/core/config-hot-reload\n    2026-12-23T11:17:21.888Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:17:22.318Z warn  Watch event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:17:22.421Z info  Registry event discovery.summary discovery: [object Object] realm(s), [object Object],[object Object],[object Object],[objec…\n    2026-12-23T11:17:22.423Z warn  Registry event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (brow…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=4795.848ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/core/config-hot-reload\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/core/config-hot-reload/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "framework",
+      "path": "test/framework",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 2,
+        "passed": 0,
+        "failed": 2,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: nscfg/index.test.ts\n    2026-12-23T11:16:15.514Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/framework\n    2026-12-23T11:16:16.026Z warn  Watch event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:16:16.042Z info  Registry event discovery.summary discovery: [object Object] realm(s), [object Object],[object Object],[object Object],[objec…\n    2026-12-23T11:16:16.043Z warn  Registry event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (brow…\n    1..0 # no tests found\nnot ok 2 - nscfg/index.test.ts # time=4817.895ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/framework\n  externalID: nscfg/index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/framework/nscfg/index.test.ts\n  exitCode: 1"
+        },
+        {
+          "suite": "nscfg/index.test.ts",
+          "test": "nscfg/index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "nscfg/index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: nscfg/index.test.ts\n    2026-12-23T11:16:15.514Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/framework\n    2026-12-23T11:16:16.026Z warn  Watch event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:16:16.042Z info  Registry event discovery.summary discovery: [object Object] realm(s), [object Object],[object Object],[object Object],[objec…\n    2026-12-23T11:16:16.043Z warn  Registry event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (brow…\n    1..0 # no tests found\nnot ok 2 - nscfg/index.test.ts # time=4817.895ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/framework\n  externalID: nscfg/index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/framework/nscfg/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    },
+    {
+      "package": "handler-test-poc",
+      "path": "demo/handler-test-poc",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "index.test.ts",
+          "test": "index.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "index.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/demo/handler-test-poc\n    2026-12-23T11:17:15.258Z warn  SystemDebug systemDebug is enabled — introspection endpoints are active; do not enable in production [lukaot://t/bfa84b83f77…\n    2026-12-23T11:17:15.927Z warn  Watch event conformance.problem conformance: orchestrator test/mockDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:17:16.030Z warn  Watch event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (browser…\n    2026-12-23T11:17:16.309Z info  Registry event discovery.summary discovery: [object Object],[object Object],[object Object] realm(s), [object Object],[objec…\n    2026-12-23T11:17:16.311Z warn  Registry event conformance.problem conformance: orchestrator test/mockDispatch.ts: 'orchestrator' does not belong here (brow…\n    2026-12-23T11:17:16.312Z warn  Registry event conformance.problem conformance: orchestrator test/testDispatch.ts: 'orchestrator' does not belong here (brow…\n    1..0 # no tests found\nnot ok 1 - index.test.ts # time=5488.207ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/demo/handler-test-poc\n  externalID: index.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/demo/handler-test-poc/index.test.ts\n  exitCode: 1"
+        }
+      ]
+    }
+  ]
+}

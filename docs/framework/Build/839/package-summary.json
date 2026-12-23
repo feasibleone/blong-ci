@@ -1,0 +1,29 @@
+{
+  "package": "framework",
+  "status": "failed",
+  "counts": {
+    "total": 2,
+    "passed": 0,
+    "failed": 2,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 11379.751,
+  "outsideTestsMs": 1808.2489999999998,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "failed",
+      "counts": {
+        "total": 2,
+        "passed": 0,
+        "failed": 2,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 13188
+    }
+  ]
+}
