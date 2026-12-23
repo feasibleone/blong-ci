@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T13:53:24.299Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 845,
+  "commit": "ad111a14887bbbc6e9e79fc18df4f4af4c4d0a96",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51342739243",
+  "totals": {
+    "packages": 3,
+    "tests": 5,
+    "failed": 2,
+    "flaky": 3,
+    "newFailures": 2
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-agent",
+      "path": "realm/blong-agent",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 455,
+        "passed": 454,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "byok.test.ts",
+          "test": "agent byok lifecycle › agent byok lifecycle › theExecutionRunsAndReportsIsolation › the runtime environment CI_REPORTS_BASE names no production endpoint",
+          "status": "failed",
+          "runner": "tap",
+          "file": "../../core/blong-chain/executor.ts",
+          "line": 469,
+          "message": "simple",
+          "stack": "call (../../core/blong-chain/executor.ts:469:28)\nProxy.<anonymous> (../../core/blong-chain/executor.ts:498:44)\ntheExecutionRunsAndReportsIsolation (server/test/test/testAgentByok.ts:618:32)\nexecuteStepFn (../../core/blong-chain/executor.ts:1005:34)\nTest.<anonymous> (../../core/blong-chain/executor.ts:1174:17)\n",
+          "evidence": "# Subtest: theDraftIsCreatedApprovedAndCommitted\n1..0\nok 1 - theDraftIsCreatedApprovedAndCommitted # time=6561.216ms\n\n2026-12-23T13:49:48.167Z info  agent.agentDispatch(dispatch) session 301eaac3-6f51-4d36-8676-554476692008 runs native: opened as native [lukaot://t/7ceb809…\ndecision  agentEngineMode -> native (of native, step)\n2026-12-23T13:49:53.764Z error Watch flow=01MAHJMCKQJ9FHN7NBE4P0WVBC/agent byok lifecycle#0 intent=test.agent.byok step theExecutionRunsAndReportsIsolation…\nstep: theExecutionRunsAndReportsIsolation\nreason: the runtime environment CI_REPORTS_BASE names no production endpoint\n# Subtest: theExecutionRunsAndReportsIsolation\nnot ok 1 - the runtime environment CI_REPORTS_BASE names no production endpoint\n  ---\n  stack: |\n    call (../../core/blong-chain/executor.ts:469:28)\n    Proxy.<anonymous> (../../core/blong-chain/executor.ts:498:44)\n    theExecutionRunsAndReportsIsolation (server/test/test/testAgentByok.ts:618:32)\n    executeStepFn (../../core/blong-chain/executor.ts:1005:34)\n    Test.<anonymous> (../../core/blong-chain/executor.ts:1174:17)\n  at:\n    fileName: ../../core/blong-chain/executor.ts\n    lineNumber: 469\n    columnNumber: 28\n    functionName: call"
+        }
+      ]
+    },
+    {
+      "package": "blong-int-adapter",
+      "path": "test/blong-int-adapter",
+      "runners": [
+        "tap"
+      ],
+      "counts": {
+        "total": 177,
+        "passed": 176,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "mysql.test.ts",
+          "test": "mysql.test.ts",
+          "status": "failed",
+          "runner": "tap",
+          "file": "mysql.test.ts",
+          "message": "test process exited with code 1",
+          "evidence": "# Subtest: mysql.test.ts\n    2026-12-23T13:43:28.054Z info  config event config.load [lukaot://t/23fe3fd5b18c]\n      files: []\n      env: [\"BLONG_MASTER_KEY\"]\n      argv: []\n      cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n    2026-12-23T13:43:28.813Z warn  Watch event conformance.problem conformance: model meta/model/sqlAssignModel.ts: public model 'sql.assign' has no schema.pro…\n    2026-12-23T13:43:28.828Z warn  Watch event conformance.problem conformance: model meta/model/sqlDocModel.ts: public model 'sql.doc' has no schema.propertie…\n    2026-12-23T13:43:29.113Z info  Registry event discovery.summary discovery: [object Object],[object Object] realm(s), [object Object],[object Object],[objec…\n    1..0 # no tests found\nnot ok 8 - mysql.test.ts # time=3877.257ms\n  ---\n  stdio: pipe\n  cwd: /home/runner/work/blong/blong/test/blong-int-adapter\n  externalID: mysql.test.ts\n  command: /opt/hostedtoolcache/node/24.24.0/x64/bin/node\n  args:\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+typescript@3.5.12_@swc+core@1.15.21_@tapjs+core@4.6.0_@swc+core@1.15.…\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+mock@4.4.10_@tapjs+core@4.6.0_@swc+core@1.15.21_@types+node@24.12.0_/…\n    - --enable-source-maps\n    - --import=file:///home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@tapjs+processinfo@3.1.12/node_modules/@tapjs/processinfo/dist/esm/import.mjs\n    - /home/runner/work/blong/blong/test/blong-int-adapter/mysql.test.ts\n  jobId: 0"
+        }
+      ]
+    },
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 176,
+        "passed": 173,
+        "failed": 0,
+        "flaky": 3,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "records.play.ts › Documents and awards",
+          "test": "browse sport document",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/35858aed-212b-46de-a96b-307f36fcdeea-attachment.zip"
+        },
+        {
+          "suite": "olympic.play.ts › Olympic",
+          "test": "edit sport cycle",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/124365b0-ebdf-4298-99c4-a92b2392b80c-attachment.zip"
+        },
+        {
+          "suite": "portal.play.ts",
+          "test": "portal carries the sport menu",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "intermittent",
+            "runs": 5,
+            "failedRuns": 1
+          },
+          "trace": "traces/add34ada-d5f0-40eb-9302-1d8d91dd870c-attachment.zip"
+        }
+      ]
+    }
+  ]
+}
