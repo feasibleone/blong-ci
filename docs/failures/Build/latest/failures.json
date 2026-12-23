@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T05:50:31.521Z",
+  "generatedAt": "2026-12-23T06:39:31.429Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 837,
-  "commit": "1e548a9bde67afe7611bf9dfc9cb2dae59ade13b",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51254607339",
+  "run": 838,
+  "commit": "25838c76e55952aaf4c170f4cfbc4ba7eb531227",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51261593130",
   "totals": {
     "packages": 2,
     "tests": 2,
     "failed": 1,
     "flaky": 1,
-    "newFailures": 0
+    "newFailures": 1
   },
   "allure": "index.html",
   "packages": [
@@ -39,7 +39,7 @@
           "line": 91,
           "message": "simple",
           "stack": "referencedAndCascade (mysql/test/test/testMysqlSchemaLifecycle.ts:91:21)\nexecuteStepFn (../../core/blong-chain/executor.ts:1005:34)\nTest.<anonymous> (../../core/blong-chain/executor.ts:1174:17)\n",
-          "evidence": "at PacketParser.executeStart (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/pa…\nat Socket.<anonymous> (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/base/conn…\nat Socket.emit (node:events:514:28)\nat addChunk (node:internal/streams/readable:575:12)\nat readableAddChunkPushByteMode (node:internal/streams/readable:526:3)\nat Readable.push (node:internal/streams/readable:406:5)\n2026-12-23T05:37:38.172Z error Watch flow=01MAGPF8V8FDEJ407FMHCHGEC2/mysql schema lifecycle#0 intent=test.mysql.schemaLifecycle step referencedAndCascade f…\nstep: referencedAndCascade\nreason: parent delete is refused while a child references it\n# Subtest: referencedAndCascade\nnot ok 1 - parent delete is refused while a child references it\n  ---\n  stack: |\n    referencedAndCascade (mysql/test/test/testMysqlSchemaLifecycle.ts:91:21)\n    executeStepFn (../../core/blong-chain/executor.ts:1005:34)\n    Test.<anonymous> (../../core/blong-chain/executor.ts:1174:17)\n  at:\n    fileName: mysql/test/test/testMysqlSchemaLifecycle.ts\n    lineNumber: 91\n    columnNumber: 21\n    functionName: referencedAndCascade\n  type: AssertionError\n  generatedMessage: false"
+          "evidence": "at PacketParser.executeStart (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/pa…\nat Socket.<anonymous> (/home/runner/work/blong/blong/common/temp/node_modules/.pnpm/mysql2@3.26.6_@types+node@24.12.0/node_modules/mysql2/lib/base/conn…\nat Socket.emit (node:events:514:28)\nat addChunk (node:internal/streams/readable:575:12)\nat readableAddChunkPushByteMode (node:internal/streams/readable:526:3)\nat Readable.push (node:internal/streams/readable:406:5)\n2026-12-23T06:24:33.572Z error Watch flow=01MAGS56HA5VK9NWVYBH8SZTY8/mysql schema lifecycle#0 intent=test.mysql.schemaLifecycle step referencedAndCascade f…\nstep: referencedAndCascade\nreason: parent delete is refused while a child references it\n# Subtest: referencedAndCascade\nnot ok 1 - parent delete is refused while a child references it\n  ---\n  stack: |\n    referencedAndCascade (mysql/test/test/testMysqlSchemaLifecycle.ts:91:21)\n    executeStepFn (../../core/blong-chain/executor.ts:1005:34)\n    Test.<anonymous> (../../core/blong-chain/executor.ts:1174:17)\n  at:\n    fileName: mysql/test/test/testMysqlSchemaLifecycle.ts\n    lineNumber: 91\n    columnNumber: 21\n    functionName: referencedAndCascade\n  type: AssertionError\n  generatedMessage: false"
         }
       ]
     },
@@ -60,16 +60,16 @@
       },
       "failures": [
         {
-          "suite": "portal.play.ts",
-          "test": "portal carries the sport menu",
+          "suite": "bgModels.play.ts",
+          "test": "open sport.discipline.browse +5",
           "status": "flaky",
           "runner": "playwright",
           "history": {
-            "kind": "intermittent",
+            "kind": "new",
             "runs": 5,
-            "failedRuns": 1
+            "failedRuns": 0
           },
-          "trace": "traces/8369c7b5-4fc6-4ad3-8bb8-30400bbba36f-attachment.zip"
+          "trace": "traces/93f8e860-cf8c-409f-b665-914fd6bc7ea4-attachment.zip"
         }
       ]
     }
