@@ -1,0 +1,29 @@
+{
+  "package": "blong-cucumber",
+  "status": "passed",
+  "counts": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 34.037,
+  "outsideTestsMs": 6128.963,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "passed",
+      "counts": {
+        "total": 7,
+        "passed": 7,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 6163
+    }
+  ]
+}

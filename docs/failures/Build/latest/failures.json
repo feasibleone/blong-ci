@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T18:45:25.883Z",
+  "generatedAt": "2026-12-24T11:48:33.792Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 849,
-  "commit": "567bd2d4ae03426dc213412d9219baf857238244",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51403617228",
+  "run": 850,
+  "commit": "804418f2f5b929e1076731800f37257e703d6fad",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51573642641",
   "totals": {
     "packages": 1,
-    "tests": 3,
+    "tests": 2,
     "failed": 0,
-    "flaky": 3,
-    "newFailures": 3
+    "flaky": 2,
+    "newFailures": 2
   },
   "allure": "index.html",
   "packages": [
@@ -24,16 +24,16 @@
       ],
       "counts": {
         "total": 176,
-        "passed": 173,
+        "passed": 174,
         "failed": 0,
-        "flaky": 3,
+        "flaky": 2,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "bgModels.play.ts",
-          "test": "bg create result +3 (empty form)",
+          "suite": "documentFile.play.ts › Sport document file",
+          "test": "attaches a PDF, serves it back, and removes it",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -41,11 +41,11 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/707b7322-968d-4e2a-b1f3-49988289940a-attachment.zip"
+          "trace": "traces/0cecd007-14c9-413d-99a4-b44b47779045-attachment.zip"
         },
         {
-          "suite": "reference.play.ts › Reference",
-          "test": "cleanup sport area",
+          "suite": "records.play.ts › Documents and awards",
+          "test": "edit sport award",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -53,19 +53,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/1d8b599f-0541-4a79-b8c0-54d0e8d7ce9e-attachment.zip"
-        },
-        {
-          "suite": "reference.play.ts › Reference",
-          "test": "edit sport discipline",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/64a2070b-6db4-4894-845d-fc1cdb43277b-attachment.zip"
+          "trace": "traces/ee3ce473-749d-4107-9078-f32ab842ffb6-attachment.zip"
         }
       ]
     }

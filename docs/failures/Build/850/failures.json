@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-24T11:48:33.792Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 850,
+  "commit": "804418f2f5b929e1076731800f37257e703d6fad",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51573642641",
+  "totals": {
+    "packages": 1,
+    "tests": 2,
+    "failed": 0,
+    "flaky": 2,
+    "newFailures": 2
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 176,
+        "passed": 174,
+        "failed": 0,
+        "flaky": 2,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "documentFile.play.ts › Sport document file",
+          "test": "attaches a PDF, serves it back, and removes it",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/0cecd007-14c9-413d-99a4-b44b47779045-attachment.zip"
+        },
+        {
+          "suite": "records.play.ts › Documents and awards",
+          "test": "edit sport award",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/ee3ce473-749d-4107-9078-f32ab842ffb6-attachment.zip"
+        }
+      ]
+    }
+  ]
+}
