@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blong-agent — test report</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 15px/1.5 system-ui, sans-serif; margin: 2rem auto; max-width: 64rem; padding: 0 1rem; }
+h1 { font-size: 1.4rem; margin-bottom: .25rem; }
+h2 { font-size: 1.1rem; margin-top: 2rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #8884; padding: .35rem .5rem; text-align: left; vertical-align: top; }
+td.num, th.num { text-align: right; }
+code { font-size: .9em; }
+footer { margin-top: 2rem; opacity: .7; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>blong-agent ❌ 426 passed, 3 failed (429 total) · 1m 48s of tests</h1>
+<h2>Failing tests (3)</h2>
+<table><thead><tr><th>Status</th><th>Test</th><th>Location</th></tr></thead>
+<tbody>
+<tr><td>🔴 failed</td><td>byok.test.ts</td><td><code>byok.test.ts</code></td></tr>
+<tr><td>🔴 failed</td><td>index.test.ts</td><td><code>index.test.ts</code></td></tr>
+<tr><td>🔴 failed</td><td>test/lukaot.reach.test.ts</td><td><code>test/lukaot.reach.test.ts</code></td></tr>
+</tbody></table>
+<details><summary>All suites (26)</summary>
+<table><thead><tr><th>Status</th><th>Suite</th><th>Tests</th><th>Failed</th></tr></thead>
+<tbody>
+<tr><td>❌</td><td>byok.test.ts</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td>❌</td><td>index.test.ts</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td>✅</td><td>orchestrator/chat/agentChatReceive.test.ts</td><td class="num">37</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/chat/chatQueue.test.ts</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/peakWindow.test.ts</td><td class="num">17</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/session/agentMetricProject.test.ts</td><td class="num">10</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/session/agentSessionFeed.test.ts</td><td class="num">19</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/session/questionParts.test.ts</td><td class="num">11</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/session/sessionRunDetached.test.ts</td><td class="num">6</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/session/sessionSettle.test.ts</td><td class="num">6</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/session/telemetryRing.test.ts</td><td class="num">7</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/settings.test.ts</td><td class="num">6</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/turnBudget.test.ts</td><td class="num">16</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/worker/agentWorkerTick.test.ts</td><td class="num">11</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/worker/workerPool.test.ts</td><td class="num">14</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>orchestrator/workerClock.test.ts</td><td class="num">8</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>source/byok/byokSim.test.ts</td><td class="num">32</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>source/byok/byokStage.test.ts</td><td class="num">12</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>source/byok/copilotRuntime.test.ts</td><td class="num">11</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>src/pages/agentSession/sessionMessages.test.ts</td><td class="num">22</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>src/pages/agentSession/sessionMetrics.test.ts</td><td class="num">28</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>src/pages/agentSession/sessionSections.test.ts</td><td class="num">71</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>src/pages/agentSession/toolGrouping.test.ts</td><td class="num">40</td><td class="num">0</td></tr>
+<tr><td>❌</td><td>test/lukaot.reach.test.ts</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td>✅</td><td>test/lukaot.vocabulary.test.ts</td><td class="num">34</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>test/settings.test.ts</td><td class="num">4</td><td class="num">0</td></tr>
+</tbody></table>
+</details>
+<footer>
+Rendered by <code>blong-dev</code> at 2026-12-25T19:08:31.734Z from
+<code>realm/blong-agent/.ci-report/report.json</code>. A package whose tests
+also report to Allure publishes that report in this page's place.
+</footer>
+<script type="application/json" id="blong-package-summary">{"package":"blong-agent","status":"failed","counts":{"total":429,"passed":426,"failed":3,"flaky":0,"skipped":0,"todo":0},"testsMs":108468.408,"outsideTestsMs":0,"runs":[{"runner":"tap","status":"failed","counts":{"total":429,"passed":426,"failed":3,"flaky":0,"skipped":0,"todo":0},"durationMs":63039}]}</script>
+</body>
+</html>

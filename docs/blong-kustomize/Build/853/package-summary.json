@@ -1,0 +1,29 @@
+{
+  "package": "blong-kustomize",
+  "status": "failed",
+  "counts": {
+    "total": 236,
+    "passed": 228,
+    "failed": 8,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 2406.6909999999984,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "failed",
+      "counts": {
+        "total": 236,
+        "passed": 228,
+        "failed": 8,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 12101
+    }
+  ]
+}
