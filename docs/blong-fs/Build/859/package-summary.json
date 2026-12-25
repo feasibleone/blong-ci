@@ -1,0 +1,29 @@
+{
+  "package": "blong-fs",
+  "status": "passed",
+  "counts": {
+    "total": 62,
+    "passed": 62,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 11835,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "passed",
+      "counts": {
+        "total": 62,
+        "passed": 62,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 11835
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "package": "blong-feedback",
+  "status": "passed",
+  "counts": {
+    "total": 52,
+    "passed": 52,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 99.411,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "passed",
+      "counts": {
+        "total": 52,
+        "passed": 52,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 7991
+    }
+  ]
+}

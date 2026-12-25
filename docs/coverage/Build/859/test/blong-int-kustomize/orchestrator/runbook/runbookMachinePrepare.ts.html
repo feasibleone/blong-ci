@@ -1,0 +1,787 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for test/blong-int-kustomize/orchestrator/runbook/runbookMachinePrepare.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">test/blong-int-kustomize/orchestrator/runbook</a> runbookMachinePrepare.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">43.58% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>102/234</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>4/4</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">20% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>1/5</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">43.58% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>102/234</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line low'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a>
+<a name='L215'></a><a href='#L215'>215</a>
+<a name='L216'></a><a href='#L216'>216</a>
+<a name='L217'></a><a href='#L217'>217</a>
+<a name='L218'></a><a href='#L218'>218</a>
+<a name='L219'></a><a href='#L219'>219</a>
+<a name='L220'></a><a href='#L220'>220</a>
+<a name='L221'></a><a href='#L221'>221</a>
+<a name='L222'></a><a href='#L222'>222</a>
+<a name='L223'></a><a href='#L223'>223</a>
+<a name='L224'></a><a href='#L224'>224</a>
+<a name='L225'></a><a href='#L225'>225</a>
+<a name='L226'></a><a href='#L226'>226</a>
+<a name='L227'></a><a href='#L227'>227</a>
+<a name='L228'></a><a href='#L228'>228</a>
+<a name='L229'></a><a href='#L229'>229</a>
+<a name='L230'></a><a href='#L230'>230</a>
+<a name='L231'></a><a href='#L231'>231</a>
+<a name='L232'></a><a href='#L232'>232</a>
+<a name='L233'></a><a href='#L233'>233</a>
+<a name='L234'></a><a href='#L234'>234</a>
+<a name='L235'></a><a href='#L235'>235</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">#!/usr/bin/env -S node
+/**
+ * runbook/runbookMachinePrepare.ts — everything that has to happen outside the cluster.
+ *
+ * The runbook takes its image and its artifacts from wherever the caller points it; a developer's
+ * machine has neither, so this is the half that talks to the machine rather than to the cluster: the
+ * cluster itself, the suite's browser bundle, the framework image, the file server the artifacts are
+ * fetched from, and the two deploys. It stops before the runbook — `runbook.cycle.run` is what joins
+ * the two, which is what keeps each of them callable on its own.
+ *
+ * Everything it changes on the machine it asks about first (`ASSUME_YES=1` to skip the questions, and
+ * `BUILD_SUITE=0` / `BUILD_IMAGE=0` / `PUBLISH_ARTIFACTS=0` to leave a step out).
+ */
+import {handler} from '@feasibleone/blong';
+import {fileURLToPath} from 'node:url';
+&nbsp;
+import {
+    artifactPublish,
+    artifactServerCreate,
+    artifactServerExists,
+    artifactServerPod,
+    rushDeploy,
+    SCENARIO_ARCHIVE,
+    SCENARIO_FOLDER,
+    workspaceFrameworkRoot,
+    zipFolder,
+} from '../../lib/artifacts.ts';
+import {clusterEnsure, clusterExists, nodeNames} from '../../lib/cluster.ts';
+import {confirm, fail, handlerIo, onPath, type IStepIo} from '../../lib/exec.ts';
+import {frameworkImagePublish, nginxImagePublish} from '../../lib/images.ts';
+import {runbookOptions, type IRunbookOptions, type IRunbookReport} from './runbookSuiteDeploy.ts';
+&nbsp;
+const root = fileURLToPath(new URL('../../../..', import.meta.url)).replace(/\/$/, '');
+&nbsp;
+/** The registry reference the file server's image is imported under. */
+const NGINX_IMAGE = 'docker.io/library/nginx:alpine';
+&nbsp;
+/** What the machine half needs beyond the runbook's own options. */
+export interface ICycleOptions extends IRunbookOptions {
+    suitePackage: string;
+    localImage: string;
+    artifactService: string;
+    artifactNamespace: string;
+    /** The Rush deploy scenario and the tree the suite is generated from (D-641). */
+    suiteScenario: string;
+    /** The name the suite's artifact is published under, and the URL the tree prefetches. */
+    artifactName: string;
+    buildSuite: boolean;
+    buildImage: boolean;
+    publishArtifacts: boolean;
+    /**
+     * Prepare only what the *operator* runs: its artifact, and the image it starts from.
+     *
+     * A change to the deployment realm itself needs neither the suite's browser bundle nor its artifact,
+     * and building both to update one Deployment is the reason updating the operator by hand was a
+     * multi-step ritual (@@D-653). Set by `OPERATOR_ONLY=1`, which `realm/blong-kustomize/deploy.sh`
+     * does for you.
+     */
+    operatorOnly: boolean;
+}
+&nbsp;
+export const cycleOptions = (env = process.env): ICycleOptions =&gt; ({
+    ...runbookOptions(env),
+    suitePackage: env['SUITE_PACKAGE'] ?? 'suite/blong-suite',
+    localImage: env['LOCAL_IMAGE'] ?? `localhost/blong-gogo:${env['FRAMEWORK_VERSION'] ?? '1'}`,
+    artifactService: env['ARTIFACT_SERVICE'] ?? 'blong-artifact',
+    artifactNamespace: env['ARTIFACT_NAMESPACE'] ?? 'default',
+    suiteScenario: env['SUITE_SCENARIO'] ?? 'suite',
+    artifactName: env['ARTIFACT_NAME'] ?? 'suite.zip',
+    buildSuite: env['BUILD_SUITE'] !== '0',
+    buildImage: env['BUILD_IMAGE'] !== '0',
+    publishArtifacts: env['PUBLISH_ARTIFACTS'] !== '0',
+    operatorOnly: env['OPERATOR_ONLY'] === '1',
+});
+&nbsp;
+/** The browser bundle the deploy is supposed to carry, built before it is deployed. */
+const suiteBundle = <span class="fstat-no" title="function not covered" >async (options: ICycleOptions, io: IStepIo): Promise&lt;void&gt; =&gt; {</span>
+<span class="cstat-no" title="statement not covered" >    if (!options.buildSuite || options.operatorOnly) return;</span>
+<span class="cstat-no" title="statement not covered" >    io.say('suite bundle');</span>
+<span class="cstat-no" title="statement not covered" >    await io.run('npm', ['run', 'build'], {cwd: `${root}/${options.suitePackage}`});</span>
+<span class="cstat-no" title="statement not covered" >};</span>
+&nbsp;
+/**
+ * The file server the artifacts are fetched from.
+ *
+ * The prefetch is `curl` inside a pod, so the artifact has to be reachable by Service name. A cluster
+ * that already serves one is left alone; one that does not gets the smallest thing that works — and
+ * its image is imported before the Deployment exists, because a kubelet with no local copy and no
+ * registry to reach would sit in `ImagePullBackOff` until the wait gave up.
+ */
+const fileServer = <span class="fstat-no" title="function not covered" >async (options: ICycleOptions, nodes: string[], io: IStepIo): Promise&lt;void&gt; =&gt; {</span>
+<span class="cstat-no" title="statement not covered" >    io.say('file server');</span>
+<span class="cstat-no" title="statement not covered" >    const where = {service: options.artifactService, namespace: options.artifactNamespace};</span>
+<span class="cstat-no" title="statement not covered" >    if (await artifactServerExists(where, io)) {</span>
+<span class="cstat-no" title="statement not covered" >        io.log(`${options.artifactService}.${options.artifactNamespace} exists`);</span>
+<span class="cstat-no" title="statement not covered" >        return;</span>
+<span class="cstat-no" title="statement not covered" >    }</span>
+<span class="cstat-no" title="statement not covered" >    if (!(await confirm(`create an nginx Deployment and Service as ${options.artifactService}`))) {</span>
+<span class="cstat-no" title="statement not covered" >        fail('create it, or point ARTIFACT_SERVICE at the one that serves artifacts');</span>
+<span class="cstat-no" title="statement not covered" >    }</span>
+<span class="cstat-no" title="statement not covered" >    // nginx comes from the registry, which a cluster with no egress cannot reach either: the image is</span>
+<span class="cstat-no" title="statement not covered" >    // imported the same way the framework's is, from the host's copy.</span>
+<span class="cstat-no" title="statement not covered" >    await nginxImagePublish({reference: NGINX_IMAGE, nodes, archive: '/tmp/nginx-cycle.tar'}, io);</span>
+<span class="cstat-no" title="statement not covered" >    await artifactServerCreate(where, io);</span>
+<span class="cstat-no" title="statement not covered" >};</span>
+&nbsp;
+/**
+ * Both scenarios, because the operator and the tenant run from different artifacts (D-438's
+ * neighbourhood). The operator's scenario is fixed; the suite's is `SUITE_SCENARIO`, so a realm
+ * deploys its own scenario and artifact name without touching this step (D-641).
+ */
+const artifacts = <span class="fstat-no" title="function not covered" >async (options: ICycleOptions, io: IStepIo): Promise&lt;void&gt; =&gt; {</span>
+<span class="cstat-no" title="statement not covered" >    if (!options.publishArtifacts) return;</span>
+<span class="cstat-no" title="statement not covered" >    io.say('artifacts');</span>
+<span class="cstat-no" title="statement not covered" >    const frameworkRoot = workspaceFrameworkRoot(root);</span>
+<span class="cstat-no" title="statement not covered" >    const pod = await artifactServerPod(</span>
+<span class="cstat-no" title="statement not covered" >        {service: options.artifactService, namespace: options.artifactNamespace},</span>
+<span class="cstat-no" title="statement not covered" >        io,</span>
+<span class="cstat-no" title="statement not covered" >    );</span>
+<span class="cstat-no" title="statement not covered" >    for (const [scenario, remoteName, digestEnv] of [</span>
+<span class="cstat-no" title="statement not covered" >        ['operator', 'kustomize.zip', 'OPERATOR_ARTIFACT_DIGEST'],</span>
+<span class="cstat-no" title="statement not covered" >        ...(options.operatorOnly</span>
+<span class="cstat-no" title="statement not covered" >            ? []</span>
+<span class="cstat-no" title="statement not covered" >            : [[options.suiteScenario, options.artifactName, 'ARTIFACT_DIGEST']]),</span>
+<span class="cstat-no" title="statement not covered" >    ] as Array&lt;[string, string, string]&gt;) {</span>
+<span class="cstat-no" title="statement not covered" >        const folder = SCENARIO_FOLDER(scenario);</span>
+<span class="cstat-no" title="statement not covered" >        await rushDeploy({root, scenario, targetFolder: folder}, io);</span>
+<span class="cstat-no" title="statement not covered" >        await io.run('blong-dev', ['artifact', 'normalize', folder], {cwd: root});</span>
+<span class="cstat-no" title="statement not covered" >        await io.run('blong-dev', ['artifact', 'check', '--tree', folder], {</span>
+<span class="cstat-no" title="statement not covered" >            cwd: root,</span>
+<span class="cstat-no" title="statement not covered" >            env: {BLONG_FRAMEWORK_ROOT: frameworkRoot},</span>
+<span class="cstat-no" title="statement not covered" >        });</span>
+<span class="cstat-no" title="statement not covered" >        const digest = await zipFolder(</span>
+<span class="cstat-no" title="statement not covered" >            {folder, archive: SCENARIO_ARCHIVE(scenario)},</span>
+<span class="cstat-no" title="statement not covered" >            io,</span>
+<span class="cstat-no" title="statement not covered" >        );</span>
+<span class="cstat-no" title="statement not covered" >        // The digest travels the way the URLs do — through the environment, because the two halves are</span>
+<span class="cstat-no" title="statement not covered" >        // two handlers and the seam between them is what the machine half leaves behind: what the</span>
+<span class="cstat-no" title="statement not covered" >        // artifact *is* names the volume it lands in and the attempt that runs from it (D-469, D-471),</span>
+<span class="cstat-no" title="statement not covered" >        // so a caller that published has to say so, or the tree falls back to the version and a rebuilt</span>
+<span class="cstat-no" title="statement not covered" >        // artifact under an unchanged version would reuse the directory the previous one filled.</span>
+<span class="cstat-no" title="statement not covered" >        process.env[digestEnv] = digest;</span>
+<span class="cstat-no" title="statement not covered" >        io.log(`${remoteName}: ${digest.slice(0, 12)}…`);</span>
+<span class="cstat-no" title="statement not covered" >        await artifactPublish(</span>
+<span class="cstat-no" title="statement not covered" >            {</span>
+<span class="cstat-no" title="statement not covered" >                namespace: options.artifactNamespace,</span>
+<span class="cstat-no" title="statement not covered" >                pod,</span>
+<span class="cstat-no" title="statement not covered" >                archive: SCENARIO_ARCHIVE(scenario),</span>
+<span class="cstat-no" title="statement not covered" >                remoteName,</span>
+<span class="cstat-no" title="statement not covered" >            },</span>
+<span class="cstat-no" title="statement not covered" >            io,</span>
+<span class="cstat-no" title="statement not covered" >        );</span>
+<span class="cstat-no" title="statement not covered" >    }</span>
+<span class="cstat-no" title="statement not covered" >    io.log(`published kustomize.zip and ${options.artifactName} to ${pod}`);</span>
+<span class="cstat-no" title="statement not covered" >};</span>
+&nbsp;
+/**
+ * runbook.machine.prepare — everything that has to happen outside the cluster.
+&nbsp;
+ */
+export default handler(() =&gt; ({
+<span class="fstat-no" title="function not covered" >    async runbookMachinePrepare(flags: Partial&lt;ICycleOptions&gt; = {}): Promise&lt;IRunbookReport&gt; {</span>
+<span class="cstat-no" title="statement not covered" >        const io = handlerIo(this);</span>
+<span class="cstat-no" title="statement not covered" >        const params: ICycleOptions = {</span>
+<span class="cstat-no" title="statement not covered" >            ...cycleOptions(),</span>
+<span class="cstat-no" title="statement not covered" >            ...Object.fromEntries(Object.entries(flags).filter(([, value]) =&gt; value !== undefined)),</span>
+<span class="cstat-no" title="statement not covered" >        };</span>
+<span class="cstat-no" title="statement not covered" >        for (const tool of ['k3d', 'podman', 'kubectl']) {</span>
+<span class="cstat-no" title="statement not covered" >            if (!onPath(tool)) fail(`${tool} is not on PATH`);</span>
+<span class="cstat-no" title="statement not covered" >        }</span>
+<span class="cstat-no" title="statement not covered" ></span>
+<span class="cstat-no" title="statement not covered" >        // The cluster comes first because the host steps below need its nodes: an image has to reach</span>
+<span class="cstat-no" title="statement not covered" >        // every one of them, and a node added later would run a pod from an empty store. Creating one</span>
+<span class="cstat-no" title="statement not covered" >        // is asked for rather than assumed — a run that forgot `CLUSTER` used to answer by building a</span>
+<span class="cstat-no" title="statement not covered" >        // second cluster (F-446).</span>
+<span class="cstat-no" title="statement not covered" >        io.say(`cluster ${params.cluster}`);</span>
+<span class="cstat-no" title="statement not covered" >        if (!(await clusterExists(params.cluster, io))) {</span>
+<span class="cstat-no" title="statement not covered" >            if (!(await confirm(`create it with ${params.agents} agent node(s)`))) {</span>
+<span class="cstat-no" title="statement not covered" >                fail('create it, or point CLUSTER at one that exists');</span>
+<span class="cstat-no" title="statement not covered" >            }</span>
+<span class="cstat-no" title="statement not covered" >            await clusterEnsure({cluster: params.cluster, agents: params.agents, create: true}, io);</span>
+<span class="cstat-no" title="statement not covered" >        }</span>
+<span class="cstat-no" title="statement not covered" >        const nodes = await nodeNames(io);</span>
+<span class="cstat-no" title="statement not covered" ></span>
+<span class="cstat-no" title="statement not covered" >        await suiteBundle(params, io);</span>
+<span class="cstat-no" title="statement not covered" ></span>
+<span class="cstat-no" title="statement not covered" >        if (params.buildImage) {</span>
+<span class="cstat-no" title="statement not covered" >            io.say('framework image');</span>
+<span class="cstat-no" title="statement not covered" >            await frameworkImagePublish(</span>
+<span class="cstat-no" title="statement not covered" >                {</span>
+<span class="cstat-no" title="statement not covered" >                    root,</span>
+<span class="cstat-no" title="statement not covered" >                    dockerfile: `${root}/core/blong-gogo/docker/blong-gogo.Dockerfile`,</span>
+<span class="cstat-no" title="statement not covered" >                    localImage: params.localImage,</span>
+<span class="cstat-no" title="statement not covered" >                    frameworkImage: params.frameworkImage,</span>
+<span class="cstat-no" title="statement not covered" >                    version: params.frameworkVersion,</span>
+<span class="cstat-no" title="statement not covered" >                    nodes,</span>
+<span class="cstat-no" title="statement not covered" >                    archive: '/tmp/blong-gogo-cycle.tar',</span>
+<span class="cstat-no" title="statement not covered" >                },</span>
+<span class="cstat-no" title="statement not covered" >                io,</span>
+<span class="cstat-no" title="statement not covered" >            );</span>
+<span class="cstat-no" title="statement not covered" >        }</span>
+<span class="cstat-no" title="statement not covered" ></span>
+<span class="cstat-no" title="statement not covered" >        await fileServer(params, nodes, io);</span>
+<span class="cstat-no" title="statement not covered" >        await artifacts(params, io);</span>
+<span class="cstat-no" title="statement not covered" ></span>
+<span class="cstat-no" title="statement not covered" >        const host = `http://${params.artifactService}.${params.artifactNamespace}.svc.cluster.local`;</span>
+<span class="cstat-no" title="statement not covered" >        // The operator's own artifact always, because that is what this half published for it; the</span>
+<span class="cstat-no" title="statement not covered" >        // suite's only when the suite's half of the cycle is part of the run.</span>
+<span class="cstat-no" title="statement not covered" >        process.env['OPERATOR_ARTIFACT_URL'] =</span>
+<span class="cstat-no" title="statement not covered" >            process.env['OPERATOR_ARTIFACT_URL'] ?? `${host}/kustomize.zip`;</span>
+<span class="cstat-no" title="statement not covered" >        if (params.operatorOnly) {</span>
+<span class="cstat-no" title="statement not covered" >            // No chdir: the operator's tree is generated from the realm's own folder, and a run that</span>
+<span class="cstat-no" title="statement not covered" >            // left the process in the suite's would generate a tree for the wrong package.</span>
+<span class="cstat-no" title="statement not covered" >            return {</span>
+<span class="cstat-no" title="statement not covered" >                cluster: params.cluster,</span>
+<span class="cstat-no" title="statement not covered" >                namespace: 'blong-system',</span>
+<span class="cstat-no" title="statement not covered" >                tree: params.operatorTree,</span>
+<span class="cstat-no" title="statement not covered" >                prepared: true,</span>
+<span class="cstat-no" title="statement not covered" >            };</span>
+<span class="cstat-no" title="statement not covered" >        }</span>
+<span class="cstat-no" title="statement not covered" >        io.say('the cycle');</span>
+<span class="cstat-no" title="statement not covered" >        // From the suite's own folder, which is where a tree is generated: the framework reads its</span>
+<span class="cstat-no" title="statement not covered" >        // configuration relative to the working directory it was started in. The file server's Service</span>
+<span class="cstat-no" title="statement not covered" >        // name is the artifact URL, because the prefetch that fetches it runs inside a pod.</span>
+<span class="cstat-no" title="statement not covered" >        process.chdir(`${root}/${params.suitePackage}`);</span>
+<span class="cstat-no" title="statement not covered" >        process.env['ARTIFACT_URL'] = process.env['ARTIFACT_URL'] ?? `${host}/${params.artifactName}`;</span>
+<span class="cstat-no" title="statement not covered" >        return {</span>
+<span class="cstat-no" title="statement not covered" >            cluster: params.cluster,</span>
+<span class="cstat-no" title="statement not covered" >            namespace: params.namespace,</span>
+<span class="cstat-no" title="statement not covered" >            tree: params.tree,</span>
+<span class="cstat-no" title="statement not covered" >            prepared: true,</span>
+<span class="cstat-no" title="statement not covered" >        };</span>
+<span class="cstat-no" title="statement not covered" >    },</span>
+}));
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-25T22:07:50.271Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    
