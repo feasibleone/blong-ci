@@ -1,0 +1,29 @@
+{
+  "package": "blong-realm",
+  "status": "failed",
+  "counts": {
+    "total": 56,
+    "passed": 55,
+    "failed": 1,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 111.14199999999998,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "failed",
+      "counts": {
+        "total": 56,
+        "passed": 55,
+        "failed": 1,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 18118
+    }
+  ]
+}

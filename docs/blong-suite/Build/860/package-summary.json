@@ -1,0 +1,29 @@
+{
+  "package": "blong-suite",
+  "status": "failed",
+  "counts": {
+    "total": 24,
+    "passed": 19,
+    "failed": 5,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 271806,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "playwright",
+      "status": "failed",
+      "counts": {
+        "total": 24,
+        "passed": 19,
+        "failed": 5,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 207718
+    }
+  ]
+}
