@@ -9,7 +9,7 @@
     "skipped": 3,
     "todo": 0
   },
-  "testsMs": 95380,
+  "testsMs": 112894,
   "outsideTestsMs": 0,
   "runs": [
     {
@@ -23,7 +23,7 @@
         "skipped": 3,
         "todo": 0
       },
-      "durationMs": 95380
+      "durationMs": 112894
     }
   ]
 }

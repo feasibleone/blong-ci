@@ -1,29 +1,29 @@
 {
   "package": "blong-kukum",
-  "status": "failed",
+  "status": "passed",
   "counts": {
-    "total": 708,
-    "passed": 702,
-    "failed": 6,
+    "total": 727,
+    "passed": 727,
+    "failed": 0,
     "flaky": 0,
     "skipped": 0,
     "todo": 0
   },
-  "testsMs": 3792.134,
+  "testsMs": 4.757,
   "outsideTestsMs": 0,
   "runs": [
     {
       "runner": "tap",
-      "status": "failed",
+      "status": "passed",
       "counts": {
-        "total": 708,
-        "passed": 702,
-        "failed": 6,
+        "total": 727,
+        "passed": 727,
+        "failed": 0,
         "flaky": 0,
         "skipped": 0,
         "todo": 0
       },
-      "durationMs": 36842
+      "durationMs": 109707
     }
   ]
 }

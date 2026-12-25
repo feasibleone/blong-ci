@@ -1,29 +1,29 @@
 {
   "package": "blong-chat",
-  "status": "failed",
+  "status": "passed",
   "counts": {
-    "total": 71,
-    "passed": 70,
-    "failed": 1,
+    "total": 120,
+    "passed": 120,
+    "failed": 0,
     "flaky": 0,
     "skipped": 0,
     "todo": 0
   },
-  "testsMs": 6343.444,
+  "testsMs": 2572.888999999999,
   "outsideTestsMs": 0,
   "runs": [
     {
       "runner": "tap",
-      "status": "failed",
+      "status": "passed",
       "counts": {
-        "total": 71,
-        "passed": 70,
-        "failed": 1,
+        "total": 120,
+        "passed": 120,
+        "failed": 0,
         "flaky": 0,
         "skipped": 0,
         "todo": 0
       },
-      "durationMs": 8048
+      "durationMs": 17774
     }
   ]
 }

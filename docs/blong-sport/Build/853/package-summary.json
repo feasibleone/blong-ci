@@ -2,28 +2,41 @@
   "package": "blong-sport",
   "status": "failed",
   "counts": {
-    "total": 1,
-    "passed": 0,
+    "total": 176,
+    "passed": 173,
     "failed": 1,
-    "flaky": 0,
+    "flaky": 2,
     "skipped": 0,
     "todo": 0
   },
-  "testsMs": 4935.005,
-  "outsideTestsMs": 890.9949999999999,
+  "testsMs": 711290.239,
+  "outsideTestsMs": 0,
   "runs": [
     {
       "runner": "tap",
-      "status": "failed",
+      "status": "passed",
       "counts": {
-        "total": 1,
-        "passed": 0,
-        "failed": 1,
+        "total": 26,
+        "passed": 26,
+        "failed": 0,
         "flaky": 0,
         "skipped": 0,
         "todo": 0
       },
-      "durationMs": 5826
+      "durationMs": 25828
+    },
+    {
+      "runner": "playwright",
+      "status": "failed",
+      "counts": {
+        "total": 150,
+        "passed": 147,
+        "failed": 1,
+        "flaky": 2,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 403724
     }
   ]
 }

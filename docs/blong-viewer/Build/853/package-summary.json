@@ -1,29 +1,42 @@
 {
   "package": "blong-viewer",
-  "status": "failed",
+  "status": "passed",
   "counts": {
-    "total": 5,
-    "passed": 4,
-    "failed": 1,
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
     "flaky": 0,
     "skipped": 0,
     "todo": 0
   },
-  "testsMs": 4154.995,
+  "testsMs": 22120,
   "outsideTestsMs": 0,
   "runs": [
     {
       "runner": "tap",
-      "status": "failed",
+      "status": "passed",
       "counts": {
-        "total": 5,
-        "passed": 4,
-        "failed": 1,
+        "total": 13,
+        "passed": 13,
+        "failed": 0,
         "flaky": 0,
         "skipped": 0,
         "todo": 0
       },
-      "durationMs": 4933
+      "durationMs": 10885
+    },
+    {
+      "runner": "playwright",
+      "status": "passed",
+      "counts": {
+        "total": 4,
+        "passed": 4,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 22449
     }
   ]
 }

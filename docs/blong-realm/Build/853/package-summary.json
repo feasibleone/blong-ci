@@ -1,29 +1,42 @@
 {
   "package": "blong-realm",
-  "status": "failed",
+  "status": "passed",
   "counts": {
-    "total": 27,
-    "passed": 26,
-    "failed": 1,
+    "total": 42,
+    "passed": 42,
+    "failed": 0,
     "flaky": 0,
     "skipped": 0,
     "todo": 0
   },
-  "testsMs": 4469.181,
+  "testsMs": 41969.274,
   "outsideTestsMs": 0,
   "runs": [
     {
       "runner": "tap",
-      "status": "failed",
+      "status": "passed",
       "counts": {
-        "total": 27,
-        "passed": 26,
-        "failed": 1,
+        "total": 33,
+        "passed": 33,
+        "failed": 0,
         "flaky": 0,
         "skipped": 0,
         "todo": 0
       },
-      "durationMs": 5279
+      "durationMs": 10639
+    },
+    {
+      "runner": "playwright",
+      "status": "passed",
+      "counts": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 42122
     }
   ]
 }

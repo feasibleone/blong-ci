@@ -17,7 +17,7 @@ footer { margin-top: 2rem; opacity: .7; font-size: .9rem; }
 </style>
 </head>
 <body>
-<h1>blong-browser ✅ 1004 passed, 0 failed (1004 total) · 32s of tests</h1>
+<h1>blong-browser ✅ 1004 passed, 0 failed (1004 total) · 45s of tests</h1>
 <details><summary>All suites (104)</summary>
 <table><thead><tr><th>Status</th><th>Suite</th><th>Tests</th><th>Failed</th></tr></thead>
 <tbody>
@@ -39,6 +39,9 @@ footer { margin-top: 2rem; opacity: .7; font-size: .9rem; }
 <tr><td>✅</td><td>core/blong-browser/src/design/design.test.tsx</td><td class="num">25</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/feedback/feedback.test.tsx</td><td class="num">38</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/feedback/speech.test.ts</td><td class="num">45</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>core/blong-browser/src/i18n/bundle.test.ts</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>core/blong-browser/src/i18n/i18n.test.ts</td><td class="num">9</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>core/blong-browser/src/i18n/missing.test.tsx</td><td class="num">5</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/hooks/useAction.test.tsx</td><td class="num">11</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/hooks/useAsync.test.ts</td><td class="num">5</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/hooks/useAuth.test.tsx</td><td class="num">4</td><td class="num">0</td></tr>
@@ -51,9 +54,6 @@ footer { margin-top: 2rem; opacity: .7; font-size: .9rem; }
 <tr><td>✅</td><td>core/blong-browser/src/hooks/usePortal.test.tsx</td><td class="num">5</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/hooks/useSubmit.test.tsx</td><td class="num">6</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/hooks/useToast.test.tsx</td><td class="num">6</td><td class="num">0</td></tr>
-<tr><td>✅</td><td>core/blong-browser/src/i18n/bundle.test.ts</td><td class="num">1</td><td class="num">0</td></tr>
-<tr><td>✅</td><td>core/blong-browser/src/i18n/i18n.test.ts</td><td class="num">9</td><td class="num">0</td></tr>
-<tr><td>✅</td><td>core/blong-browser/src/i18n/missing.test.tsx</td><td class="num">5</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/lib/authError.test.ts</td><td class="num">5</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/lib/fieldOverride.test.ts</td><td class="num">4</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/lib/format.test.ts</td><td class="num">16</td><td class="num">0</td></tr>
@@ -85,9 +85,9 @@ footer { margin-top: 2rem; opacity: .7; font-size: .9rem; }
 <tr><td>✅</td><td>core/blong-browser/src/widgets/widgets.test.tsx</td><td class="num">81</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/components/AccountMenu/AccountMenu.test.tsx</td><td class="num">7</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/components/ActionButton/ActionButton.test.tsx</td><td class="num">4</td><td class="num">0</td></tr>
-<tr><td>✅</td><td>core/blong-browser/src/components/Async/Async.test.tsx</td><td class="num">4</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/components/App/App.test.tsx</td><td class="num">11</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/components/App/sessionExpiry.test.tsx</td><td class="num">5</td><td class="num">0</td></tr>
+<tr><td>✅</td><td>core/blong-browser/src/components/Async/Async.test.tsx</td><td class="num">4</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/components/BlobImage/BlobImage.test.tsx</td><td class="num">8</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/components/Card/Card.test.tsx</td><td class="num">6</td><td class="num">0</td></tr>
 <tr><td>✅</td><td>core/blong-browser/src/components/Commander/Commander.test.tsx</td><td class="num">13</td><td class="num">0</td></tr>
@@ -128,10 +128,10 @@ footer { margin-top: 2rem; opacity: .7; font-size: .9rem; }
 </tbody></table>
 </details>
 <footer>
-Rendered by <code>blong-dev</code> at 2026-12-25T19:07:00.898Z from
+Rendered by <code>blong-dev</code> at 2026-12-25T19:35:16.381Z from
 <code>core/blong-browser/.ci-report/report.json</code>. A package whose tests
 also report to Allure publishes that report in this page's place.
 </footer>
-<script type="application/json" id="blong-package-summary">{"package":"blong-browser","status":"passed","counts":{"total":1004,"passed":1004,"failed":0,"flaky":0,"skipped":0,"todo":0},"testsMs":31694,"outsideTestsMs":0,"runs":[{"runner":"vitest","status":"passed","counts":{"total":1004,"passed":1004,"failed":0,"flaky":0,"skipped":0,"todo":0},"durationMs":31694}]}</script>
+<script type="application/json" id="blong-package-summary">{"package":"blong-browser","status":"passed","counts":{"total":1004,"passed":1004,"failed":0,"flaky":0,"skipped":0,"todo":0},"testsMs":45171,"outsideTestsMs":0,"runs":[{"runner":"vitest","status":"passed","counts":{"total":1004,"passed":1004,"failed":0,"flaky":0,"skipped":0,"todo":0},"durationMs":45171}]}</script>
 </body>
 </html>

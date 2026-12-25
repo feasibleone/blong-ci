@@ -1,29 +1,42 @@
 {
   "package": "blong-ticket",
-  "status": "failed",
+  "status": "passed",
   "counts": {
-    "total": 31,
-    "passed": 30,
-    "failed": 1,
+    "total": 109,
+    "passed": 109,
+    "failed": 0,
     "flaky": 0,
     "skipped": 0,
     "todo": 0
   },
-  "testsMs": 4563.095,
+  "testsMs": 76106.064,
   "outsideTestsMs": 0,
   "runs": [
     {
       "runner": "tap",
-      "status": "failed",
+      "status": "passed",
       "counts": {
-        "total": 31,
-        "passed": 30,
-        "failed": 1,
+        "total": 101,
+        "passed": 101,
+        "failed": 0,
         "flaky": 0,
         "skipped": 0,
         "todo": 0
       },
-      "durationMs": 5435
+      "durationMs": 18007
+    },
+    {
+      "runner": "playwright",
+      "status": "passed",
+      "counts": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 57274
     }
   ]
 }

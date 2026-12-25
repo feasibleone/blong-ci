@@ -1,29 +1,42 @@
 {
   "package": "blong-kustomize",
-  "status": "failed",
+  "status": "passed",
   "counts": {
-    "total": 236,
-    "passed": 228,
-    "failed": 8,
+    "total": 237,
+    "passed": 236,
+    "failed": 0,
     "flaky": 0,
-    "skipped": 0,
+    "skipped": 1,
     "todo": 0
   },
-  "testsMs": 2406.6909999999984,
+  "testsMs": 2622.638,
   "outsideTestsMs": 0,
   "runs": [
     {
       "runner": "tap",
-      "status": "failed",
+      "status": "passed",
       "counts": {
         "total": 236,
-        "passed": 228,
-        "failed": 8,
+        "passed": 236,
+        "failed": 0,
         "flaky": 0,
         "skipped": 0,
         "todo": 0
       },
-      "durationMs": 12101
+      "durationMs": 11158
+    },
+    {
+      "runner": "playwright",
+      "status": "passed",
+      "counts": {
+        "total": 1,
+        "passed": 0,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 1,
+        "todo": 0
+      },
+      "durationMs": 7
     }
   ]
 }

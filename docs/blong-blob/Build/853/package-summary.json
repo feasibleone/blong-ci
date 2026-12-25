@@ -1,29 +1,29 @@
 {
   "package": "blong-blob",
-  "status": "failed",
+  "status": "passed",
   "counts": {
-    "total": 230,
-    "passed": 229,
-    "failed": 1,
+    "total": 256,
+    "passed": 256,
+    "failed": 0,
     "flaky": 0,
     "skipped": 0,
     "todo": 0
   },
-  "testsMs": 6074.636,
+  "testsMs": 1421.6830000000002,
   "outsideTestsMs": 0,
   "runs": [
     {
       "runner": "tap",
-      "status": "failed",
+      "status": "passed",
       "counts": {
-        "total": 230,
-        "passed": 229,
-        "failed": 1,
+        "total": 256,
+        "passed": 256,
+        "failed": 0,
         "flaky": 0,
         "skipped": 0,
         "todo": 0
       },
-      "durationMs": 9708
+      "durationMs": 20563
     }
   ]
 }

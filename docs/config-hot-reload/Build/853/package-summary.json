@@ -9,8 +9,8 @@
     "skipped": 0,
     "todo": 0
   },
-  "testsMs": 35.335,
-  "outsideTestsMs": 3807.665,
+  "testsMs": 69.712,
+  "outsideTestsMs": 5135.288,
   "runs": [
     {
       "runner": "tap",
@@ -23,7 +23,7 @@
         "skipped": 0,
         "todo": 0
       },
-      "durationMs": 3843
+      "durationMs": 5205
     }
   ]
 }
