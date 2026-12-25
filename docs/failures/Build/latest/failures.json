@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T19:40:01.607Z",
+  "generatedAt": "2026-12-25T20:27:51.043Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 853,
-  "commit": "ac8c2734f24bc20f7fb6206a9a26619ae2f0ef7c",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51830884238",
+  "run": 854,
+  "commit": "190ec733a956273b9fc6c70c80303ede9723d583",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51838676896",
   "totals": {
     "packages": 1,
-    "tests": 3,
-    "failed": 1,
-    "flaky": 2,
-    "newFailures": 3
+    "tests": 1,
+    "failed": 0,
+    "flaky": 1,
+    "newFailures": 1
   },
   "allure": "index.html",
   "packages": [
@@ -24,28 +24,16 @@
       ],
       "counts": {
         "total": 176,
-        "passed": 173,
-        "failed": 1,
-        "flaky": 2,
+        "passed": 175,
+        "failed": 0,
+        "flaky": 1,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "records.play.ts › Documents and awards",
-          "test": "edit sport award",
-          "status": "failed",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/359903dd-ab41-4228-8072-a7dde76ce10c-attachment.zip"
-        },
-        {
-          "suite": "documentFile.play.ts › Sport document file",
-          "test": "attaches a PDF, serves it back, and removes it",
+          "suite": "portal.play.ts",
+          "test": "portal carries the sport menu",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -53,19 +41,7 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/5ef5714e-8eb9-4806-8cde-50e05c43c716-attachment.zip"
-        },
-        {
-          "suite": "reference.play.ts › Reference",
-          "test": "cleanup sport area",
-          "status": "flaky",
-          "runner": "playwright",
-          "history": {
-            "kind": "new",
-            "runs": 5,
-            "failedRuns": 0
-          },
-          "trace": "traces/0db885ec-1e13-481a-b8cb-52e61c662267-attachment.zip"
+          "trace": "traces/a9d16283-6880-455a-a37d-4196c8369bbb-attachment.zip"
         }
       ]
     }
