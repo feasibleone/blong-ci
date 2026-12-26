@@ -1,0 +1,29 @@
+{
+  "package": "blong-int-runtime",
+  "status": "passed",
+  "counts": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 1056.1470000000004,
+  "outsideTestsMs": 6329.852999999999,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "passed",
+      "counts": {
+        "total": 15,
+        "passed": 15,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 7386
+    }
+  ]
+}
