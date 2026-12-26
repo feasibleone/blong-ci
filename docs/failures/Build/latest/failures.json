@@ -1,47 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T08:41:48.636Z",
+  "generatedAt": "2026-12-26T09:46:00.035Z",
   "repository": "feasibleone/blong",
   "workflow": "Build",
-  "run": 861,
-  "commit": "a8f7f20e01483f11940bfcb8fb02942b49d32d03",
-  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51920131455",
+  "run": 863,
+  "commit": "5f9027bacd172198e69145aef2e5cfb6412b4efd",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/51925546076",
   "totals": {
-    "packages": 2,
+    "packages": 1,
     "tests": 2,
-    "failed": 1,
-    "flaky": 1,
-    "newFailures": 1
+    "failed": 0,
+    "flaky": 2,
+    "newFailures": 2
   },
   "allure": "index.html",
   "packages": [
-    {
-      "package": "blong-int-adapter",
-      "path": "test/blong-int-adapter",
-      "runners": [
-        "tap"
-      ],
-      "counts": {
-        "total": 230,
-        "passed": 229,
-        "failed": 1,
-        "flaky": 0,
-        "skipped": 0,
-        "todo": 0
-      },
-      "failures": [
-        {
-          "suite": "kafka.test.ts",
-          "test": "blong int-adapter › kafka telemetry burst latency › burstsOfTraffic › Broker: Not leader for partition",
-          "status": "failed",
-          "runner": "tap",
-          "file": "../../core/blong-gogo/src/adapter/impl/kafka/topics.ts",
-          "line": 58,
-          "stack": "<anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n../../common/temp/node_modules/.pnpm/@feasibleone+node-rdkafka@3.8.0/node_modules/@feasibleone/node-rdkafka/lib/client.js:423:9\n",
-          "evidence": "2026-12-26T08:31:26.888Z error kafka.telemetry(kafka) error telemetry.topic.offsets flow=01MARQK9K9PN2NR379CRY46T6F/kafka telemetry burst latency#0 leg=tel…\nerror  Error: Broker: Not leader for partition\nError: Broker: Not leader for partition\nat <anonymous> (/home/runner/work/blong/blong/core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\nat /home/runner/work/blong/blong/common/temp/node_modules/.pnpm/@feasibleone+node-rdkafka@3.8.0/node_modules/@feasibleone/node-rdkafka/lib/client.js:42…\n2026-12-26T08:31:26.898Z error Watch flow=01MARQK9K9PN2NR379CRY46T6F/kafka telemetry burst latency#0 intent=test.kafka.perf step burstsOfTraffic failed: Br…\nstep: burstsOfTraffic\nreason: Broker: Not leader for partition\n# Subtest: burstsOfTraffic\nnot ok 1 - Broker: Not leader for partition\n  ---\n  stack: |\n    <anonymous> (../../core/blong-gogo/src/adapter/impl/kafka/topics.ts:58:41)\n    ../../common/temp/node_modules/.pnpm/@feasibleone+node-rdkafka@3.8.0/node_modules/@feasibleone/node-rdkafka/lib/client.js:423:9\n  at:\n    fileName: ../../core/blong-gogo/src/adapter/impl/kafka/topics.ts\n    lineNumber: 58\n    columnNumber: 41\n    functionName: <anonymous>\n  method:\n    - telemetry.topic.offsets\n    - telemetry.topic.offsets"
-        }
-      ]
-    },
     {
       "package": "blong-sport",
       "path": "realm/blong-sport",
@@ -51,16 +24,16 @@
       ],
       "counts": {
         "total": 176,
-        "passed": 175,
+        "passed": 174,
         "failed": 0,
-        "flaky": 1,
+        "flaky": 2,
         "skipped": 0,
         "todo": 0
       },
       "failures": [
         {
-          "suite": "bgModels.play.ts",
-          "test": "bg create result +3 (empty form)",
+          "suite": "records.play.ts › Documents and awards",
+          "test": "cleanup sport award",
           "status": "flaky",
           "runner": "playwright",
           "history": {
@@ -68,7 +41,19 @@
             "runs": 5,
             "failedRuns": 0
           },
-          "trace": "traces/c2ed1abd-8e7f-4859-9fa4-623793ea394f-attachment.zip"
+          "trace": "traces/24b0f679-6b89-44e6-a3e8-aedf2abce757-attachment.zip"
+        },
+        {
+          "suite": "reference.play.ts › Reference",
+          "test": "cleanup the sport this spec created",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/d6e38042-5d69-48ad-9b99-0c0fae02afc0-attachment.zip"
         }
       ]
     }
