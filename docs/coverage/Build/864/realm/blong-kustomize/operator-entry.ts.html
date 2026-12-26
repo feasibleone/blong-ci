@@ -1,0 +1,640 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for realm/blong-kustomize/operator-entry.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../prettify.css" />
+    <link rel="stylesheet" href="../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../index.html">All files</a> / <a href="index.html">realm/blong-kustomize</a> operator-entry.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>0/185</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/1</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/1</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>0/185</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line low'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a></td><td class="line-coverage quiet"><span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js"><span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" ><span class="branch-0 cbranch-no" title="branch not covered" >import {server} from '@feasibleone/blong';</span></span></span>
+<span class="cstat-no" title="statement not covered" >import {SUITE_MOUNT} from './generator.ts';</span>
+<span class="cstat-no" title="statement not covered" >import {OPERATOR_NAME, OPERATOR_NAMESPACE} from './operator.ts';</span>
+<span class="cstat-no" title="statement not covered" ></span>
+<span class="cstat-no" title="statement not covered" >/**</span>
+<span class="cstat-no" title="statement not covered" > * operator.ts — the entry point of the operator itself.</span>
+<span class="cstat-no" title="statement not covered" > *</span>
+<span class="cstat-no" title="statement not covered" > * One operator per cluster (@@D-396), loading this realm and nothing else: the suites it reconciles are</span>
+<span class="cstat-no" title="statement not covered" > * not its own code, and it reaches each of them by loading *their* artifact in a short-lived child</span>
+<span class="cstat-no" title="statement not covered" > * (@@D-395). This file exists so that "the operator" is something a generation can be pointed at: the</span>
+<span class="cstat-no" title="statement not covered" > * realm writes its own install tree from here — namespace, cache, the artifact the operator runs</span>
+<span class="cstat-no" title="statement not covered" > * from, its Deployment, its cluster-scoped rights and the CRD.</span>
+<span class="cstat-no" title="statement not covered" > *</span>
+<span class="cstat-no" title="statement not covered" > * `entry` names the operator's own module inside the artifact, which is why it is spelled with the</span>
+<span class="cstat-no" title="statement not covered" > * mount rather than as a relative path: the framework imports the argument as given, so a relative</span>
+<span class="cstat-no" title="statement not covered" > * one would resolve against the framework's own directory (@@F-360).</span>
+<span class="cstat-no" title="statement not covered" > */</span>
+<span class="cstat-no" title="statement not covered" >export default server(() =&gt; ({</span>
+<span class="cstat-no" title="statement not covered" >    url: import.meta.url,</span>
+<span class="cstat-no" title="statement not covered" >    children: [</span>
+<span class="cstat-no" title="statement not covered" >        /**</span>
+<span class="cstat-no" title="statement not covered" >         * The framework's own realm, and the reason the deployment page can render at all.</span>
+<span class="cstat-no" title="statement not covered" >         *</span>
+<span class="cstat-no" title="statement not covered" >         * The portal asks for the model's schema before it draws anything (`subject.object.schema`), and</span>
+<span class="cstat-no" title="statement not covered" >         * the subject orchestrator is what answers for a model, so both are served by this realm and not</span>
+<span class="cstat-no" title="statement not covered" >         * by `kustomize`. Without it the page loaded, logged in, showed its menubar and drew an empty</span>
+<span class="cstat-no" title="statement not covered" >         * content area, with the gateway answering 500 for a call nothing in the process could serve</span>
+<span class="cstat-no" title="statement not covered" >         * (@@F-489). Attached first, because a realm that provides something has to be there before the one</span>
+<span class="cstat-no" title="statement not covered" >         * that uses it.</span>
+<span class="cstat-no" title="statement not covered" >         */</span>
+<span class="cstat-no" title="statement not covered" >        // async function srv() {</span>
+<span class="cstat-no" title="statement not covered" >        //     return import('@feasibleone/blong-server/server.ts');</span>
+<span class="cstat-no" title="statement not covered" >        // },</span>
+<span class="cstat-no" title="statement not covered" >        /** the `kustomize` deployment realm */</span>
+<span class="cstat-no" title="statement not covered" >        async function kustomize() {</span>
+<span class="cstat-no" title="statement not covered" >            return import('./server.ts');</span>
+<span class="cstat-no" title="statement not covered" >        },</span>
+<span class="cstat-no" title="statement not covered" >    ],</span>
+<span class="cstat-no" title="statement not covered" >    config: {</span>
+<span class="cstat-no" title="statement not covered" >        default: {</span>
+<span class="cstat-no" title="statement not covered" >            // Legacy keys an operator upgraded from an older tree still carries: `rc` reads</span>
+<span class="cstat-no" title="statement not covered" >            // `BLONG_RELEASE_TOKEN` as the root key `TOKEN` (the shared rc prefix for the release</span>
+<span class="cstat-no" title="statement not covered" >            // intent is `blong_release_`) and a `blong-secrets` written before the blob block became</span>
+<span class="cstat-no" title="statement not covered" >            // optional carries a plain `blob`. Declaring them here keeps them in the allow-list so</span>
+<span class="cstat-no" title="statement not covered" >            // the process starts; its next tree renames the env var and its first pass migrates the</span>
+<span class="cstat-no" title="statement not covered" >            // secret to `blob?`.</span>
+<span class="cstat-no" title="statement not covered" >            TOKEN: {},</span>
+<span class="cstat-no" title="statement not covered" >            blob: {},</span>
+<span class="cstat-no" title="statement not covered" >            // The cluster adapter is this process's own, so a call to it must resolve *in* this</span>
+<span class="cstat-no" title="statement not covered" >            // process — a deployed process is the case the framework cannot see for itself — and it is</span>
+<span class="cstat-no" title="statement not covered" >            // left `true`, which also lets the two writing legs resolve locally.</span>
+<span class="cstat-no" title="statement not covered" >            remote: {</span>
+<span class="cstat-no" title="statement not covered" >                canSkipSocket: true,</span>
+<span class="cstat-no" title="statement not covered" >                // The one method that must not leave through a gateway: the realm answers `identity`</span>
+<span class="cstat-no" title="statement not covered" >                // itself, from inside the verification of the caller's token (@@F-494 @@F-497).</span>
+<span class="cstat-no" title="statement not covered" >                skipGateway: '^identity\\.',</span>
+<span class="cstat-no" title="statement not covered" >                blongLogin: false,</span>
+<span class="cstat-no" title="statement not covered" >                openId: {</span>
+<span class="cstat-no" title="statement not covered" >                    // The issuer of this process's own sessions, served by this gateway's own session</span>
+<span class="cstat-no" title="statement not covered" >                    // handlers — loopback, because verifier and server are one process (@@F-500).</span>
+<span class="cstat-no" title="statement not covered" >                    'http://127.0.0.1:8080/rpc/session': {</span>
+<span class="cstat-no" title="statement not covered" >                        configuration:</span>
+<span class="cstat-no" title="statement not covered" >                            'http://127.0.0.1:8080/rpc/session/.well-known/openid-configuration',</span>
+<span class="cstat-no" title="statement not covered" >                        audience: 'blong',</span>
+<span class="cstat-no" title="statement not covered" >                        // A minted token carries its own session id, and it carries the keys its</span>
+<span class="cstat-no" title="statement not covered" >                        // calls are signed with, so nothing has to be asked of an `identity`</span>
+<span class="cstat-no" title="statement not covered" >                        // namespace for it. The cluster issuer below still asks, because a caller</span>
+<span class="cstat-no" title="statement not covered" >                        // that presents the cluster's token itself has no other way to be read.</span>
+<span class="cstat-no" title="statement not covered" >                        session: false,</span>
+<span class="cstat-no" title="statement not covered" >                    },</span>
+<span class="cstat-no" title="statement not covered" >                    'https://kubernetes.default.svc.cluster.local': {</span>
+<span class="cstat-no" title="statement not covered" >                        configuration:</span>
+<span class="cstat-no" title="statement not covered" >                            'https://kubernetes.default.svc.cluster.local/.well-known/openid-configuration',</span>
+<span class="cstat-no" title="statement not covered" >                        // The API server's discovery document and key set are not anonymous: an</span>
+<span class="cstat-no" title="statement not covered" >                        // uncredentialed read is answered with 401 (`rpc.oidcHttp`). The identity to</span>
+<span class="cstat-no" title="statement not covered" >                        // present is the process's own, and the kubelet keeps it in the projected</span>
+<span class="cstat-no" title="statement not covered" >                        // volume below — read per fetch, so a rotated token is picked up.</span>
+<span class="cstat-no" title="statement not covered" >                        tokenFile: '/var/run/secrets/kubernetes.io/serviceaccount/token',</span>
+<span class="cstat-no" title="statement not covered" >                        // The audience the cluster stamps on the tokens it issues is the issuer</span>
+<span class="cstat-no" title="statement not covered" >                        // URL itself, so that is what verification must expect here: the framework</span>
+<span class="cstat-no" title="statement not covered" >                        // defaults to `blong`, which belongs to tokens the framework's own login</span>
+<span class="cstat-no" title="statement not covered" >                        // realm signs, and a cluster token presented against that default is</span>
+<span class="cstat-no" title="statement not covered" >                        // refused as `rpc.jwtInvalid: unexpected "aud" claim value`.</span>
+<span class="cstat-no" title="statement not covered" >                        audience: 'https://kubernetes.default.svc.cluster.local',</span>
+<span class="cstat-no" title="statement not covered" >                        // A verified token is not yet a usable session: the caller's calls are</span>
+<span class="cstat-no" title="statement not covered" >                        // signed with a key the gateway has to learn, and the framework learns it</span>
+<span class="cstat-no" title="statement not covered" >                        // from the token's `enc`/`sig` claims — claims a cluster token cannot have,</span>
+<span class="cstat-no" title="statement not covered" >                        // because the API server signs it. The session step is what closes that</span>
+<span class="cstat-no" title="statement not covered" >                        // gap, and the framework's own answer to it is the login realm's, which</span>
+<span class="cstat-no" title="statement not covered" >                        // this deployment does not run. The realm answers it instead, in this same</span>
+<span class="cstat-no" title="statement not covered" >                        // process: `identity.checkInternal` hands back the handshake it recorded at</span>
+<span class="cstat-no" title="statement not covered" >                        // login (see `mleHandshake.ts`), so the session is local and needs no</span>
+<span class="cstat-no" title="statement not covered" >                        // service of its own. Left to the default (a session only for the framework's</span>
+<span class="cstat-no" title="statement not covered" >                        // own issuer) every authenticated call here was refused as</span>
+<span class="cstat-no" title="statement not covered" >                        // `Decryption failed`, three steps away from the missing keys (@@F-494).</span>
+<span class="cstat-no" title="statement not covered" >                        session: true,</span>
+<span class="cstat-no" title="statement not covered" >                    },</span>
+<span class="cstat-no" title="statement not covered" >                },</span>
+<span class="cstat-no" title="statement not covered" >            },</span>
+<span class="cstat-no" title="statement not covered" >            // `blongLogin: false` (this process authenticates rather than identifies, and the issuer</span>
+<span class="cstat-no" title="statement not covered" >            // it checks is the cluster's own) and the `gateway` port it must name (@@F-494).</span>
+<span class="cstat-no" title="statement not covered" >            gateway: {port: 8080},</span>
+<span class="cstat-no" title="statement not covered" >            // The operator's own process metrics, in rings so the deployment page's metrics view can</span>
+<span class="cstat-no" title="statement not covered" >            // chart them (`kustomize.metrics.find`). The release intent carries the same rings by</span>
+<span class="cstat-no" title="statement not covered" >            // default; naming them here keeps the operator's history on an image that predates it.</span>
+<span class="cstat-no" title="statement not covered" >            metrics: {</span>
+<span class="cstat-no" title="statement not covered" >                capture: {intervalMs: 10000},</span>
+<span class="cstat-no" title="statement not covered" >                ring: {</span>
+<span class="cstat-no" title="statement not covered" >                    minute: {every: 6, points: 60},</span>
+<span class="cstat-no" title="statement not covered" >                    hour: {every: 360, points: 24},</span>
+<span class="cstat-no" title="statement not covered" >                },</span>
+<span class="cstat-no" title="statement not covered" >            },</span>
+<span class="cstat-no" title="statement not covered" >            srv: {orchestrator: true, adapter: false},</span>
+<span class="cstat-no" title="statement not covered" >            kustomize: {</span>
+<span class="cstat-no" title="statement not covered" >                deploy: {</span>
+<span class="cstat-no" title="statement not covered" >                    install: true,</span>
+<span class="cstat-no" title="statement not covered" >                    node: {watch: true},</span>
+<span class="cstat-no" title="statement not covered" >                    // The nodes a `nodeLocal` deployment runs on, for the passes this process plans</span>
+<span class="cstat-no" title="statement not covered" >                    // itself. It cannot ask its own registry the way a `k8s` run does — it does not</span>
+<span class="cstat-no" title="statement not covered" >                    // carry the suite it reconciles — so the answer is configuration, and a selector</span>
+<span class="cstat-no" title="statement not covered" >                    // every node carries is the honest way to say "the cluster this is installed in"</span>
+<span class="cstat-no" title="statement not covered" >                    // . A tenant narrows it, or names the nodes outright, in its CR, which</span>
+<span class="cstat-no" title="statement not covered" >                    // spells the same thing `nodeSource` — the config holds the source, the spec file</span>
+<span class="cstat-no" title="statement not covered" >                    // the tree writer reads holds the resolved names, and one field cannot be both.</span>
+<span class="cstat-no" title="statement not covered" >                    nodes: {selector: 'kubernetes.io/hostname'},</span>
+<span class="cstat-no" title="statement not covered" >                    // The deployment page's address (@@D-523) is not here: a host is a DNS record and a</span>
+<span class="cstat-no" title="statement not covered" >                    // certificate somebody owns, so the installer names it in its own configuration —</span>
+<span class="cstat-no" title="statement not covered" >                    // `kustomize.deploy.operator.ingress` in the rc file of the `k8s` intent, host, TLS</span>
+<span class="cstat-no" title="statement not covered" >                    // secret and the `cert-manager.io/cluster-issuer` annotation — and an install that</span>
+<span class="cstat-no" title="statement not covered" >                    // names none publishes the Service and no address at all. A host written here would</span>
+<span class="cstat-no" title="statement not covered" >                    // be a domain baked into the framework's source @@D-645.</span>
+<span class="cstat-no" title="statement not covered" >                    suite: {</span>
+<span class="cstat-no" title="statement not covered" >                        name: OPERATOR_NAME,</span>
+<span class="cstat-no" title="statement not covered" >                        namespace: OPERATOR_NAMESPACE,</span>
+<span class="cstat-no" title="statement not covered" >                        // The artifact holds this file under its repository path, and the entry carries</span>
+<span class="cstat-no" title="statement not covered" >                        // that prefix (@@F-513). Absolute for the reason {@link SUITE_MOUNT} gives.</span>
+<span class="cstat-no" title="statement not covered" >                        entry: `${SUITE_MOUNT}/realm/blong-kustomize/operator-entry.ts`,</span>
+<span class="cstat-no" title="statement not covered" >                    },</span>
+<span class="cstat-no" title="statement not covered" >                    // The artifact the operator process itself runs from: the deployment realm,</span>
+<span class="cstat-no" title="statement not covered" >                    // released like any other package, and read from the volume this tree's own</span>
+<span class="cstat-no" title="statement not covered" >                    // fill Jobs fill.</span>
+<span class="cstat-no" title="statement not covered" >                    //</span>
+<span class="cstat-no" title="statement not covered" >                    // A sibling of `suite` rather than a member of it, and that is not a detail: the</span>
+<span class="cstat-no" title="statement not covered" >                    // plan's config declares the volume at this level (`IPlanConfig.suiteVolume`),</span>
+<span class="cstat-no" title="statement not covered" >                    // so the nested spelling was dropped without a word and the generated cache</span>
+<span class="cstat-no" title="statement not covered" >                    // container fetched `curl -fsSL ""` — an install tree that could not pull the</span>
+<span class="cstat-no" title="statement not covered" >                    // realm it runs, with nothing in the tree saying why (@@F-396). The suite configs</span>
+<span class="cstat-no" title="statement not covered" >                    // had it right; only this entry was one level deep.</span>
+<span class="cstat-no" title="statement not covered" >                    suiteVolume: {</span>
+<span class="cstat-no" title="statement not covered" >                        backend: 'nodeLocal',</span>
+<span class="cstat-no" title="statement not covered" >                        artifact: {</span>
+<span class="cstat-no" title="statement not covered" >                            source: 'url',</span>
+<span class="cstat-no" title="statement not covered" >                            url: 'https://github.com/feasibleone/blong/releases/latest/download/blong-kustomize.zip',</span>
+<span class="cstat-no" title="statement not covered" >                        },</span>
+<span class="cstat-no" title="statement not covered" >                    },</span>
+<span class="cstat-no" title="statement not covered" >                    // Its own cache and generated trees live on the claim the install tree declares.</span>
+<span class="cstat-no" title="statement not covered" >                    artifactCacheDir: '/cache',</span>
+<span class="cstat-no" title="statement not covered" >                    generationRoot: '/cache/generations',</span>
+<span class="cstat-no" title="statement not covered" >                },</span>
+<span class="cstat-no" title="statement not covered" >                // The session this process mints at login, addressed under `login` because that is the</span>
+<span class="cstat-no" title="statement not covered" >                // port whose handlers mint it; one issuer named here and in `remote.openId`</span>
+<span class="cstat-no" title="statement not covered" >                // (@@F-494 @@F-500).</span>
+<span class="cstat-no" title="statement not covered" >                login: {</span>
+<span class="cstat-no" title="statement not covered" >                    session: {</span>
+<span class="cstat-no" title="statement not covered" >                        issuer: 'http://127.0.0.1:8080/rpc/session',</span>
+<span class="cstat-no" title="statement not covered" >                        audience: 'blong',</span>
+<span class="cstat-no" title="statement not covered" >                        expiresIn: 8 * 60 * 60,</span>
+<span class="cstat-no" title="statement not covered" >                    },</span>
+<span class="cstat-no" title="statement not covered" >                },</span>
+<span class="cstat-no" title="statement not covered" >            },</span>
+<span class="cstat-no" title="statement not covered" >        },</span>
+<span class="cstat-no" title="statement not covered" >        // The page the deployment read API belongs to, served by the process that answers it: the realm's</span>
+<span class="cstat-no" title="statement not covered" >        // own `vite build` emits `dist/` beside this entry, and `/s` is the base that build uses, so the</span>
+<span class="cstat-no" title="statement not covered" >        // released operator serves its UI and its API from one origin — which is what lets the install</span>
+<span class="cstat-no" title="statement not covered" >        // tree point a single Ingress at it (@@D-523's install-level host, confirmed). The path is the</span>
+<span class="cstat-no" title="statement not covered" >        // artifact root, then this package, then its build output, the way the suite names its own root.</span>
+<span class="cstat-no" title="statement not covered" >        // Naming it is safe before the pipeline that fills it exists: the static plugin warns and serves</span>
+<span class="cstat-no" title="statement not covered" >        // nothing when the directory is not there.</span>
+<span class="cstat-no" title="statement not covered" >        release: {</span>
+<span class="cstat-no" title="statement not covered" >            gateway: {</span>
+<span class="cstat-no" title="statement not covered" >                static: {root: `${SUITE_MOUNT}/realm/blong-kustomize/dist`},</span>
+<span class="cstat-no" title="statement not covered" >            },</span>
+<span class="cstat-no" title="statement not covered" >        },</span>
+<span class="cstat-no" title="statement not covered" >    },</span>
+<span class="cstat-no" title="statement not covered" >}));</span>
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-26T11:14:22.070Z
+            </div>
+        <script src="../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../sorter.js"></script>
+        <script src="../../block-navigation.js"></script>
+    </body>
+</html>
+    
