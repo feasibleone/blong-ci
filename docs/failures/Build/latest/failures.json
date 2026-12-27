@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-27T11:55:47.709Z",
+  "repository": "feasibleone/blong",
+  "workflow": "Build",
+  "run": 868,
+  "commit": "bc49f370cebf22ec6fb566af47cf77dd66d90c4e",
+  "runUrl": "https://github.com/feasibleone/blong/actions/runs/52101087185",
+  "totals": {
+    "packages": 1,
+    "tests": 1,
+    "failed": 0,
+    "flaky": 1,
+    "newFailures": 1
+  },
+  "allure": "index.html",
+  "packages": [
+    {
+      "package": "blong-sport",
+      "path": "realm/blong-sport",
+      "runners": [
+        "tap",
+        "playwright"
+      ],
+      "counts": {
+        "total": 176,
+        "passed": 175,
+        "failed": 0,
+        "flaky": 1,
+        "skipped": 0,
+        "todo": 0
+      },
+      "failures": [
+        {
+          "suite": "reference.play.ts › Reference",
+          "test": "cleanup sport cycle",
+          "status": "flaky",
+          "runner": "playwright",
+          "history": {
+            "kind": "new",
+            "runs": 5,
+            "failedRuns": 0
+          },
+          "trace": "traces/735018e6-33d8-4085-b9ab-9a13d544f935-attachment.zip"
+        }
+      ]
+    }
+  ]
+}
