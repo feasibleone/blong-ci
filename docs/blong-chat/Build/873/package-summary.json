@@ -1,0 +1,29 @@
+{
+  "package": "blong-chat",
+  "status": "passed",
+  "counts": {
+    "total": 130,
+    "passed": 130,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "testsMs": 3080.8729999999982,
+  "outsideTestsMs": 0,
+  "runs": [
+    {
+      "runner": "tap",
+      "status": "passed",
+      "counts": {
+        "total": 130,
+        "passed": 130,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 31536
+    }
+  ]
+}
